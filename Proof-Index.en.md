@@ -21,7 +21,7 @@ The five research questions link to the corresponding parts of the article. The 
 - [Compact certificates and unimodular sufficiency](Proofs.md#compact-certificates) · [Supplement II, page 6](Proof-Supplement-II.en.pdf#page=6)
 - [Signed contraction and constructive attainment](Proofs.md#construction) · [Supplement II, page 8](Proof-Supplement-II.en.pdf#page=8)
 - [Six linear forms and the marked-lattice gauge](Proofs.md#scalar) · [Supplement II, page 11](Proof-Supplement-II.en.pdf#page=11)
-- [The reduced-basis evaluator](Proofs.md#reduced-basis) · [Supplement II, page 13](Proof-Supplement-II.en.pdf#page=13)
+- [The reduced-basis evaluator](Proofs.md#reduced-basis) · [Supplement II, page 14](Proof-Supplement-II.en.pdf#page=14)
 
 ## Other finite theorems
 
@@ -49,4 +49,4 @@ The five research questions link to the corresponding parts of the article. The 
 
 - [Thin tori, transport and winding](Proofs.md#thin-tori) · [Supplement I, page 26](Proof-Supplement-I.en.pdf#page=26)
 - [Primitive relations and the fixed-multiplier mean](Proofs.md#prime-mean) · [Supplement II, page 31](Proof-Supplement-II.en.pdf#page=31)
-- [Sharp cusp law and prime-field convergence](Proofs.md#cusp) · [Supplement II, page 34](Proof-Supplement-II.en.pdf#page=34)
+- [Sharp cusp law and prime-field convergence](Proofs.md#cusp) · [Supplement II, page 35](Proof-Supplement-II.en.pdf#page=35)

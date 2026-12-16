@@ -75,7 +75,7 @@ Read the mathematical proofs in the two supplements. The links below locate the 
 <a id="reduced-basis"></a>
 ## The reduced-basis evaluator
 
-[Supplement II, page 13](Proof-Supplement-II.en.pdf#page=13)
+[Supplement II, page 14](Proof-Supplement-II.en.pdf#page=14)
 
 <a id="shape-limits"></a>
 ## Translation-packing limits and three-element shapes
@@ -120,4 +120,4 @@ Read the mathematical proofs in the two supplements. The links below locate the 
 <a id="cusp"></a>
 ## Sharp cusp law and prime-field convergence
 
-[Supplement II, page 34](Proof-Supplement-II.en.pdf#page=34)
+[Supplement II, page 35](Proof-Supplement-II.en.pdf#page=35)

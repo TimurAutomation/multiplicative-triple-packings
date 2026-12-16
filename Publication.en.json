@@ -46,8 +46,8 @@
       },
       {
         "name": "Proof-materials.zip",
-        "sha256": "0e999a7b4008f59a7d689198fc6373d5e8779dadc1f335b712a805afb2dea770",
-        "size": 1252163
+        "sha256": "e17b6d6b89e01d467bc894d1dcc0052855dee637ec16135e844d8ce985826036",
+        "size": 1254368
       }
     ],
     "resource_type": "publication",
@@ -196,8 +196,8 @@
   },
   "proof_materials": {
     "name": "Proof-materials.zip",
-    "size": 1252163,
-    "sha256": "0e999a7b4008f59a7d689198fc6373d5e8779dadc1f335b712a805afb2dea770",
+    "size": 1254368,
+    "sha256": "e17b6d6b89e01d467bc894d1dcc0052855dee637ec16135e844d8ce985826036",
     "media_type": "application/zip",
     "members": 35
   },
@@ -324,28 +324,28 @@
   "proof_supplements": [
     {
       "name": "Proof-Supplement-I.en.pdf",
-      "sha256": "792ff5fc7b8bc75e52f661739a633722c9b8a5dfb2ac7c41348c097103975d63",
-      "size": 185432,
+      "sha256": "c68bc21cd78a557c99ac3f3f9eb507b223b1aab16821882458a615ec90b00cf3",
+      "size": 186465,
       "pages": 39,
       "source_name": "Proof-Supplement-I.en.tex",
-      "source_sha256": "65383817c41347549177cae63e6d78bdba884d5b28e1df669422f295f485f36c",
-      "source_size": 150170
+      "source_sha256": "af0a89f4d5a4b87842635398e54e076ae5920d8b1f13a9b4b206a0bff467880d",
+      "source_size": 151091
     },
     {
       "name": "Proof-Supplement-II.en.pdf",
-      "sha256": "a10e0343af9d78c8f6009c55c0a98d712fbb110415feaa9596be07f2e865fd1b",
-      "size": 191869,
+      "sha256": "96f05545e50a7e7369c1dbd8e799056d48307a584636e22a0831a603accdc0ad",
+      "size": 192497,
       "pages": 40,
       "source_name": "Proof-Supplement-II.en.tex",
-      "source_sha256": "92f0239d90a8627bc745fd9d9ec6fded5102a3461035d3faa10ecc808388096a",
-      "source_size": 150917
+      "source_sha256": "e5c3c36a7def64de563d7d63160a3e8c9992f0375ee91007e43b63a59de7e628",
+      "source_size": 151773
     }
   ],
   "publication_status": "draft",
   "source_archive": {
     "name": "Packing-source-1.0.0.zip",
-    "size": 1252163,
-    "sha256": "0e999a7b4008f59a7d689198fc6373d5e8779dadc1f335b712a805afb2dea770",
+    "size": 1254368,
+    "sha256": "e17b6d6b89e01d467bc894d1dcc0052855dee637ec16135e844d8ce985826036",
     "media_type": "application/zip",
     "members": 35
   },
@@ -515,7 +515,7 @@
   "proof_index": {
     "name": "Proof-Index.en.md",
     "size": 3836,
-    "sha256": "e181c98478d8fb53271d08036cafcf997da23c89beebe912998edb13453b35bc",
+    "sha256": "aace5f191e86a7c8002a19f4aa4bf7d5f3159ce37bbde4173f08e7d1d882080a",
     "sections": [
       {
         "id": "transfer",
@@ -634,7 +634,7 @@
         "title": "The reduced-basis evaluator",
         "group": "exact-finite-maximum",
         "pdf": "Proof-Supplement-II.en.pdf",
-        "pdf_page": 13,
+        "pdf_page": 14,
         "source": "Proofs.md#reduced-basis"
       },
       {
@@ -706,7 +706,7 @@
         "title": "Sharp cusp law and prime-field convergence",
         "group": "pointwise-and-average-convergence",
         "pdf": "Proof-Supplement-II.en.pdf",
-        "pdf_page": 34,
+        "pdf_page": 35,
         "source": "Proofs.md#cusp"
       }
     ]
@@ -744,8 +744,8 @@
     },
     {
       "name": "Packing-source-1.0.0.zip",
-      "sha256": "0e999a7b4008f59a7d689198fc6373d5e8779dadc1f335b712a805afb2dea770",
-      "size": 1252163
+      "sha256": "e17b6d6b89e01d467bc894d1dcc0052855dee637ec16135e844d8ce985826036",
+      "size": 1254368
     },
     {
       "name": "Prime-census.json",
@@ -754,37 +754,37 @@
     },
     {
       "name": "Proof-Index.en.md",
-      "sha256": "e181c98478d8fb53271d08036cafcf997da23c89beebe912998edb13453b35bc",
+      "sha256": "aace5f191e86a7c8002a19f4aa4bf7d5f3159ce37bbde4173f08e7d1d882080a",
       "size": 3836
     },
     {
       "name": "Proof-Supplement-I.en.pdf",
-      "sha256": "792ff5fc7b8bc75e52f661739a633722c9b8a5dfb2ac7c41348c097103975d63",
-      "size": 185432
+      "sha256": "c68bc21cd78a557c99ac3f3f9eb507b223b1aab16821882458a615ec90b00cf3",
+      "size": 186465
     },
     {
       "name": "Proof-Supplement-I.en.tex",
-      "sha256": "65383817c41347549177cae63e6d78bdba884d5b28e1df669422f295f485f36c",
-      "size": 150170
+      "sha256": "af0a89f4d5a4b87842635398e54e076ae5920d8b1f13a9b4b206a0bff467880d",
+      "size": 151091
     },
     {
       "name": "Proof-Supplement-II.en.pdf",
-      "sha256": "a10e0343af9d78c8f6009c55c0a98d712fbb110415feaa9596be07f2e865fd1b",
-      "size": 191869
+      "sha256": "96f05545e50a7e7369c1dbd8e799056d48307a584636e22a0831a603accdc0ad",
+      "size": 192497
     },
     {
       "name": "Proof-Supplement-II.en.tex",
-      "sha256": "92f0239d90a8627bc745fd9d9ec6fded5102a3461035d3faa10ecc808388096a",
-      "size": 150917
+      "sha256": "e5c3c36a7def64de563d7d63160a3e8c9992f0375ee91007e43b63a59de7e628",
+      "size": 151773
     },
     {
       "name": "Proof-materials.zip",
-      "sha256": "0e999a7b4008f59a7d689198fc6373d5e8779dadc1f335b712a805afb2dea770",
-      "size": 1252163
+      "sha256": "e17b6d6b89e01d467bc894d1dcc0052855dee637ec16135e844d8ce985826036",
+      "size": 1254368
     },
     {
       "name": "Proofs.md",
-      "sha256": "4251d260d8fb6f984dabfe48efbec0ff795adb3ea79cdcac0abdbb180aae06f7",
+      "sha256": "61c63bb95d477072d4d8cad6e050c5496b4ebe669807e970ac187b389c1a5d53",
       "size": 3387
     },
     {
