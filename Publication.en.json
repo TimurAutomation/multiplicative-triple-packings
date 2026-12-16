@@ -71,13 +71,13 @@
       },
       {
         "name": "Packing-source-1.0.0.zip",
-        "size": 1188551,
-        "sha256": "823ec36a3b678cc3ef6e86a0c7d20bf4d3a7fcad6ef6a54e2a3d9a2b2a7ea00d"
+        "size": 1189285,
+        "sha256": "bc019e571dd8f54263daec4ed78eee640bfc0403483f00de96bc32a7e4d6b1bc"
       },
       {
         "name": "Proof-materials.zip",
-        "size": 651344,
-        "sha256": "9f059a709af7652b939059f5e905fa8be96fbcb3082f9a9c3d8beb742ac721ab"
+        "size": 652078,
+        "sha256": "88c25f772b915e5b778f6ff54eb86aa100feda9516a6fca90bd0d2efa7cd251d"
       }
     ]
   },
@@ -156,10 +156,10 @@
   },
   "proof_materials": {
     "name": "Proof-materials.zip",
-    "size": 651344,
-    "sha256": "9f059a709af7652b939059f5e905fa8be96fbcb3082f9a9c3d8beb742ac721ab",
+    "size": 652078,
+    "sha256": "88c25f772b915e5b778f6ff54eb86aa100feda9516a6fca90bd0d2efa7cd251d",
     "media_type": "application/zip",
-    "members": 19
+    "members": 20
   },
   "topics": [
     {
@@ -304,10 +304,10 @@
   "publication_status": "draft",
   "source_archive": {
     "name": "Packing-source-1.0.0.zip",
-    "size": 1188551,
-    "sha256": "823ec36a3b678cc3ef6e86a0c7d20bf4d3a7fcad6ef6a54e2a3d9a2b2a7ea00d",
+    "size": 1189285,
+    "sha256": "bc019e571dd8f54263daec4ed78eee640bfc0403483f00de96bc32a7e4d6b1bc",
     "media_type": "application/zip",
-    "members": 31
+    "members": 32
   },
   "schema": "open-math-lab.publication-manifest/v1",
   "profile": "FULL",
@@ -345,7 +345,7 @@
     "runtime": "Python 3.10+ and standard library",
     "commands": [
       "python proof-software/phase24-reduced-scalar.py --prime 43 --witness",
-      "python proof-software/phase24-reduced-scalar.py --component 22 1 16"
+      "python proof-software/phase24-reduced-scalar.py --component 42 13 3"
     ],
     "scope": "Exact evaluation and optional witness for triple packing on a marked finite cyclic component. Not a formal proof or a solver for arbitrary shapes.",
     "files": [
@@ -414,7 +414,12 @@
         "size": 1740,
         "sha256": "397de0f78b8336df4e48d70f1d65dbdff5e573b97b4629c95afb9dcc92061306"
       }
-    ]
+    ],
+    "source_checksums": {
+      "name": "source-sha256.json",
+      "size": 1174,
+      "sha256": "e98fb9dcff1f696a0b9fcb5abadb2fd71711ac478344d55d75ae594e64c34a0b"
+    }
   },
   "data": [
     {
@@ -430,7 +435,18 @@
     "archive": "Proof-materials.zip",
     "exact_solver": "proof-software/phase24-reduced-scalar.py",
     "literal_check": "verify_small_fields.py",
-    "census": "Prime-census.json"
+    "census": "Prime-census.json",
+    "census_replay": {
+      "cases": 12249,
+      "mismatches": 0,
+      "control_primes": [
+        7,
+        13,
+        23,
+        37,
+        43
+      ]
+    }
   },
   "proof_index": {
     "name": "Proof-Index.en.md",
@@ -723,6 +739,11 @@
       "sha256": "45bfa9852c5e86921055ec98307cc842694850f86e3b547a0184f03a5e559348"
     },
     {
+      "name": "source-sha256.json",
+      "size": 1174,
+      "sha256": "e98fb9dcff1f696a0b9fcb5abadb2fd71711ac478344d55d75ae594e64c34a0b"
+    },
+    {
       "name": "proof-software/phase18-good-cylinder.py",
       "size": 4375,
       "sha256": "639f1091588bd03561b4a1145290be0c0dd94ef0a3af39c1dcd2a49e9146ef0e"
@@ -789,13 +810,13 @@
     },
     {
       "name": "Packing-source-1.0.0.zip",
-      "size": 1188551,
-      "sha256": "823ec36a3b678cc3ef6e86a0c7d20bf4d3a7fcad6ef6a54e2a3d9a2b2a7ea00d"
+      "size": 1189285,
+      "sha256": "bc019e571dd8f54263daec4ed78eee640bfc0403483f00de96bc32a7e4d6b1bc"
     },
     {
       "name": "Proof-materials.zip",
-      "size": 651344,
-      "sha256": "9f059a709af7652b939059f5e905fa8be96fbcb3082f9a9c3d8beb742ac721ab"
+      "size": 652078,
+      "sha256": "88c25f772b915e5b778f6ff54eb86aa100feda9516a6fca90bd0d2efa7cd251d"
     }
   ]
 }
