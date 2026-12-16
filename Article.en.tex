@@ -1,5 +1,5 @@
 \documentclass[12pt,a4paper]{article}
-\usepackage[margin=26mm]{geometry}
+\usepackage[margin=23mm,top=20mm,bottom=20mm]{geometry}
 \usepackage{fontspec,amsmath,amssymb,xcolor,hyperref,bookmark,needspace,newunicodechar}
 \setmainfont{Latin Modern Roman}
 \newfontfamily\fallback{DejaVu Serif}
@@ -16,13 +16,15 @@
 \widowpenalty=3000
 \clubpenalty=3000
 \newcommand{\availability}{\href{https://github.com/TimurAutomation/multiplicative-triple-packings}{\underline{Repository source}}}
+\title{Exact Packing of Multiplicative Triples, Finite Tiling, and Prime-Field Density}
+\date{16 December 2026}
 \begin{document}
 \begin{center}
 {\fontsize{21}{26}\selectfont\bfseries Exact Packing of Multiplicative Triples, Finite Tiling, and Prime-Field Density\par}
 \vspace{0.6em}
 Timur Bakhodirkhodzhaev\par
 \vspace{0.25em}
-\href{https://orcid.org/0009-0009-0068-8582}{\underline{ORCID: 0009-0009-0068-8582}}\enspace\textbar\enspace 16 December 2026\enspace\textbar\enspace \href{https://doi.org/10.5281/zenodo.25262790}{\underline{DOI}}
+\href{https://orcid.org/0009-0009-0068-8582}{\underline{ORCID}}\enspace\textbar\enspace 16 December 2026\enspace\textbar\enspace \href{https://doi.org/10.5281/zenodo.25262790}{\underline{DOI}}
 \end{center}
 \begin{list}{}{\setlength{\leftmargin}{1.25em}\setlength{\rightmargin}{1.25em}\setlength{\topsep}{0.4em}}
 \item \fontsize{11}{14}\selectfont \textbf{Abstract}\par\smallskip We study packings by multiplicative translates of a fixed shape in prime fields and by translates in finite groups. For triples we give a fixed-dimensional exact formula and a constructive attainment theorem for every finite two-generator component. For the shape \{1,\allowbreak{}2,\allowbreak{}3\}, we obtain a limiting packing ratio of 1/3, explicit finite upper bounds, and a sharper pointwise bound on the deficit. We also obtain exact transfer and counting formulas, results for rectangular shapes, and rational natural density for primes admitting perfect packings of any fixed rational shape. The mean deficit for fixed multipliers 2 and 3 satisfies unconditional upper and lower bounds; its conjectured optimal exponent remains open. Random multipliers satisfy the conjectured order in a different, precisely specified model.
@@ -49,7 +51,7 @@ The minimum is h*. Thus α=(N\ensuremath{-}h*)/3, and for the original prime-fie
 
 \textbf{Proof structure.} Empty triangles form a bipartite trivalent contour graph; decomposing its edges into three perfect matchings yields displacement and signed intersection identities. Those identities determine six permutation counts. A signed-compatible centroid-preserving lattice contraction reduces any feasible triangle to determinant zero or absolute determinant one, using primitive-edge moves, a medial lattice point, or the exceptional normalized area-seven triangle, classified using Hurkens~\cite{packing-ref-7}'s planar flatness theorem. Conversely, balanced six-count certificates build three mod-3 paths. Their intersections cancel the color obstruction; a corner and bad-edge charge deletes at most h+2 vertices, so a color class has size at least (N\ensuremath{-}h)/3. Eliminating the count variables gives the six-form minimum. Full lemmas and case analysis: \href{https://github.com/TimurAutomation/multiplicative-triple-packings/blob/HEAD/Proofs.md#contours}{contours}, \href{https://github.com/TimurAutomation/multiplicative-triple-packings/blob/HEAD/Proofs.md#intersections}{intersection law}, \href{https://github.com/TimurAutomation/multiplicative-triple-packings/blob/HEAD/Proofs.md#construction}{contraction and construction}, \href{https://github.com/TimurAutomation/multiplicative-triple-packings/blob/HEAD/Proofs.md#scalar}{scalar elimination}.
 
-\textbf{Algorithms.} The minimum is nine fixed-dimensional integer programs, giving polynomial bit complexity for the optimum value once lattice data are supplied. A separate Gauss-reduced-basis evaluator uses O(log N) arithmetic steps with component data supplied; this does not include discrete logarithms or expanding a witness of linear size. The former general defect-parameter and twisted-transfer methods are exact alternatives, not prerequisites for the short formula. See \href{https://github.com/TimurAutomation/multiplicative-triple-packings/blob/HEAD/Proofs.md#reduced-basis}{reduced-basis proof and algorithm}.
+\textbf{Algorithms.} The minimum is nine fixed-dimensional integer programs \cite{packing-ref-8}, giving polynomial bit complexity for the optimum value once lattice data are supplied. A separate Gauss-reduced-basis evaluator uses O(log N) arithmetic steps with component data supplied; this does not include discrete logarithms or expanding a witness of linear size. The former general defect-parameter and twisted-transfer methods are exact alternatives, not prerequisites for the short formula. See \href{https://github.com/TimurAutomation/multiplicative-triple-packings/blob/HEAD/Proofs.md#reduced-basis}{reduced-basis proof and algorithm}.
 
 \hypertarget{finite-theorems}{}\nopagebreak
 \Needspace{4\baselineskip}
@@ -65,7 +67,7 @@ Full proofs: \href{https://github.com/TimurAutomation/multiplicative-triple-pack
 \section*{4. General shapes and perfect prime fields}
 \textbf{Ordinary packing density.} For a fixed finite set of distinct nonzero rationals, after excluding the finitely many primes with undefined, zero or coincident reductions, the large-prime packing limit is the corresponding translation-packing density in its intrinsic exponent lattice. Box maxima with and without a clearance strip give explicit two-sided approximation; full density is equivalent to tiling that lattice. For triples, free rank two gives packing ratio 1/3 by a three-coloring. In rank one the three forbidden distances reduce to u,\allowbreak{}v,\allowbreak{}u+v after primitive normalization; the Liu–Zhu distance theorem gives the exact ratio. The possible ratios for triples are 1/3 and t/(3t+1) for positive integers t.
 
-\textbf{Perfect-prime density is a different quantity.} It measures how often the *entire* finite field can be packed, not how much of a typical field can be packed. For \{1,\allowbreak{}2,\allowbreak{}3\} it is 3/26. The order criterion is that the 3-adic valuations of ord(2) and ord(3) coincide and exceed that of ord(6). Kummer and Chebotarev give conditional probability (1\ensuremath{-}9\textasciicircum{}\ensuremath{-}t)/4 at v₃(q\ensuremath{-}1)=t\ensuremath{\ge}1; the density is the weighted sum of these conditional probabilities with weights 3\textasciicircum{}\ensuremath{-}t, giving 3/26. For any fixed finite set of distinct nonzero rationals the set of perfect primes has rational natural density. The general derivation passes to primary parts, uses Sands divisor exclusion and finite valuation-type compression, then sums the resulting prime-density states. It does not assume unrestricted necessity of Coven–Meyerowitz T2.
+\textbf{Perfect-prime density is a different quantity.} It measures how often the *entire* finite field can be packed, not how much of a typical field can be packed. For \{1,\allowbreak{}2,\allowbreak{}3\} it is 3/26. The order criterion is that the 3-adic valuations of ord(2) and ord(3) coincide and exceed that of ord(6). Kummer and Chebotarev give conditional probability (1\ensuremath{-}9\textasciicircum{}\ensuremath{-}t)/4 at v₃(q\ensuremath{-}1)=t\ensuremath{\ge}1; the density is the weighted sum of these conditional probabilities with weights 3\textasciicircum{}\ensuremath{-}t, giving 3/26. For any fixed finite set of distinct nonzero rationals the set of perfect primes has rational natural density. The general derivation passes to primary parts, uses Sands divisor exclusion \cite{packing-ref-9} and finite valuation-type compression, then sums the resulting prime-density states. It does not assume unrestricted necessity of Coven–Meyerowitz T2.
 
 \textbf{Rectangles.} For an indexed shape \{ix+jy : 0\ensuremath{\le}i<r, 0\ensuremath{\le}j<s\} in a finite cyclic group, put X=ord(x), Y=ord(y), L=Y/gcd(Y,\allowbreak{}X/r) when r divides X. A perfect tiling by the indexed rectangle means that all rs shape labels are distinct and every group element has exactly one shape-plus-translate representation. Such a tiling holds iff r divides X, s divides Y, and either gcd(r,\allowbreak{}L)=1 or s divides L/gcd(r,\allowbreak{}L). Quotienting by \ensuremath{\langle}rx\ensuremath{\rangle} reduces a complement for the x-interval to a transversal; occupied y-runs have lengths divisible by s. Choosing a consecutive transversal proves the converse. For two distinct positive prime bases, the criterion gives explicit local factors and hence a rational prime density for arbitrary side lengths.
 
@@ -74,7 +76,7 @@ Proofs: \href{https://github.com/TimurAutomation/multiplicative-triple-packings/
 \hypertarget{prime-rates}{}\nopagebreak
 \Needspace{4\baselineskip}
 \section*{5. Convergence, pointwise and on average}
-Write Δ(q)=1/3\ensuremath{-}M(q)/(q\ensuremath{-}1). The six-form minimum differs by at most one from its homogeneous version, so Δ(q)=G/(3\ensuremath{\surd}N)+O(1/N), where G is the gauge of the scaled marked relation lattice. Good thin components admit an exact seam law; for a shortest bad relation with color residue oriented to 1, the leading cusp term for h* is N/K, with explicit rounding loss. This yields the effective bound Δ(q)\ensuremath{\le}((3+2\ensuremath{\surd}3)/9)log(3)/log(q). An S-unit gcd theorem of Corvaja–Zannier gives Δ(q)=1/(3K\_min(q))+o(1/log q), where K\_min is the minimum cusp functional over oriented bad relations (infinite in the perfect case); in particular limsup Δ(q)log q\ensuremath{\le}log(3)/3. No sharpness of that limsup is claimed.
+Write Δ(q)=1/3\ensuremath{-}M(q)/(q\ensuremath{-}1). The six-form minimum differs by at most one from its homogeneous version, so Δ(q)=G/(3\ensuremath{\surd}N)+O(1/N), where G is the gauge of the scaled marked relation lattice. Good thin components admit an exact seam law; for a shortest bad relation with color residue oriented to 1, the leading cusp term for h* is N/K, with explicit rounding loss. This yields the effective bound Δ(q)\ensuremath{\le}((3+2\ensuremath{\surd}3)/9)log(3)/log(q). An S-unit gcd theorem of Corvaja–Zannier \cite{packing-ref-10} gives Δ(q)=1/(3K\_min(q))+o(1/log q), where K\_min is the minimum cusp functional over oriented bad relations (infinite in the perfect case); in particular limsup Δ(q)log q\ensuremath{\le}log(3)/3. No sharpness of that limsup is claimed.
 
 \textbf{Two different mean statements.} For uniformly random distinct nonzero multipliers in the cyclic group of order N, the expected deficit has order N\textasciicircum{}\ensuremath{-}1/2. For the fixed pair 2,\allowbreak{}3 and primes in (X,\allowbreak{}2X], only Ω(X\textasciicircum{}\ensuremath{-}2/3) and O(X\textasciicircum{}\ensuremath{-}1/3) are proved. The conjectured Θ(X\textasciicircum{}\ensuremath{-}1/2) is equivalent to the weighted count of primes with bad short relations having the corresponding order, and the proof isolates the middle band where the estimate is missing. New primitive-direction and multiplicative-order estimates remove parts of that band but do not finish it.
 
@@ -93,11 +95,13 @@ The enclosed Python check uses a literal conflict graph of the translated triple
 
 \Needspace{4\baselineskip}
 \section*{Related work}
-Yuan, Chen, Feng and Ge posed the asymptotic and finite questions addressed in Section 1. Ye et al.~\cite{packing-ref-4} use a related Cayley-graph formulation, and Roche-Newton, Shkredov and Winterhof~\cite{packing-ref-2} study packing sets for a wider range of multipliers. The torus coloring theorem gives an alternative route to the limit in Section 1. The rank-one infinite packing result uses known distance-graph results; Frankl, Kupavskii and Sagdeev~\cite{packing-ref-3} give the exact one-dimensional three-point packing result used for the finite seam application. The finite six-form minimum in Section 2 is a separate statement: it gives the exact maximum on the quotient, not just an infinite-line ratio or a finite upper bound.
+Yuan, Chen, Feng and Ge posed the asymptotic and finite questions addressed in Section 1. Ye et al.~\cite{packing-ref-4} use a related Cayley-graph formulation, and Roche-Newton, Shkredov and Winterhof~\cite{packing-ref-2} study packing sets for a wider range of multipliers. The torus coloring theorem gives an alternative route to the limit in Section 1. The rank-one infinite packing result uses known distance-graph results \cite{packing-ref-6}; Frankl, Kupavskii and Sagdeev~\cite{packing-ref-3} give the exact one-dimensional three-point packing result used for the finite seam application. The finite six-form minimum in Section 2 is a separate statement: it gives the exact maximum on the quotient, not just an infinite-line ratio or a finite upper bound.
 
 \Needspace{4\baselineskip}
 \section*{Data and proof materials}
 The two mathematical supplements give full arguments and are available with the article. The exact census, verifier and sources are available in the \availability{} \cite{packing-software}.
+This work was carried out with substantial assistance from GPT-6.2.
+
 \begin{thebibliography}{99}
 \bibitem{packing-ref-1} Zhiyu Yuan, Tingting Chen, Rongquan Feng and Gennian Ge, New Results on Limited Magnitude Error Correcting Codes, questions V.4 and V.5 (2026). \href{https://arxiv.org/abs/2607.05026v1}{\underline{arXiv}}.
 \bibitem{packing-ref-2} Oliver Roche-Newton, Ilya D. Shkredov and Arne Winterhof, Packing Sets (2018). \href{https://arxiv.org/abs/1611.00529v2}{\underline{arXiv}}.
@@ -106,11 +110,11 @@ The two mathematical supplements give full arguments and are available with the 
 \bibitem{packing-ref-5} John Gimbel, André Kündgen, Binlong Li and Carsten Thomassen, Fractional Coloring Methods with Applications to Degenerate Graphs and Graphs on Surfaces (2019). \href{https://doi.org/10.1137/18M1177317}{\underline{DOI}}.
 \bibitem{packing-ref-6} Daphne Der-Fen Liu and Xuding Zhu, Fractional chromatic number and circular chromatic number for distance graphs with large clique size (2004). \href{https://doi.org/10.1002/jgt.20020}{\underline{DOI}}.
 \bibitem{packing-ref-7} C. A. J. Hurkens, Blowing up convex sets in the plane (1990). \href{https://doi.org/10.1016/0024-3795(90)90010-A}{\underline{DOI}}.
-\bibitem{packing-ref-8} Hendrik W. Lenstra~\cite{packing-ref-8} Jr., Integer Programming with a Fixed Number of Variables (1983). \href{https://doi.org/10.1287/moor.8.4.538}{\underline{DOI}}.
+\bibitem{packing-ref-8} Hendrik W. Lenstra Jr., Integer Programming with a Fixed Number of Variables (1983). \href{https://doi.org/10.1287/moor.8.4.538}{\underline{DOI}}.
 \bibitem{packing-ref-9} Izabella Łaba and Itay Londner, Splitting for Integer Tilings (2025). \href{https://doi.org/10.1093/imrn/rnaf090}{\underline{DOI}}.
 \bibitem{packing-ref-10} Pietro Corvaja and Umberto Zannier, A lower bound for the height of a rational function at S-unit points (2005). \href{https://doi.org/10.1007/s00605-004-0273-0}{\underline{DOI}}.
 \bibitem{packing-software} Timur Bakhodirkhodzhaev, Multiplicative Triple Packings: article sources, proofs and exact census (2026). \href{https://github.com/TimurAutomation/multiplicative-triple-packings}{\underline{Repository source}}.
 \end{thebibliography}
 
-This work was carried out with substantial assistance from OpenAI's GPT models.
+
 \end{document}

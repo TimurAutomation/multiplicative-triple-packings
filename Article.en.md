@@ -50,7 +50,7 @@ The packing limit comes from comparing finite quotients with lattice boxes. For 
 
 For $\Delta(q)=1/3-M(q)/(q-1)$, the effective upper bound is $(3+2\sqrt 3)\log(3)/(9\log q)$, with stronger asymptotic upper coefficient $\log(3)/3$. For fixed multipliers 2 and 3, the optimal mean exponent remains open. A different random-multiplier model has a proven mean order $N^{-1/2}$.
 
-[Result in the English PDF](Article.en.pdf#page=4).
+[Result in the English PDF](Article.en.pdf#page=3).
 
 #### Proof and scope
 

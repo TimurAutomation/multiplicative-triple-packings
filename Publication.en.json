@@ -101,14 +101,14 @@
     "05C69",
     "11T71"
   ],
-  "ai_disclosure": "This work was carried out with substantial assistance from OpenAI GPT models.",
+  "ai_disclosure": "This work was carried out with substantial assistance from GPT-6.2.",
   "repository": "https://github.com/TimurAutomation/multiplicative-triple-packings",
   "manuscript": {
     "name": "Article.en.pdf",
-    "sha256": "31eec0baa1ca153c2b0a186351bbf274de9da3eaaf473defa8ab8be9d9cd38d3",
-    "pages": 6,
+    "sha256": "390e2009b71ffc0d0ebe84191f931e9807beeac083edfcc09b49d3765c837800",
+    "pages": 5,
     "source_name": "Article.en.tex",
-    "source_sha256": "b2e4054b2e6634e4533e3435595e3321afb6903baa23459b94397247eeb7ba8b"
+    "source_sha256": "b5497badb496e6e0cb090dada8bbb6b9f1d1e9ca9e9131f65db408bb40d247ee"
   },
   "proof_materials": {
     "name": "Proof-materials.zip",
@@ -143,7 +143,7 @@
       "slug": "pointwise-and-average-convergence",
       "title": "Convergence, pointwise and on average",
       "context": "How far from one third can the ratio be, and how fast does the deficit fall?",
-      "pdf_page": 4
+      "pdf_page": 3
     }
   ],
   "pages": {
@@ -192,22 +192,22 @@
   "proof_supplements": [
     {
       "name": "Proof-Supplement-I.en.pdf",
-      "sha256": "93598b2cf3af14e65d05aa5cad0e6d0ae7a54c954fa995ee49b3ff02ac473115",
+      "sha256": "0274caeca82de1afdcc8ab7e689f4d61c81b78c1829781e8521b263a0605baed",
       "pages": 39,
       "source_name": "Proof-Supplement-I.en.tex",
-      "source_sha256": "d1429c15a0804acbd49e220b6794751dd766b35371a3cf1341e9eb14d7a3064c"
+      "source_sha256": "129bf1c1bb48c99cce5b2a0f81fc1374f8615f029cdd8a20fd6fb7038619f1ae"
     },
     {
       "name": "Proof-Supplement-II.en.pdf",
-      "sha256": "d4c91d1d25ec8cd1cee95f0503ada3a65a49283f0256f4983d385e5875b14241",
+      "sha256": "d8d62c16a88405b20c3795120322fddcbddff0141ccdecf6d196ef2a96cb20f6",
       "pages": 40,
       "source_name": "Proof-Supplement-II.en.tex",
-      "source_sha256": "66a66483936606bcb156e521ab3e4781edee0b8128cb366a05d8f50f5ca7052d"
+      "source_sha256": "8e7da62f7aeef46576798c4cf0d972e996d8c71f364508743ea0d956c46773b7"
     }
   ],
   "publication_status": "draft",
   "source_archive": {
     "name": "Packing-source-1.0.0.zip",
-    "sha256": "9639bd055631575fadc37d6ffde295079c44f6320b311f276b72f8dd15284b8c"
+    "sha256": "737cbd753cd754b96e0e6560c5f4503325d868a3814619e46dcc3dd6b69c4318"
   }
 }
