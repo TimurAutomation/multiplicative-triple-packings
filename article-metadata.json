@@ -27,5 +27,25 @@
     "name": "Bakhodirkhodzhaev, Timur",
     "orcid": "0009-0009-0068-8582"
   },
-  "copyright": "Copyright © 2026 by Timur Bakhodirkhodzhaev"
+  "copyright": "Copyright © 2026 by Timur Bakhodirkhodzhaev",
+  "language": "eng",
+  "version": "1.0.0",
+  "license": {
+    "id": "cc-by-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "file": "LICENSING.md"
+  },
+  "copyright_scope": "The copyright notice applies only to original contributions in which the named author holds copyright. Third-party materials retain their own rights and licenses.",
+  "msc2020": {
+    "primary": "05B40",
+    "secondary": [
+      "05C69",
+      "11T71"
+    ]
+  },
+  "software": {
+    "repository": "https://github.com/TimurAutomation/multiplicative-triple-packings",
+    "entry_point": "proof-software/phase24-reduced-scalar.py"
+  },
+  "canonical_landing": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/"
 }

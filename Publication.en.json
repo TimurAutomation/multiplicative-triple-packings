@@ -37,7 +37,49 @@
   "zenodo": {
     "record_id": "25262790",
     "status": "draft",
-    "registered": false
+    "registered": false,
+    "attachments": [
+      {
+        "name": "Article.en.pdf",
+        "size": 53809,
+        "sha256": "b18415e22f462049d97e3fe06103be2dbb2cc4fbbe5e26376ce042ec630f8742"
+      },
+      {
+        "name": "Article.en.tex",
+        "size": 21407,
+        "sha256": "13e40ce82b12e6f11711b9ce12d7dd392b0e2d08ac4681ab5ad2d29489c5cd53"
+      },
+      {
+        "name": "Proof-Supplement-I.en.pdf",
+        "size": 183342,
+        "sha256": "0274caeca82de1afdcc8ab7e689f4d61c81b78c1829781e8521b263a0605baed"
+      },
+      {
+        "name": "Proof-Supplement-I.en.tex",
+        "size": 148897,
+        "sha256": "129bf1c1bb48c99cce5b2a0f81fc1374f8615f029cdd8a20fd6fb7038619f1ae"
+      },
+      {
+        "name": "Proof-Supplement-II.en.pdf",
+        "size": 180674,
+        "sha256": "b88acb1853446f4f828a082e9fd7e50933ca97cb25fc4839637878c2426c54e2"
+      },
+      {
+        "name": "Proof-Supplement-II.en.tex",
+        "size": 150867,
+        "sha256": "4bb6be9fa1516f2734898c1799c5eb7aac8cccbbdddda40b3724f5bc89d53486"
+      },
+      {
+        "name": "Packing-source-1.0.0.zip",
+        "size": 1188551,
+        "sha256": "823ec36a3b678cc3ef6e86a0c7d20bf4d3a7fcad6ef6a54e2a3d9a2b2a7ea00d"
+      },
+      {
+        "name": "Proof-materials.zip",
+        "size": 651344,
+        "sha256": "9f059a709af7652b939059f5e905fa8be96fbcb3082f9a9c3d8beb742ac721ab"
+      }
+    ]
   },
   "references": [
     {
@@ -105,48 +147,98 @@
   "repository": "https://github.com/TimurAutomation/multiplicative-triple-packings",
   "manuscript": {
     "name": "Article.en.pdf",
+    "size": 53809,
     "sha256": "b18415e22f462049d97e3fe06103be2dbb2cc4fbbe5e26376ce042ec630f8742",
     "pages": 5,
     "source_name": "Article.en.tex",
-    "source_sha256": "13e40ce82b12e6f11711b9ce12d7dd392b0e2d08ac4681ab5ad2d29489c5cd53"
+    "source_sha256": "13e40ce82b12e6f11711b9ce12d7dd392b0e2d08ac4681ab5ad2d29489c5cd53",
+    "source_size": 21407
   },
   "proof_materials": {
     "name": "Proof-materials.zip",
-    "sha256": "f9582d0e947dec624d558db0f9419e26007eecd882332af03cf7794089d73a2d"
+    "size": 651344,
+    "sha256": "9f059a709af7652b939059f5e905fa8be96fbcb3082f9a9c3d8beb742ac721ab",
+    "media_type": "application/zip",
+    "members": 19
   },
   "topics": [
     {
       "slug": "original-questions",
       "title": "The packing problem, finite bounds, and V.4/V.5",
       "context": "What are the limiting density and effective finite bounds for packing {1,2,3}?",
-      "pdf_page": 1
+      "pdf_page": 1,
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/original-questions/",
+      "statement_source": "Article.en.md",
+      "proof_sections": [
+        "transfer",
+        "triangle-chains",
+        "swap-defects",
+        "block-stability"
+      ]
     },
     {
       "slug": "exact-finite-maximum",
       "title": "A universal exact formula and construction",
       "context": "Can the exact packing maximum be calculated without enumerating all candidate packings?",
-      "pdf_page": 2
+      "pdf_page": 2,
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/exact-finite-maximum/",
+      "statement_source": "Article.en.md",
+      "proof_sections": [
+        "contours",
+        "intersections",
+        "certificate-geometry",
+        "compact-certificates",
+        "construction",
+        "scalar",
+        "reduced-basis"
+      ]
     },
     {
       "slug": "counting-and-finite-structures",
       "title": "Other finite theorems",
       "context": "How can we count optimal packings and solve finite strip and composite cases?",
-      "pdf_page": 2
+      "pdf_page": 2,
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/counting-and-finite-structures/",
+      "statement_source": "Article.en.md",
+      "proof_sections": [
+        "finite-algebra",
+        "rectangle-and-seams",
+        "twisted-rows",
+        "periodic-closure",
+        "arithmetic-runs",
+        "strips-and-random"
+      ]
     },
     {
       "slug": "limiting-density-and-tiling",
       "title": "General shapes and perfect prime fields",
       "context": "Which shapes approach ideal density, and which tile infinitely many prime fields perfectly?",
-      "pdf_page": 3
+      "pdf_page": 3,
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/limiting-density-and-tiling/",
+      "statement_source": "Article.en.md",
+      "proof_sections": [
+        "shape-limits",
+        "defect-and-prime-cardinality",
+        "prime-powers",
+        "valuation-automaton"
+      ]
     },
     {
       "slug": "pointwise-and-average-convergence",
       "title": "Convergence, pointwise and on average",
       "context": "How far from one third can the ratio be, and how fast does the deficit fall?",
-      "pdf_page": 3
+      "pdf_page": 3,
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/pointwise-and-average-convergence/",
+      "statement_source": "Article.en.md",
+      "proof_sections": [
+        "thin-tori",
+        "prime-mean",
+        "cusp"
+      ]
     }
   ],
   "pages": {
+    "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/",
     "status": "not_deployed"
   },
   "copyright": "Copyright © 2026 by Timur Bakhodirkhodzhaev",
@@ -192,22 +284,518 @@
   "proof_supplements": [
     {
       "name": "Proof-Supplement-I.en.pdf",
+      "size": 183342,
       "sha256": "0274caeca82de1afdcc8ab7e689f4d61c81b78c1829781e8521b263a0605baed",
       "pages": 39,
       "source_name": "Proof-Supplement-I.en.tex",
-      "source_sha256": "129bf1c1bb48c99cce5b2a0f81fc1374f8615f029cdd8a20fd6fb7038619f1ae"
+      "source_sha256": "129bf1c1bb48c99cce5b2a0f81fc1374f8615f029cdd8a20fd6fb7038619f1ae",
+      "source_size": 148897
     },
     {
       "name": "Proof-Supplement-II.en.pdf",
-      "sha256": "d8d62c16a88405b20c3795120322fddcbddff0141ccdecf6d196ef2a96cb20f6",
+      "size": 180674,
+      "sha256": "b88acb1853446f4f828a082e9fd7e50933ca97cb25fc4839637878c2426c54e2",
       "pages": 40,
       "source_name": "Proof-Supplement-II.en.tex",
-      "source_sha256": "8e7da62f7aeef46576798c4cf0d972e996d8c71f364508743ea0d956c46773b7"
+      "source_sha256": "4bb6be9fa1516f2734898c1799c5eb7aac8cccbbdddda40b3724f5bc89d53486",
+      "source_size": 150867
     }
   ],
   "publication_status": "draft",
   "source_archive": {
     "name": "Packing-source-1.0.0.zip",
-    "sha256": "f8aba48cd2aa344b975332003de09efec2bd7e330af835b604580addff7fc678"
-  }
+    "size": 1188551,
+    "sha256": "823ec36a3b678cc3ef6e86a0c7d20bf4d3a7fcad6ef6a54e2a3d9a2b2a7ea00d",
+    "media_type": "application/zip",
+    "members": 31
+  },
+  "schema": "open-math-lab.publication-manifest/v1",
+  "profile": "FULL",
+  "resource_type": "publication-article",
+  "publisher": "Zenodo",
+  "languages": [
+    "eng"
+  ],
+  "dates": {
+    "manuscript_revision": "2026-12-16",
+    "published": null
+  },
+  "abstract": "We study packings by multiplicative translates of a fixed shape in prime fields and by translates in finite groups. For triples we give a fixed-dimensional exact formula and a constructive attainment theorem for every finite two-generator component. For the shape {1,2,3}, we obtain a limiting packing ratio of 1/3, explicit finite upper bounds, and a sharper pointwise bound on the deficit. We also obtain exact transfer and counting formulas, results for rectangular shapes, and rational natural density for primes admitting perfect packings of any fixed rational shape. The mean deficit for fixed multipliers 2 and 3 satisfies unconditional upper and lower bounds; its conjectured optimal exponent remains open. Random multipliers satisfy the conjectured order in a different, precisely specified model.",
+  "license": {
+    "id": "cc-by-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "file": "LICENSING.md"
+  },
+  "msc2020": {
+    "primary": "05B40",
+    "secondary": [
+      "05C69",
+      "11T71"
+    ]
+  },
+  "bibliography": {
+    "citation_bibtex": "citation.bib",
+    "citation_cff": "CITATION.cff",
+    "reference_count": 11
+  },
+  "software": {
+    "name": "Exact reduced-basis evaluator for multiplicative triple packings",
+    "repository": "https://github.com/TimurAutomation/multiplicative-triple-packings",
+    "entry_point": "proof-software/phase24-reduced-scalar.py",
+    "runtime": "Python 3.10+ and standard library",
+    "commands": [
+      "python proof-software/phase24-reduced-scalar.py --prime 43 --witness",
+      "python proof-software/phase24-reduced-scalar.py --component 22 1 16"
+    ],
+    "scope": "Exact evaluation and optional witness for triple packing on a marked finite cyclic component. Not a formal proof or a solver for arbitrary shapes.",
+    "files": [
+      {
+        "name": "proof-software/phase18-good-cylinder.py",
+        "size": 4375,
+        "sha256": "639f1091588bd03561b4a1145290be0c0dd94ef0a3af39c1dcd2a49e9146ef0e"
+      },
+      {
+        "name": "proof-software/phase19-embedded-theta.py",
+        "size": 4265,
+        "sha256": "dff5232c5b155a84b4fe9403b4b0decaa56f2c912d6c83723b7746789575231e"
+      },
+      {
+        "name": "proof-software/phase19-phase-law.py",
+        "size": 5941,
+        "sha256": "ec3a619797b208bdbcfd3f7c08d4113c76dd48d820d0e8698f39e12c261bb81b"
+      },
+      {
+        "name": "proof-software/phase19-theta-slots.py",
+        "size": 3440,
+        "sha256": "5da04c40bd317e70ad47ac69912203c28e4a9b0c12b17ee4e4b54705cb5deb1f"
+      },
+      {
+        "name": "proof-software/phase19-theta.py",
+        "size": 3851,
+        "sha256": "d58ff55b9c3e1c2d340219745672807dabdc24fe7c9e0a0e6868edbeb1fc8d9c"
+      },
+      {
+        "name": "proof-software/phase20-independent.py",
+        "size": 8237,
+        "sha256": "0054aa25ca28d8504b9be60b4e13c6e90d91f3522d26473ba5a657893e55cb0e"
+      },
+      {
+        "name": "proof-software/phase20-matching-polygon.py",
+        "size": 3526,
+        "sha256": "e121e52a903619a58781f45354c374cc0b5ba7c4605f24fe032d8f5e9b7a086f"
+      },
+      {
+        "name": "proof-software/phase21-compressed-bound.py",
+        "size": 5759,
+        "sha256": "616dbf48ac7de53d4ba58732f0149bb68fb1339ea71f7853b543535f528979e3"
+      },
+      {
+        "name": "proof-software/phase23-immersed-coloring.py",
+        "size": 4907,
+        "sha256": "9eaf6b3a5aa3d3ea99b4be328996e0d0b069d3b4559949ae126c3f98499d9556"
+      },
+      {
+        "name": "proof-software/phase24-exact.py",
+        "size": 9723,
+        "sha256": "8a72fbca0e393cdfaac47bd11f0d7b89fdf4cc78f644e3fa775d626918507bc7"
+      },
+      {
+        "name": "proof-software/phase24-reduced-scalar.py",
+        "size": 6441,
+        "sha256": "9fa9d9b71a7c61d16775493429090e21c82e2ebe8390258f8750627778dca5ca"
+      },
+      {
+        "name": "proof-software/phase24-scalar.py",
+        "size": 5143,
+        "sha256": "01d8da913c4f1605a3b4b4fa9bea812ebf537a1609202f45f0b608aff1730ad3"
+      },
+      {
+        "name": "proof-software/replay_census.py",
+        "size": 1740,
+        "sha256": "397de0f78b8336df4e48d70f1d65dbdff5e573b97b4629c95afb9dcc92061306"
+      }
+    ]
+  },
+  "data": [
+    {
+      "name": "Prime-census.json",
+      "size": 2141242,
+      "sha256": "a27265055b9d7cff29f70b6ba701c9eef5326bbb7dd11bef90e4141c0112275a",
+      "records": 12249,
+      "upper_limit": 131072,
+      "scope": "Finite exact values; does not settle the fixed-multiplier mean."
+    }
+  ],
+  "reproducibility": {
+    "archive": "Proof-materials.zip",
+    "exact_solver": "proof-software/phase24-reduced-scalar.py",
+    "literal_check": "verify_small_fields.py",
+    "census": "Prime-census.json"
+  },
+  "proof_index": {
+    "name": "Proof-Index.en.md",
+    "size": 3794,
+    "sha256": "5d82d5b0ff64a5c998ec62b10c165da497fd01687fde818974556710f9a03363",
+    "sections": [
+      {
+        "id": "transfer",
+        "title": "Transfer matrices and finite quotients",
+        "group": "original-questions",
+        "pdf": "Proof-Supplement-I.en.pdf",
+        "pdf_page": 1,
+        "source": "Proofs.md#transfer"
+      },
+      {
+        "id": "finite-algebra",
+        "title": "Packing polynomials, composite moduli, periodicity and symmetries",
+        "group": "counting-and-finite-structures",
+        "pdf": "Proof-Supplement-I.en.pdf",
+        "pdf_page": 4,
+        "source": "Proofs.md#finite-algebra"
+      },
+      {
+        "id": "rectangle-and-seams",
+        "title": "Seam repair and rectangular tilings",
+        "group": "counting-and-finite-structures",
+        "pdf": "Proof-Supplement-I.en.pdf",
+        "pdf_page": 9,
+        "source": "Proofs.md#rectangle-and-seams"
+      },
+      {
+        "id": "twisted-rows",
+        "title": "Twisted rows and special cyclic laws",
+        "group": "counting-and-finite-structures",
+        "pdf": "Proof-Supplement-I.en.pdf",
+        "pdf_page": 11,
+        "source": "Proofs.md#twisted-rows"
+      },
+      {
+        "id": "periodic-closure",
+        "title": "Periodic patterns and finite closure corrections",
+        "group": "counting-and-finite-structures",
+        "pdf": "Proof-Supplement-I.en.pdf",
+        "pdf_page": 16,
+        "source": "Proofs.md#periodic-closure"
+      },
+      {
+        "id": "arithmetic-runs",
+        "title": "Run reconstruction and arithmetic obstructions",
+        "group": "counting-and-finite-structures",
+        "pdf": "Proof-Supplement-I.en.pdf",
+        "pdf_page": 19,
+        "source": "Proofs.md#arithmetic-runs"
+      },
+      {
+        "id": "strips-and-random",
+        "title": "Interval returns, compatible strips and random multipliers",
+        "group": "counting-and-finite-structures",
+        "pdf": "Proof-Supplement-I.en.pdf",
+        "pdf_page": 22,
+        "source": "Proofs.md#strips-and-random"
+      },
+      {
+        "id": "thin-tori",
+        "title": "Thin tori, transport and winding",
+        "group": "pointwise-and-average-convergence",
+        "pdf": "Proof-Supplement-I.en.pdf",
+        "pdf_page": 26,
+        "source": "Proofs.md#thin-tori"
+      },
+      {
+        "id": "contours",
+        "title": "Embedded contours and exact defect decision",
+        "group": "exact-finite-maximum",
+        "pdf": "Proof-Supplement-I.en.pdf",
+        "pdf_page": 30,
+        "source": "Proofs.md#contours"
+      },
+      {
+        "id": "intersections",
+        "title": "Matching displacements and signed intersections",
+        "group": "exact-finite-maximum",
+        "pdf": "Proof-Supplement-I.en.pdf",
+        "pdf_page": 36,
+        "source": "Proofs.md#intersections"
+      },
+      {
+        "id": "certificate-geometry",
+        "title": "Six counts and constructive arithmetic",
+        "group": "exact-finite-maximum",
+        "pdf": "Proof-Supplement-I.en.pdf",
+        "pdf_page": 39,
+        "source": "Proofs.md#certificate-geometry"
+      },
+      {
+        "id": "compact-certificates",
+        "title": "Compact certificates and unimodular sufficiency",
+        "group": "exact-finite-maximum",
+        "pdf": "Proof-Supplement-II.en.pdf",
+        "pdf_page": 6,
+        "source": "Proofs.md#compact-certificates"
+      },
+      {
+        "id": "construction",
+        "title": "Signed contraction and constructive attainment",
+        "group": "exact-finite-maximum",
+        "pdf": "Proof-Supplement-II.en.pdf",
+        "pdf_page": 8,
+        "source": "Proofs.md#construction"
+      },
+      {
+        "id": "scalar",
+        "title": "Six linear forms and the marked-lattice gauge",
+        "group": "exact-finite-maximum",
+        "pdf": "Proof-Supplement-II.en.pdf",
+        "pdf_page": 11,
+        "source": "Proofs.md#scalar"
+      },
+      {
+        "id": "reduced-basis",
+        "title": "The reduced-basis evaluator",
+        "group": "exact-finite-maximum",
+        "pdf": "Proof-Supplement-II.en.pdf",
+        "pdf_page": 14,
+        "source": "Proofs.md#reduced-basis"
+      },
+      {
+        "id": "shape-limits",
+        "title": "Translation-packing limits and three-element shapes",
+        "group": "limiting-density-and-tiling",
+        "pdf": "Proof-Supplement-II.en.pdf",
+        "pdf_page": 17,
+        "source": "Proofs.md#shape-limits"
+      },
+      {
+        "id": "defect-and-prime-cardinality",
+        "title": "Bad relations and prime-cardinality tilings",
+        "group": "limiting-density-and-tiling",
+        "pdf": "Proof-Supplement-II.en.pdf",
+        "pdf_page": 18,
+        "source": "Proofs.md#defect-and-prime-cardinality"
+      },
+      {
+        "id": "prime-powers",
+        "title": "Exact tiling criteria for prime-power cardinalities",
+        "group": "limiting-density-and-tiling",
+        "pdf": "Proof-Supplement-II.en.pdf",
+        "pdf_page": 21,
+        "source": "Proofs.md#prime-powers"
+      },
+      {
+        "id": "valuation-automaton",
+        "title": "Prime-power valuation automata",
+        "group": "limiting-density-and-tiling",
+        "pdf": "Proof-Supplement-II.en.pdf",
+        "pdf_page": 24,
+        "source": "Proofs.md#valuation-automaton"
+      },
+      {
+        "id": "triangle-chains",
+        "title": "Triangle-chain bounds",
+        "group": "original-questions",
+        "pdf": "Proof-Supplement-II.en.pdf",
+        "pdf_page": 24,
+        "source": "Proofs.md#triangle-chains"
+      },
+      {
+        "id": "swap-defects",
+        "title": "Swap defects and forced alignments",
+        "group": "original-questions",
+        "pdf": "Proof-Supplement-II.en.pdf",
+        "pdf_page": 26,
+        "source": "Proofs.md#swap-defects"
+      },
+      {
+        "id": "block-stability",
+        "title": "Block stability and matched boundaries",
+        "group": "original-questions",
+        "pdf": "Proof-Supplement-II.en.pdf",
+        "pdf_page": 29,
+        "source": "Proofs.md#block-stability"
+      },
+      {
+        "id": "prime-mean",
+        "title": "Primitive relations and the fixed-multiplier mean",
+        "group": "pointwise-and-average-convergence",
+        "pdf": "Proof-Supplement-II.en.pdf",
+        "pdf_page": 31,
+        "source": "Proofs.md#prime-mean"
+      },
+      {
+        "id": "cusp",
+        "title": "Sharp cusp law and prime-field convergence",
+        "group": "pointwise-and-average-convergence",
+        "pdf": "Proof-Supplement-II.en.pdf",
+        "pdf_page": 35,
+        "source": "Proofs.md#cusp"
+      }
+    ]
+  },
+  "asset_inventory": [
+    {
+      "name": "Article.en.pdf",
+      "size": 53809,
+      "sha256": "b18415e22f462049d97e3fe06103be2dbb2cc4fbbe5e26376ce042ec630f8742"
+    },
+    {
+      "name": "Article.en.tex",
+      "size": 21407,
+      "sha256": "13e40ce82b12e6f11711b9ce12d7dd392b0e2d08ac4681ab5ad2d29489c5cd53"
+    },
+    {
+      "name": "Proof-Supplement-I.en.pdf",
+      "size": 183342,
+      "sha256": "0274caeca82de1afdcc8ab7e689f4d61c81b78c1829781e8521b263a0605baed"
+    },
+    {
+      "name": "Proof-Supplement-I.en.tex",
+      "size": 148897,
+      "sha256": "129bf1c1bb48c99cce5b2a0f81fc1374f8615f029cdd8a20fd6fb7038619f1ae"
+    },
+    {
+      "name": "Proof-Supplement-II.en.pdf",
+      "size": 180674,
+      "sha256": "b88acb1853446f4f828a082e9fd7e50933ca97cb25fc4839637878c2426c54e2"
+    },
+    {
+      "name": "Proof-Supplement-II.en.tex",
+      "size": 150867,
+      "sha256": "4bb6be9fa1516f2734898c1799c5eb7aac8cccbbdddda40b3724f5bc89d53486"
+    },
+    {
+      "name": "Article.en.md",
+      "size": 4980,
+      "sha256": "f7de2372c8392d977ceeb65cf9d2bc5117f09b7c5783369fde6f0610596da35f"
+    },
+    {
+      "name": "Manuscript.en.md",
+      "size": 14312,
+      "sha256": "b447de1706a3602a91ac3a8c7978fea4dee87a6585a3e30966c65b66a4f858c2"
+    },
+    {
+      "name": "CITATION.cff",
+      "size": 631,
+      "sha256": "a337dd23789c8017c2fd14a3421120a335303a5fd093c2e80b07368c7ac5b9a4"
+    },
+    {
+      "name": "citation.bib",
+      "size": 224,
+      "sha256": "9cef6fd4f277770d39b01efad1e989f6754c56afe1a1cfafe75875b8ada6c426"
+    },
+    {
+      "name": "README.md",
+      "size": 1317,
+      "sha256": "4ad405116951b4ffec4e22d388e66815eaee1be8502cf247be9c33e96717dc11"
+    },
+    {
+      "name": "article-metadata.json",
+      "size": 2315,
+      "sha256": "cbdc32c19a4a60e8c7243303339e0a5a336c213935d54cd95cb5b6f5acd283e9"
+    },
+    {
+      "name": "Proof-Index.en.md",
+      "size": 3794,
+      "sha256": "5d82d5b0ff64a5c998ec62b10c165da497fd01687fde818974556710f9a03363"
+    },
+    {
+      "name": "Proofs.md",
+      "size": 256531,
+      "sha256": "7d3386bae2ab961d7b62da5e960bf0fb636563f119ce69fa25e2839547694ac5"
+    },
+    {
+      "name": "Prime-census.json",
+      "size": 2141242,
+      "sha256": "a27265055b9d7cff29f70b6ba701c9eef5326bbb7dd11bef90e4141c0112275a"
+    },
+    {
+      "name": "verify_small_fields.py",
+      "size": 724,
+      "sha256": "90410e0f23a80680011a03ee25288aa23667f811feca594c90e91e66c22ad49b"
+    },
+    {
+      "name": "LICENSING.md",
+      "size": 387,
+      "sha256": "529127d13052b88479ad7580cfdaf5e8e569746abbe129447059acc533640250"
+    },
+    {
+      "name": "SOFTWARE.md",
+      "size": 1683,
+      "sha256": "45bfa9852c5e86921055ec98307cc842694850f86e3b547a0184f03a5e559348"
+    },
+    {
+      "name": "proof-software/phase18-good-cylinder.py",
+      "size": 4375,
+      "sha256": "639f1091588bd03561b4a1145290be0c0dd94ef0a3af39c1dcd2a49e9146ef0e"
+    },
+    {
+      "name": "proof-software/phase19-embedded-theta.py",
+      "size": 4265,
+      "sha256": "dff5232c5b155a84b4fe9403b4b0decaa56f2c912d6c83723b7746789575231e"
+    },
+    {
+      "name": "proof-software/phase19-phase-law.py",
+      "size": 5941,
+      "sha256": "ec3a619797b208bdbcfd3f7c08d4113c76dd48d820d0e8698f39e12c261bb81b"
+    },
+    {
+      "name": "proof-software/phase19-theta-slots.py",
+      "size": 3440,
+      "sha256": "5da04c40bd317e70ad47ac69912203c28e4a9b0c12b17ee4e4b54705cb5deb1f"
+    },
+    {
+      "name": "proof-software/phase19-theta.py",
+      "size": 3851,
+      "sha256": "d58ff55b9c3e1c2d340219745672807dabdc24fe7c9e0a0e6868edbeb1fc8d9c"
+    },
+    {
+      "name": "proof-software/phase20-independent.py",
+      "size": 8237,
+      "sha256": "0054aa25ca28d8504b9be60b4e13c6e90d91f3522d26473ba5a657893e55cb0e"
+    },
+    {
+      "name": "proof-software/phase20-matching-polygon.py",
+      "size": 3526,
+      "sha256": "e121e52a903619a58781f45354c374cc0b5ba7c4605f24fe032d8f5e9b7a086f"
+    },
+    {
+      "name": "proof-software/phase21-compressed-bound.py",
+      "size": 5759,
+      "sha256": "616dbf48ac7de53d4ba58732f0149bb68fb1339ea71f7853b543535f528979e3"
+    },
+    {
+      "name": "proof-software/phase23-immersed-coloring.py",
+      "size": 4907,
+      "sha256": "9eaf6b3a5aa3d3ea99b4be328996e0d0b069d3b4559949ae126c3f98499d9556"
+    },
+    {
+      "name": "proof-software/phase24-exact.py",
+      "size": 9723,
+      "sha256": "8a72fbca0e393cdfaac47bd11f0d7b89fdf4cc78f644e3fa775d626918507bc7"
+    },
+    {
+      "name": "proof-software/phase24-reduced-scalar.py",
+      "size": 6441,
+      "sha256": "9fa9d9b71a7c61d16775493429090e21c82e2ebe8390258f8750627778dca5ca"
+    },
+    {
+      "name": "proof-software/phase24-scalar.py",
+      "size": 5143,
+      "sha256": "01d8da913c4f1605a3b4b4fa9bea812ebf537a1609202f45f0b608aff1730ad3"
+    },
+    {
+      "name": "proof-software/replay_census.py",
+      "size": 1740,
+      "sha256": "397de0f78b8336df4e48d70f1d65dbdff5e573b97b4629c95afb9dcc92061306"
+    },
+    {
+      "name": "Packing-source-1.0.0.zip",
+      "size": 1188551,
+      "sha256": "823ec36a3b678cc3ef6e86a0c7d20bf4d3a7fcad6ef6a54e2a3d9a2b2a7ea00d"
+    },
+    {
+      "name": "Proof-materials.zip",
+      "size": 651344,
+      "sha256": "9f059a709af7652b939059f5e905fa8be96fbcb3082f9a9c3d8beb742ac721ab"
+    }
+  ]
 }

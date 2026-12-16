@@ -16,3 +16,9 @@ Topics: splitter sets, finite group packings, group tilings, independence number
 
 - [Mathematical result reader](Article.en.md)
 - [Publication metadata](Publication.en.json)
+
+## Reproduce the results
+
+- [Proof index: find the exact page in each supplement](Proof-Index.en.md).
+- [Software and reproducibility instructions](SOFTWARE.md).
+- [Proof materials, exact solver and finite data](Proof-materials.zip).
