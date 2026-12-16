@@ -22,3 +22,5 @@ Topics: splitter sets, finite group packings, group tilings, independence number
 - [Proof index: find the exact page in each supplement](Proof-Index.en.md).
 - [Software and reproducibility instructions](SOFTWARE.md).
 - [Proof materials, exact solver and finite data](Proof-materials.zip).
+
+This work was carried out with substantial assistance from GPT-6.2.
