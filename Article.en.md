@@ -38,7 +38,7 @@ Transfer-matrix states store compatibility across neighboring rows. Exact windin
 
 ### 4. General shapes and perfect prime fields
 
-For a fixed rational shape, the large-prime packing ratio is the translation-packing density in its intrinsic exponent lattice. Perfect tiling of a finite field is a different event. For $\{1,2,3\}$ the natural density of perfectly tiled prime fields is $3/26$; for any fixed rational shape the density is rational after excluding finitely many bad reductions. The article gives an exact indexed-rectangle criterion in cyclic groups.
+For a fixed rational shape with positive ratios, the large-prime packing ratio is the translation-packing density in its intrinsic exponent lattice. Perfect tiling of a finite field is a different event. For $\{1,2,3\}$ the natural density of perfectly tiled prime fields is $3/26$; for any fixed rational shape the density is rational after excluding finitely many bad reductions. The article gives an exact indexed-rectangle criterion in cyclic groups.
 
 [Result in the English PDF](Article.en.pdf#page=3).
 

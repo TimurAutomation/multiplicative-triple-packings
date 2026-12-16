@@ -41,13 +41,13 @@
     "attachments": [
       {
         "name": "Article.en.pdf",
-        "sha256": "2d288489ccdd9c4551c05f1f4715e00b3b76e573105f3012fd0a99a7a1327b8c",
-        "size": 191671
+        "sha256": "7bd9517ed4fc374d0862e8a86df09eb0f83a400e3ce2d5a1c2176a75cc174f6a",
+        "size": 191675
       },
       {
         "name": "Proof-materials.zip",
-        "sha256": "27ca8bca4bd752c2d3b57e859baa35cdf6ce735f6ae39a40a57465b2cb01ec47",
-        "size": 1230021
+        "sha256": "a1b6f33115398b9e102c7f145af8b1e453c070fd22cc01434510d6d1a17d7b66",
+        "size": 1230071
       }
     ],
     "resource_type": "publication",
@@ -181,17 +181,17 @@
   "repository": "https://github.com/TimurAutomation/multiplicative-triple-packings",
   "manuscript": {
     "name": "Article.en.pdf",
-    "sha256": "2d288489ccdd9c4551c05f1f4715e00b3b76e573105f3012fd0a99a7a1327b8c",
-    "size": 191671,
+    "sha256": "7bd9517ed4fc374d0862e8a86df09eb0f83a400e3ce2d5a1c2176a75cc174f6a",
+    "size": 191675,
     "pages": 5,
     "source_name": "Article.en.tex",
-    "source_sha256": "f3ccfae3bf539415b7784b58ceacfbb827251917d6ab24f80c02cce5702fd945",
-    "source_size": 21357
+    "source_sha256": "530d87bec8245f23a48bb7b30d773e226a3ff6212657d59b24bd71e595185d0d",
+    "source_size": 21383
   },
   "proof_materials": {
     "name": "Proof-materials.zip",
-    "size": 1230021,
-    "sha256": "27ca8bca4bd752c2d3b57e859baa35cdf6ce735f6ae39a40a57465b2cb01ec47",
+    "size": 1230071,
+    "sha256": "a1b6f33115398b9e102c7f145af8b1e453c070fd22cc01434510d6d1a17d7b66",
     "media_type": "application/zip",
     "members": 33
   },
@@ -338,8 +338,8 @@
   "publication_status": "draft",
   "source_archive": {
     "name": "Packing-source-1.0.0.zip",
-    "size": 1230021,
-    "sha256": "27ca8bca4bd752c2d3b57e859baa35cdf6ce735f6ae39a40a57465b2cb01ec47",
+    "size": 1230071,
+    "sha256": "a1b6f33115398b9e102c7f145af8b1e453c070fd22cc01434510d6d1a17d7b66",
     "media_type": "application/zip",
     "members": 33
   },
@@ -685,18 +685,18 @@
   "asset_inventory": [
     {
       "name": "Article.en.md",
-      "sha256": "025fd4c15c88c9b4434621b8a6ab6060d6baef9572e1920802c81448f77f3d37",
-      "size": 4980
+      "sha256": "39976e8ef8a4cb93b4c4659ff3b647a7ef1fab44fd529b5539dacdcc906abcfc",
+      "size": 5001
     },
     {
       "name": "Article.en.pdf",
-      "sha256": "2d288489ccdd9c4551c05f1f4715e00b3b76e573105f3012fd0a99a7a1327b8c",
-      "size": 191671
+      "sha256": "7bd9517ed4fc374d0862e8a86df09eb0f83a400e3ce2d5a1c2176a75cc174f6a",
+      "size": 191675
     },
     {
       "name": "Article.en.tex",
-      "sha256": "f3ccfae3bf539415b7784b58ceacfbb827251917d6ab24f80c02cce5702fd945",
-      "size": 21357
+      "sha256": "530d87bec8245f23a48bb7b30d773e226a3ff6212657d59b24bd71e595185d0d",
+      "size": 21383
     },
     {
       "name": "CITATION.cff",
@@ -710,13 +710,13 @@
     },
     {
       "name": "Manuscript.en.md",
-      "sha256": "b447de1706a3602a91ac3a8c7978fea4dee87a6585a3e30966c65b66a4f858c2",
-      "size": 14312
+      "sha256": "b0211bac94fe814d7f594e350541ebbdc7912a766ae573d45d0dc82aa9288113",
+      "size": 14338
     },
     {
       "name": "Packing-source-1.0.0.zip",
-      "sha256": "27ca8bca4bd752c2d3b57e859baa35cdf6ce735f6ae39a40a57465b2cb01ec47",
-      "size": 1230021
+      "sha256": "a1b6f33115398b9e102c7f145af8b1e453c070fd22cc01434510d6d1a17d7b66",
+      "size": 1230071
     },
     {
       "name": "Prime-census.json",
@@ -750,8 +750,8 @@
     },
     {
       "name": "Proof-materials.zip",
-      "sha256": "27ca8bca4bd752c2d3b57e859baa35cdf6ce735f6ae39a40a57465b2cb01ec47",
-      "size": 1230021
+      "sha256": "a1b6f33115398b9e102c7f145af8b1e453c070fd22cc01434510d6d1a17d7b66",
+      "size": 1230071
     },
     {
       "name": "Proofs.md",
