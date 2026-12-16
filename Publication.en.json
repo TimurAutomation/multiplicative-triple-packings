@@ -41,13 +41,13 @@
     "attachments": [
       {
         "name": "Article.en.pdf",
-        "sha256": "7bd9517ed4fc374d0862e8a86df09eb0f83a400e3ce2d5a1c2176a75cc174f6a",
-        "size": 191675
+        "sha256": "b51b9f4c47d26dced245308811c4877232df806c734dd44769b4dd857a29fb9a",
+        "size": 192024
       },
       {
         "name": "Proof-materials.zip",
-        "sha256": "4750df0d603d7f19f2fe038aec2362d98d058a54b89e3cf5c0b35638da90d4aa",
-        "size": 1251575
+        "sha256": "0e999a7b4008f59a7d689198fc6373d5e8779dadc1f335b712a805afb2dea770",
+        "size": 1252163
       }
     ],
     "resource_type": "publication",
@@ -170,6 +170,12 @@
       "reference": "Olli Järviniemi and Joni Teräväinen, Composite values of shifted exponentials (2023).",
       "identifier": "10.1016/j.aim.2023.109187",
       "scheme": "doi"
+    },
+    {
+      "citation_key": "packing-candela-chamizo-cordoba",
+      "reference": "Pablo Candela, Fernando Chamizo, and Antonio Córdoba, On sets with missing differences in compact abelian groups (2025).",
+      "identifier": "https://arxiv.org/abs/2408.09301v4",
+      "scheme": "url"
     }
   ],
   "subject_codes": [
@@ -181,17 +187,17 @@
   "repository": "https://github.com/TimurAutomation/multiplicative-triple-packings",
   "manuscript": {
     "name": "Article.en.pdf",
-    "sha256": "7bd9517ed4fc374d0862e8a86df09eb0f83a400e3ce2d5a1c2176a75cc174f6a",
-    "size": 191675,
+    "sha256": "b51b9f4c47d26dced245308811c4877232df806c734dd44769b4dd857a29fb9a",
+    "size": 192024,
     "pages": 5,
     "source_name": "Article.en.tex",
-    "source_sha256": "530d87bec8245f23a48bb7b30d773e226a3ff6212657d59b24bd71e595185d0d",
-    "source_size": 21383
+    "source_sha256": "ada5abef65600dd9a1a8852a8b9582f38475cbbebe3019e1bdff2969a2c9bc00",
+    "source_size": 21623
   },
   "proof_materials": {
     "name": "Proof-materials.zip",
-    "size": 1251575,
-    "sha256": "4750df0d603d7f19f2fe038aec2362d98d058a54b89e3cf5c0b35638da90d4aa",
+    "size": 1252163,
+    "sha256": "0e999a7b4008f59a7d689198fc6373d5e8779dadc1f335b712a805afb2dea770",
     "media_type": "application/zip",
     "members": 35
   },
@@ -338,8 +344,8 @@
   "publication_status": "draft",
   "source_archive": {
     "name": "Packing-source-1.0.0.zip",
-    "size": 1251575,
-    "sha256": "4750df0d603d7f19f2fe038aec2362d98d058a54b89e3cf5c0b35638da90d4aa",
+    "size": 1252163,
+    "sha256": "0e999a7b4008f59a7d689198fc6373d5e8779dadc1f335b712a805afb2dea770",
     "media_type": "application/zip",
     "members": 35
   },
@@ -371,8 +377,8 @@
   "bibliography": {
     "citation_bibtex": "citation.bib",
     "citation_cff": "CITATION.cff",
-    "reference_count": 20,
-    "article_reference_count": 11
+    "reference_count": 21,
+    "article_reference_count": 12
   },
   "software": {
     "name": "Exact reduced-basis evaluator for multiplicative triple packings",
@@ -713,13 +719,13 @@
     },
     {
       "name": "Article.en.pdf",
-      "sha256": "7bd9517ed4fc374d0862e8a86df09eb0f83a400e3ce2d5a1c2176a75cc174f6a",
-      "size": 191675
+      "sha256": "b51b9f4c47d26dced245308811c4877232df806c734dd44769b4dd857a29fb9a",
+      "size": 192024
     },
     {
       "name": "Article.en.tex",
-      "sha256": "530d87bec8245f23a48bb7b30d773e226a3ff6212657d59b24bd71e595185d0d",
-      "size": 21383
+      "sha256": "ada5abef65600dd9a1a8852a8b9582f38475cbbebe3019e1bdff2969a2c9bc00",
+      "size": 21623
     },
     {
       "name": "CITATION.cff",
@@ -733,13 +739,13 @@
     },
     {
       "name": "Manuscript.en.md",
-      "sha256": "b0211bac94fe814d7f594e350541ebbdc7912a766ae573d45d0dc82aa9288113",
-      "size": 14338
+      "sha256": "0e237c4418d8a95a049cbe77fa55e116d327f384df01feedee4a101bc2e4afd8",
+      "size": 14647
     },
     {
       "name": "Packing-source-1.0.0.zip",
-      "sha256": "4750df0d603d7f19f2fe038aec2362d98d058a54b89e3cf5c0b35638da90d4aa",
-      "size": 1251575
+      "sha256": "0e999a7b4008f59a7d689198fc6373d5e8779dadc1f335b712a805afb2dea770",
+      "size": 1252163
     },
     {
       "name": "Prime-census.json",
@@ -773,8 +779,8 @@
     },
     {
       "name": "Proof-materials.zip",
-      "sha256": "4750df0d603d7f19f2fe038aec2362d98d058a54b89e3cf5c0b35638da90d4aa",
-      "size": 1251575
+      "sha256": "0e999a7b4008f59a7d689198fc6373d5e8779dadc1f335b712a805afb2dea770",
+      "size": 1252163
     },
     {
       "name": "Proofs.md",
