@@ -105,10 +105,10 @@
   "repository": "https://github.com/TimurAutomation/multiplicative-triple-packings",
   "manuscript": {
     "name": "Article.en.pdf",
-    "sha256": "390e2009b71ffc0d0ebe84191f931e9807beeac083edfcc09b49d3765c837800",
+    "sha256": "b18415e22f462049d97e3fe06103be2dbb2cc4fbbe5e26376ce042ec630f8742",
     "pages": 5,
     "source_name": "Article.en.tex",
-    "source_sha256": "b5497badb496e6e0cb090dada8bbb6b9f1d1e9ca9e9131f65db408bb40d247ee"
+    "source_sha256": "13e40ce82b12e6f11711b9ce12d7dd392b0e2d08ac4681ab5ad2d29489c5cd53"
   },
   "proof_materials": {
     "name": "Proof-materials.zip",
@@ -208,6 +208,6 @@
   "publication_status": "draft",
   "source_archive": {
     "name": "Packing-source-1.0.0.zip",
-    "sha256": "737cbd753cd754b96e0e6560c5f4503325d868a3814619e46dcc3dd6b69c4318"
+    "sha256": "f8aba48cd2aa344b975332003de09efec2bd7e330af835b604580addff7fc678"
   }
 }
