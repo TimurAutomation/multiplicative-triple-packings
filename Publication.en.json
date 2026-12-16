@@ -46,8 +46,8 @@
       },
       {
         "name": "Proof-materials.zip",
-        "sha256": "8bc1860203bb1d9548e63910c13d924ae6d81bc2733463becd76f73484d7e202",
-        "size": 1252193
+        "sha256": "4750df0d603d7f19f2fe038aec2362d98d058a54b89e3cf5c0b35638da90d4aa",
+        "size": 1251575
       }
     ],
     "resource_type": "publication",
@@ -190,8 +190,8 @@
   },
   "proof_materials": {
     "name": "Proof-materials.zip",
-    "size": 1252193,
-    "sha256": "8bc1860203bb1d9548e63910c13d924ae6d81bc2733463becd76f73484d7e202",
+    "size": 1251575,
+    "sha256": "4750df0d603d7f19f2fe038aec2362d98d058a54b89e3cf5c0b35638da90d4aa",
     "media_type": "application/zip",
     "members": 35
   },
@@ -318,12 +318,12 @@
   "proof_supplements": [
     {
       "name": "Proof-Supplement-I.en.pdf",
-      "sha256": "9b90f45bb2adcbbfc2ba841e47c11f9486cf6c3fb4b544edab146a11449ac559",
-      "size": 185893,
+      "sha256": "792ff5fc7b8bc75e52f661739a633722c9b8a5dfb2ac7c41348c097103975d63",
+      "size": 185432,
       "pages": 39,
       "source_name": "Proof-Supplement-I.en.tex",
-      "source_sha256": "39fdc19372ce249e49ccce1e642c2e9bec768a7a2b065ce1dc1cbac93c7bb08b",
-      "source_size": 150317
+      "source_sha256": "65383817c41347549177cae63e6d78bdba884d5b28e1df669422f295f485f36c",
+      "source_size": 150170
     },
     {
       "name": "Proof-Supplement-II.en.pdf",
@@ -338,8 +338,8 @@
   "publication_status": "draft",
   "source_archive": {
     "name": "Packing-source-1.0.0.zip",
-    "size": 1252193,
-    "sha256": "8bc1860203bb1d9548e63910c13d924ae6d81bc2733463becd76f73484d7e202",
+    "size": 1251575,
+    "sha256": "4750df0d603d7f19f2fe038aec2362d98d058a54b89e3cf5c0b35638da90d4aa",
     "media_type": "application/zip",
     "members": 35
   },
@@ -738,8 +738,8 @@
     },
     {
       "name": "Packing-source-1.0.0.zip",
-      "sha256": "8bc1860203bb1d9548e63910c13d924ae6d81bc2733463becd76f73484d7e202",
-      "size": 1252193
+      "sha256": "4750df0d603d7f19f2fe038aec2362d98d058a54b89e3cf5c0b35638da90d4aa",
+      "size": 1251575
     },
     {
       "name": "Prime-census.json",
@@ -753,13 +753,13 @@
     },
     {
       "name": "Proof-Supplement-I.en.pdf",
-      "sha256": "9b90f45bb2adcbbfc2ba841e47c11f9486cf6c3fb4b544edab146a11449ac559",
-      "size": 185893
+      "sha256": "792ff5fc7b8bc75e52f661739a633722c9b8a5dfb2ac7c41348c097103975d63",
+      "size": 185432
     },
     {
       "name": "Proof-Supplement-I.en.tex",
-      "sha256": "39fdc19372ce249e49ccce1e642c2e9bec768a7a2b065ce1dc1cbac93c7bb08b",
-      "size": 150317
+      "sha256": "65383817c41347549177cae63e6d78bdba884d5b28e1df669422f295f485f36c",
+      "size": 150170
     },
     {
       "name": "Proof-Supplement-II.en.pdf",
@@ -773,8 +773,8 @@
     },
     {
       "name": "Proof-materials.zip",
-      "sha256": "8bc1860203bb1d9548e63910c13d924ae6d81bc2733463becd76f73484d7e202",
-      "size": 1252193
+      "sha256": "4750df0d603d7f19f2fe038aec2362d98d058a54b89e3cf5c0b35638da90d4aa",
+      "size": 1251575
     },
     {
       "name": "Proofs.md",
