@@ -4,7 +4,9 @@ Timur Bakhodirkhodzhaev · [ORCID](https://orcid.org/0009-0009-0068-8582)
 
 [DOI 10.5281/zenodo.25262790](https://doi.org/10.5281/zenodo.25262790)
 
-- [English PDF](Article.en.pdf) · [TeX source](Article.en.tex)
+- [English article](Article.en.pdf) ([TeX](Article.en.tex))
+- [Proof Supplement I](Proof-Supplement-I.en.pdf) ([TeX](Proof-Supplement-I.en.tex))
+- [Proof Supplement II](Proof-Supplement-II.en.pdf) ([TeX](Proof-Supplement-II.en.tex))
 - [Manuscript text](Manuscript.en.md): exact formula, finite and asymptotic results, and bibliography.
 - [Proof companion](Proofs.md): proofs and auxiliary results.
 - [Prime census](Prime-census.json): 12,249 existing finite results, documentary data rather than evidence for the asymptotic mean.

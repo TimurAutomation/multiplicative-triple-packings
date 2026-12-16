@@ -11,10 +11,17 @@
   "keywords": [
     "splitter sets",
     "packing sets",
-    "finite group tilings",
-    "triangular lattice",
     "multiplicative translates",
-    "prime-field density"
+    "finite fields",
+    "triangular lattices",
+    "finite group tilings",
+    "lattice quotients",
+    "independence number",
+    "transfer matrices",
+    "Burnside orbit counting",
+    "prime-field density",
+    "Chebotarev density theorem",
+    "fixed-dimensional integer programming"
   ],
   "github_topics": [
     "splitter-sets",
@@ -82,6 +89,11 @@
       "identifier": "10.1007/s00605-004-0273-0",
       "scheme": "doi",
       "reference": "Pietro Corvaja and Umberto Zannier, A lower bound for the height of a rational function at S-unit points (2005)."
+    },
+    {
+      "identifier": "https://github.com/TimurAutomation/multiplicative-triple-packings",
+      "scheme": "url",
+      "reference": "Timur Bakhodirkhodzhaev, Multiplicative Triple Packings: article sources, proofs and exact census (2026)."
     }
   ],
   "subject_codes": [
@@ -93,12 +105,14 @@
   "repository": "https://github.com/TimurAutomation/multiplicative-triple-packings",
   "manuscript": {
     "name": "Article.en.pdf",
-    "sha256": "aef9aaed9bc3bd20598bbb101f0239ea663557cad7faa2b706a0f3f1394cb4de",
-    "pages": 80
+    "sha256": "31eec0baa1ca153c2b0a186351bbf274de9da3eaaf473defa8ab8be9d9cd38d3",
+    "pages": 6,
+    "source_name": "Article.en.tex",
+    "source_sha256": "b2e4054b2e6634e4533e3435595e3321afb6903baa23459b94397247eeb7ba8b"
   },
   "proof_materials": {
     "name": "Proof-materials.zip",
-    "sha256": "a27cd33080f19a519e16d7e16ae4bff2dad25893e37dec0da1399a2f8e3aae14"
+    "sha256": "f9582d0e947dec624d558db0f9419e26007eecd882332af03cf7794089d73a2d"
   },
   "topics": [
     {
@@ -111,7 +125,7 @@
       "slug": "exact-finite-maximum",
       "title": "A universal exact formula and construction",
       "context": "Can the exact packing maximum be calculated without enumerating all candidate packings?",
-      "pdf_page": 1
+      "pdf_page": 2
     },
     {
       "slug": "counting-and-finite-structures",
@@ -129,10 +143,71 @@
       "slug": "pointwise-and-average-convergence",
       "title": "Convergence, pointwise and on average",
       "context": "How far from one third can the ratio be, and how fast does the deficit fall?",
-      "pdf_page": 3
+      "pdf_page": 4
     }
   ],
   "pages": {
     "status": "not_deployed"
+  },
+  "copyright": "Copyright © 2026 by Timur Bakhodirkhodzhaev",
+  "copyright_scope": "The copyright notice applies only to original contributions in which the named author holds copyright. Third-party materials retain their own rights and licenses.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/TimurAutomation/multiplicative-triple-packings",
+      "scheme": "url",
+      "relation_type": {
+        "id": "issupplementedby",
+        "title": {
+          "de": "Wird ergänzt durch",
+          "en": "Is supplemented by"
+        }
+      },
+      "resource_type": {
+        "id": "software",
+        "title": {
+          "de": "Software",
+          "en": "Software"
+        }
+      }
+    },
+    {
+      "identifier": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/",
+      "scheme": "url",
+      "relation_type": {
+        "id": "isdescribedby",
+        "title": {
+          "de": "Wird beschrieben von",
+          "en": "Is described by"
+        }
+      },
+      "resource_type": {
+        "id": "other",
+        "title": {
+          "de": "Sonstige",
+          "en": "Other"
+        }
+      }
+    }
+  ],
+  "proof_supplements": [
+    {
+      "name": "Proof-Supplement-I.en.pdf",
+      "sha256": "93598b2cf3af14e65d05aa5cad0e6d0ae7a54c954fa995ee49b3ff02ac473115",
+      "pages": 39,
+      "source_name": "Proof-Supplement-I.en.tex",
+      "source_sha256": "d1429c15a0804acbd49e220b6794751dd766b35371a3cf1341e9eb14d7a3064c"
+    },
+    {
+      "name": "Proof-Supplement-II.en.pdf",
+      "sha256": "d4c91d1d25ec8cd1cee95f0503ada3a65a49283f0256f4983d385e5875b14241",
+      "pages": 40,
+      "source_name": "Proof-Supplement-II.en.tex",
+      "source_sha256": "66a66483936606bcb156e521ab3e4781edee0b8128cb366a05d8f50f5ca7052d"
+    }
+  ],
+  "publication_status": "draft",
+  "source_archive": {
+    "name": "Packing-source-1.0.0.zip",
+    "sha256": "9639bd055631575fadc37d6ffde295079c44f6320b311f276b72f8dd15284b8c"
   }
 }

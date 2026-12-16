@@ -4,10 +4,17 @@
   "keywords": [
     "splitter sets",
     "packing sets",
-    "finite group tilings",
-    "triangular lattice",
     "multiplicative translates",
-    "prime-field density"
+    "finite fields",
+    "triangular lattices",
+    "finite group tilings",
+    "lattice quotients",
+    "independence number",
+    "transfer matrices",
+    "Burnside orbit counting",
+    "prime-field density",
+    "Chebotarev density theorem",
+    "fixed-dimensional integer programming"
   ],
   "msc": [
     "05B40",
@@ -19,5 +26,6 @@
   "author": {
     "name": "Bakhodirkhodzhaev, Timur",
     "orcid": "0009-0009-0068-8582"
-  }
+  },
+  "copyright": "Copyright © 2026 by Timur Bakhodirkhodzhaev"
 }

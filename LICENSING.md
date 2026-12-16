@@ -1,3 +1,7 @@
-# Proposed rights for owner review
+# Copyright and license
 
-Original manuscript and accompanying mathematical exposition: CC BY 4.0. Third-party sources retain their respective rights. Final release and rights are subject to approval.
+Copyright © 2026 by Timur Bakhodirkhodzhaev.
+
+The copyright notice applies only to original contributions in which the named author holds copyright. Third-party materials retain their own rights and licenses.
+
+Original contributions are available under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).

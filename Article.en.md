@@ -20,7 +20,7 @@ The upper bound starts with counting. The lower bound builds a three-color class
 
 For every finite two-generator quotient with distinct shape elements, the maximum packing size is $(N-h)/3$, where $h$ is the six-form minimum in the article. The finite answer is exact; the construction attains the optimum. For prime-field triple packings multiply the component answer by its coset count.
 
-[Result in the English PDF](Article.en.pdf#page=1).
+[Result in the English PDF](Article.en.pdf#page=2).
 
 #### Proof and scope
 
@@ -50,7 +50,7 @@ The packing limit comes from comparing finite quotients with lattice boxes. For 
 
 For $\Delta(q)=1/3-M(q)/(q-1)$, the effective upper bound is $(3+2\sqrt 3)\log(3)/(9\log q)$, with stronger asymptotic upper coefficient $\log(3)/3$. For fixed multipliers 2 and 3, the optimal mean exponent remains open. A different random-multiplier model has a proven mean order $N^{-1/2}$.
 
-[Result in the English PDF](Article.en.pdf#page=3).
+[Result in the English PDF](Article.en.pdf#page=4).
 
 #### Proof and scope
 
@@ -60,8 +60,12 @@ The marked lattice and its short relations control the deficit pointwise. The fi
 
 The manuscript gives exact finite values, limiting density and finite counting results. The fixed-multiplier mean exponent remains open.
 
+## Proof materials
+
+[Proof Supplement I](Proof-Supplement-I.en.pdf) · [Proof Supplement II](Proof-Supplement-II.en.pdf).
+
 ## Keywords
 
-splitter sets, packing sets, finite group tilings, triangular lattice, multiplicative translates, prime-field density.
+splitter sets, packing sets, multiplicative translates, finite fields, triangular lattices, finite group tilings, lattice quotients, independence number, transfer matrices, Burnside orbit counting, prime-field density, Chebotarev density theorem, fixed-dimensional integer programming.
 
-MSC2020: 05B40, 05C69, 11T71.
+MSC2020: 05B40 (primary); 05C69, 11T71 (secondary).
