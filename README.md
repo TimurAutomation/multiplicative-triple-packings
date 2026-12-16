@@ -15,13 +15,13 @@ Timur Bakhodirkhodzhaev · [ORCID](https://orcid.org/0009-0009-0068-8582)
 Topics: splitter sets, finite group packings, group tilings, independence numbers, and prime-field densities.
 
 - [Mathematical result reader](Article.en.md)
-- [Publication metadata](Publication.en.json)
+- [Publication metadata](Publication-metadata.json)
 
 ## Reproduce the results
 
 - [Proof index: find the exact page in each supplement](Proof-Index.en.md).
 - [Software and reproducibility instructions](SOFTWARE.md).
-- [Proof materials, exact solver and finite data](Proof-materials.zip).
+- The proof-materials archive includes both supplements, TeX, exact solver and finite data.
 
 This work was carried out with substantial assistance from GPT-6.2.
 

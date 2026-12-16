@@ -38,7 +38,14 @@
         ],
         "language": "eng"
       }
-    }
+    },
+    "discovery": {
+      "scholar": {
+        "landing_url_planned": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/",
+        "pdf_url_planned": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Article.en.pdf"
+      }
+    },
+    "publisher": "Zenodo"
   },
   "localized_metadata": {
     "en": {

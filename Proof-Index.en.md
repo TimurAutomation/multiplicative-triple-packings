@@ -45,7 +45,7 @@ The five research questions link to the corresponding parts of the article. The 
 
 ## Convergence, pointwise and on average
 
-[Article, page 3](Article.en.pdf#page=3)
+[Article, page 4](Article.en.pdf#page=4)
 
 - [Thin tori, transport and winding](Proofs.md#thin-tori) · [Supplement I, page 26](Proof-Supplement-I.en.pdf#page=26)
 - [Primitive relations and the fixed-multiplier mean](Proofs.md#prime-mean) · [Supplement II, page 31](Proof-Supplement-II.en.pdf#page=31)
