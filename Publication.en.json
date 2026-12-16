@@ -46,8 +46,8 @@
       },
       {
         "name": "Proof-materials.zip",
-        "sha256": "a1b6f33115398b9e102c7f145af8b1e453c070fd22cc01434510d6d1a17d7b66",
-        "size": 1230071
+        "sha256": "74deda6b13d0bfd70a94b449a66d269238a3804452d5c25d50a196f2c812b5cb",
+        "size": 1252124
       }
     ],
     "resource_type": "publication",
@@ -190,10 +190,10 @@
   },
   "proof_materials": {
     "name": "Proof-materials.zip",
-    "size": 1230071,
-    "sha256": "a1b6f33115398b9e102c7f145af8b1e453c070fd22cc01434510d6d1a17d7b66",
+    "size": 1252124,
+    "sha256": "74deda6b13d0bfd70a94b449a66d269238a3804452d5c25d50a196f2c812b5cb",
     "media_type": "application/zip",
-    "members": 33
+    "members": 35
   },
   "topics": [
     {
@@ -338,10 +338,10 @@
   "publication_status": "draft",
   "source_archive": {
     "name": "Packing-source-1.0.0.zip",
-    "size": 1230071,
-    "sha256": "a1b6f33115398b9e102c7f145af8b1e453c070fd22cc01434510d6d1a17d7b66",
+    "size": 1252124,
+    "sha256": "74deda6b13d0bfd70a94b449a66d269238a3804452d5c25d50a196f2c812b5cb",
     "media_type": "application/zip",
-    "members": 33
+    "members": 35
   },
   "schema": "open-math-lab.publication-manifest/v1",
   "profile": "FULL",
@@ -358,7 +358,8 @@
   "license": {
     "id": "cc-by-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "file": "LICENSING.md"
+    "file": "LICENSE-CC-BY-4.0.txt",
+    "scope": "Original article, proof exposition, manuscript sources, figures and accompanying research data, where rights are held."
   },
   "msc2020": {
     "primary": "05B40",
@@ -454,6 +455,28 @@
       "name": "source-sha256.json",
       "size": 1174,
       "sha256": "e98fb9dcff1f696a0b9fcb5abadb2fd71711ac478344d55d75ae594e64c34a0b"
+    },
+    "license": {
+      "id": "Apache-2.0",
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "file": "LICENSE-APACHE-2.0.txt",
+      "scope": "Original Python proof and verification software only, where rights are held.",
+      "paths": [
+        "proof-software/phase18-good-cylinder.py",
+        "proof-software/phase19-embedded-theta.py",
+        "proof-software/phase19-phase-law.py",
+        "proof-software/phase19-theta-slots.py",
+        "proof-software/phase19-theta.py",
+        "proof-software/phase20-independent.py",
+        "proof-software/phase20-matching-polygon.py",
+        "proof-software/phase21-compressed-bound.py",
+        "proof-software/phase23-immersed-coloring.py",
+        "proof-software/phase24-exact.py",
+        "proof-software/phase24-reduced-scalar.py",
+        "proof-software/phase24-scalar.py",
+        "proof-software/replay_census.py",
+        "verify_small_fields.py"
+      ]
     }
   },
   "data": [
@@ -700,13 +723,13 @@
     },
     {
       "name": "CITATION.cff",
-      "sha256": "491c7fc0f1384acf2841bf6b5054c3a04a2cd245b5e3ca2f494be7ef69e0b477",
-      "size": 648
+      "sha256": "d80ac83e09f53aa600d177e61d2d8de8448307cb24c5786856928f61bf94cd4e",
+      "size": 766
     },
     {
       "name": "LICENSING.md",
-      "sha256": "529127d13052b88479ad7580cfdaf5e8e569746abbe129447059acc533640250",
-      "size": 387
+      "sha256": "a1c4dbe0f7b412dc039b0ac482e654747f64b124269f8d72d8728068a7e95d0b",
+      "size": 1128
     },
     {
       "name": "Manuscript.en.md",
@@ -715,8 +738,8 @@
     },
     {
       "name": "Packing-source-1.0.0.zip",
-      "sha256": "a1b6f33115398b9e102c7f145af8b1e453c070fd22cc01434510d6d1a17d7b66",
-      "size": 1230071
+      "sha256": "74deda6b13d0bfd70a94b449a66d269238a3804452d5c25d50a196f2c812b5cb",
+      "size": 1252124
     },
     {
       "name": "Prime-census.json",
@@ -750,8 +773,8 @@
     },
     {
       "name": "Proof-materials.zip",
-      "sha256": "a1b6f33115398b9e102c7f145af8b1e453c070fd22cc01434510d6d1a17d7b66",
-      "size": 1230071
+      "sha256": "74deda6b13d0bfd70a94b449a66d269238a3804452d5c25d50a196f2c812b5cb",
+      "size": 1252124
     },
     {
       "name": "Proofs.md",
@@ -760,28 +783,28 @@
     },
     {
       "name": "Publication-metadata.json",
-      "sha256": "6fc159eb6b8c9fc3ae339c0170919a07d5aa77eac1d037b941ecc6f0bd74964e",
-      "size": 3978
+      "sha256": "65d14ef9b777c45c3ecfa70b08b8d85f9288f27a27654ac150fb1431ff9fb838",
+      "size": 5139
     },
     {
       "name": "README.md",
-      "sha256": "633f6118626d8d76db3b7afcec2f287ab22df315c5b1fe7ba9a33dc0163d4205",
-      "size": 1604
+      "sha256": "a8214a0d97d85643075c0427814e4568ff2fb0261481272969c529869e5bc7fe",
+      "size": 1843
     },
     {
       "name": "SOFTWARE.md",
-      "sha256": "45bfa9852c5e86921055ec98307cc842694850f86e3b547a0184f03a5e559348",
-      "size": 1683
+      "sha256": "d56e68a027ee5449bc171c497f2a0274f17ed89bc67d0121c315027e8d047b62",
+      "size": 1896
     },
     {
       "name": "article-metadata.json",
-      "sha256": "08021d13d12d0d808269d789667f58cc6c9586bfd96fe2e567483b0920c2fd16",
-      "size": 2349
+      "sha256": "a978624369b1e2e1e2bc64730a9f313d61a8cda2e34d20e6f3d3efb4a1652d35",
+      "size": 3432
     },
     {
       "name": "citation.bib",
-      "sha256": "9cef6fd4f277770d39b01efad1e989f6754c56afe1a1cfafe75875b8ada6c426",
-      "size": 224
+      "sha256": "ca935c82925a3115efb059a74e9f8d33cb4264202b0203a64caf632e900ccd4d",
+      "size": 540
     },
     {
       "name": "proof-software/phase18-good-cylinder.py",
@@ -857,6 +880,16 @@
       "name": "verify_small_fields.py",
       "sha256": "90410e0f23a80680011a03ee25288aa23667f811feca594c90e91e66c22ad49b",
       "size": 724
+    },
+    {
+      "name": "LICENSE-APACHE-2.0.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    {
+      "name": "LICENSE-CC-BY-4.0.txt",
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "size": 18657
     }
   ],
   "archived_metadata": "Publication-metadata.json"

@@ -26,3 +26,7 @@ Topics: splitter sets, finite group packings, group tilings, independence number
 This work was carried out with substantial assistance from GPT-6.2.
 
 Build requirements: use pdfLaTeX with the Latin Modern package for the article, and XeLaTeX with Latin Modern Roman for the proof supplements. Compile each twice to resolve cross-references.
+
+## Licenses
+
+The article and original research materials are [CC BY 4.0](LICENSE-CC-BY-4.0.txt). The original Python proof and verification code is [Apache-2.0](LICENSE-APACHE-2.0.txt). See the [file-by-file license scope](LICENSING.md).

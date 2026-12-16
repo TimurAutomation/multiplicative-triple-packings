@@ -45,7 +45,35 @@
         "pdf_url_planned": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Article.en.pdf"
       }
     },
-    "publisher": "Zenodo"
+    "publisher": "Zenodo",
+    "license": {
+      "id": "cc-by-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "file": "LICENSE-CC-BY-4.0.txt",
+      "scope": "Original article, proof exposition, manuscript sources, figures and accompanying research data, where rights are held."
+    },
+    "software_license": {
+      "id": "Apache-2.0",
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "file": "LICENSE-APACHE-2.0.txt",
+      "scope": "Original Python proof and verification software only, where rights are held.",
+      "paths": [
+        "proof-software/phase18-good-cylinder.py",
+        "proof-software/phase19-embedded-theta.py",
+        "proof-software/phase19-phase-law.py",
+        "proof-software/phase19-theta-slots.py",
+        "proof-software/phase19-theta.py",
+        "proof-software/phase20-independent.py",
+        "proof-software/phase20-matching-polygon.py",
+        "proof-software/phase21-compressed-bound.py",
+        "proof-software/phase23-immersed-coloring.py",
+        "proof-software/phase24-exact.py",
+        "proof-software/phase24-reduced-scalar.py",
+        "proof-software/phase24-scalar.py",
+        "proof-software/replay_census.py",
+        "verify_small_fields.py"
+      ]
+    }
   },
   "localized_metadata": {
     "en": {

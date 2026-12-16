@@ -12,4 +12,4 @@ For a component specify the cyclic order N and two distinct nonzero shifts a and
 
 The census replay recomputes prime coordinates and the exact optimum from scratch, comparing them with each archived answer. Five small prime cases also use a separate literal conflict-graph verifier and check that the constructive witness has disjoint translates. These checks cover finite results, not the asymptotic claims. Definitions and full mathematical arguments are in the article and its supplements.
 
-See LICENSING.md for rights and attribution.
+The original Python software is licensed under [Apache-2.0](LICENSE-APACHE-2.0.txt); see [rights and attribution](LICENSING.md). Use the software entry in [citation.bib](citation.bib) to cite the evaluator, and the article entry when citing the mathematics.
