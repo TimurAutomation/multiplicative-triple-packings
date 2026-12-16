@@ -47,5 +47,6 @@
     "repository": "https://github.com/TimurAutomation/multiplicative-triple-packings",
     "entry_point": "proof-software/phase24-reduced-scalar.py"
   },
-  "canonical_landing": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/"
+  "canonical_landing": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/",
+  "resource_type": "publication"
 }

@@ -1,6 +1,6 @@
 # Proof index
 
-This index locates the detailed proofs and auxiliary results, grouped by the five research questions.
+The five research questions link to the corresponding parts of the article. The entries below locate the detailed proofs and auxiliary results.
 
 ## The packing problem, finite bounds, and V.4/V.5
 
@@ -21,7 +21,7 @@ This index locates the detailed proofs and auxiliary results, grouped by the fiv
 - [Compact certificates and unimodular sufficiency](Proofs.md#compact-certificates) · [Supplement II, page 6](Proof-Supplement-II.en.pdf#page=6)
 - [Signed contraction and constructive attainment](Proofs.md#construction) · [Supplement II, page 8](Proof-Supplement-II.en.pdf#page=8)
 - [Six linear forms and the marked-lattice gauge](Proofs.md#scalar) · [Supplement II, page 11](Proof-Supplement-II.en.pdf#page=11)
-- [The reduced-basis evaluator](Proofs.md#reduced-basis) · [Supplement II, page 14](Proof-Supplement-II.en.pdf#page=14)
+- [The reduced-basis evaluator](Proofs.md#reduced-basis) · [Supplement II, page 13](Proof-Supplement-II.en.pdf#page=13)
 
 ## Other finite theorems
 
@@ -41,7 +41,7 @@ This index locates the detailed proofs and auxiliary results, grouped by the fiv
 - [Translation-packing limits and three-element shapes](Proofs.md#shape-limits) · [Supplement II, page 17](Proof-Supplement-II.en.pdf#page=17)
 - [Bad relations and prime-cardinality tilings](Proofs.md#defect-and-prime-cardinality) · [Supplement II, page 18](Proof-Supplement-II.en.pdf#page=18)
 - [Exact tiling criteria for prime-power cardinalities](Proofs.md#prime-powers) · [Supplement II, page 21](Proof-Supplement-II.en.pdf#page=21)
-- [Prime-power valuation automata](Proofs.md#valuation-automaton) · [Supplement II, page 24](Proof-Supplement-II.en.pdf#page=24)
+- [Prime-power valuation automata](Proofs.md#valuation-automaton) · [Supplement II, page 23](Proof-Supplement-II.en.pdf#page=23)
 
 ## Convergence, pointwise and on average
 

@@ -51,34 +51,44 @@
       },
       {
         "name": "Proof-Supplement-I.en.pdf",
-        "size": 183342,
-        "sha256": "0274caeca82de1afdcc8ab7e689f4d61c81b78c1829781e8521b263a0605baed"
+        "size": 184417,
+        "sha256": "a7cff5160b79a7e075089bca54fe8e73c28912e80949b14a43105b6b903fa734"
       },
       {
         "name": "Proof-Supplement-I.en.tex",
-        "size": 148897,
-        "sha256": "129bf1c1bb48c99cce5b2a0f81fc1374f8615f029cdd8a20fd6fb7038619f1ae"
+        "size": 149967,
+        "sha256": "bfd93dccf897b81501b54eadaf35e3063b0f522a0b40b89cfdcfb3aff1bda4c5"
       },
       {
         "name": "Proof-Supplement-II.en.pdf",
-        "size": 180674,
-        "sha256": "b88acb1853446f4f828a082e9fd7e50933ca97cb25fc4839637878c2426c54e2"
+        "size": 186605,
+        "sha256": "5fc0fe63f4bb26d92a09409e2e870b0c1a755c849df574a9506198e6f6bff2d3"
       },
       {
         "name": "Proof-Supplement-II.en.tex",
-        "size": 150867,
-        "sha256": "4bb6be9fa1516f2734898c1799c5eb7aac8cccbbdddda40b3724f5bc89d53486"
+        "size": 151796,
+        "sha256": "e3851563bbadd1f2511e7d292df1eb60e30cd5de9f6164c2d8a89f953653884b"
       },
       {
         "name": "Packing-source-1.0.0.zip",
-        "size": 1189285,
-        "sha256": "bc019e571dd8f54263daec4ed78eee640bfc0403483f00de96bc32a7e4d6b1bc"
+        "size": 1098996,
+        "sha256": "08667acc1a4a66590212bb9f76f3c3ab4c6e25600b87183d7959d57498116fbc"
       },
       {
         "name": "Proof-materials.zip",
-        "size": 652078,
-        "sha256": "88c25f772b915e5b778f6ff54eb86aa100feda9516a6fca90bd0d2efa7cd251d"
+        "size": 553444,
+        "sha256": "09e1a7130203fd0c9f39bcc2f1c6ac8abbb47d67e65bdeadf628bd47bdf285aa"
       }
+    ],
+    "resource_type": "publication",
+    "msc_subjects": [
+      "MSC 05B40",
+      "MSC 05C69",
+      "MSC 11T71"
+    ],
+    "code_repository": "https://github.com/TimurAutomation/multiplicative-triple-packings",
+    "programming_languages": [
+      "python"
     ]
   },
   "references": [
@@ -136,6 +146,60 @@
       "identifier": "https://github.com/TimurAutomation/multiplicative-triple-packings",
       "scheme": "url",
       "reference": "Timur Bakhodirkhodzhaev, Multiplicative Triple Packings: article sources, proofs and exact census (2026)."
+    },
+    {
+      "citation_key": "packing-tijdeman",
+      "reference": "R. Tijdeman, Decomposition of the integers as a direct sum of two subsets, London Mathematical Society Lecture Note Series 215, 261–276 (1995).",
+      "identifier": "10.1017/CBO9780511661990.016",
+      "scheme": "doi"
+    },
+    {
+      "citation_key": "packing-sands",
+      "reference": "A. Sands, On Keller’s conjecture for certain cyclic groups, Proceedings of the Edinburgh Mathematical Society 22(1) (1979).",
+      "identifier": "10.1017/S0013091500027747",
+      "scheme": "doi"
+    },
+    {
+      "citation_key": "packing-pappalardi",
+      "reference": "Francesco Pappalardi, On the Order of Finitely Generated Subgroups of Q* (mod p) and Divisors of p-1, Journal of Number Theory 57, 207–222 (1996).",
+      "identifier": "10.1006/jnth.1996.0044",
+      "scheme": "doi"
+    },
+    {
+      "citation_key": "packing-woods",
+      "reference": "Kevin Woods, Presburger Arithmetic, Rational Generating Functions, and Quasi-Polynomials, Journal of Symbolic Logic 80, 433–449 (2015).",
+      "identifier": "10.1017/jsl.2015.4",
+      "scheme": "doi"
+    },
+    {
+      "citation_key": "packing-newman",
+      "reference": "Donald J. Newman, Tesselation of integers, Journal of Number Theory 9, 107–111 (1977).",
+      "identifier": "10.1016/0022-314X(77)90054-3",
+      "scheme": "doi"
+    },
+    {
+      "citation_key": "packing-coven-meyerowitz",
+      "reference": "Ethan M. Coven and Aaron Meyerowitz, Tiling the integers with translates of one finite set (1999).",
+      "identifier": "https://arxiv.org/abs/math/9802122v1",
+      "scheme": "url"
+    },
+    {
+      "citation_key": "packing-horak-kim",
+      "reference": "Peter Horak and Dongryul Kim, Algebraic Method in Tilings (2016).",
+      "identifier": "https://arxiv.org/abs/1603.00051",
+      "scheme": "url"
+    },
+    {
+      "citation_key": "packing-agrawal-pollack",
+      "reference": "Komal Agrawal and Paul Pollack, Finite sets containing near-primitive roots (2021).",
+      "identifier": "10.1016/j.jnt.2021.02.004",
+      "scheme": "doi"
+    },
+    {
+      "citation_key": "packing-jarviniemi-teravainen",
+      "reference": "Olli Järviniemi and Joni Teräväinen, Composite values of shifted exponentials (2023).",
+      "identifier": "10.1016/j.aim.2023.109187",
+      "scheme": "doi"
     }
   ],
   "subject_codes": [
@@ -156,8 +220,8 @@
   },
   "proof_materials": {
     "name": "Proof-materials.zip",
-    "size": 652078,
-    "sha256": "88c25f772b915e5b778f6ff54eb86aa100feda9516a6fca90bd0d2efa7cd251d",
+    "size": 553444,
+    "sha256": "09e1a7130203fd0c9f39bcc2f1c6ac8abbb47d67e65bdeadf628bd47bdf285aa",
     "media_type": "application/zip",
     "members": 20
   },
@@ -284,34 +348,34 @@
   "proof_supplements": [
     {
       "name": "Proof-Supplement-I.en.pdf",
-      "size": 183342,
-      "sha256": "0274caeca82de1afdcc8ab7e689f4d61c81b78c1829781e8521b263a0605baed",
+      "size": 184417,
+      "sha256": "a7cff5160b79a7e075089bca54fe8e73c28912e80949b14a43105b6b903fa734",
       "pages": 39,
       "source_name": "Proof-Supplement-I.en.tex",
-      "source_sha256": "129bf1c1bb48c99cce5b2a0f81fc1374f8615f029cdd8a20fd6fb7038619f1ae",
-      "source_size": 148897
+      "source_sha256": "bfd93dccf897b81501b54eadaf35e3063b0f522a0b40b89cfdcfb3aff1bda4c5",
+      "source_size": 149967
     },
     {
       "name": "Proof-Supplement-II.en.pdf",
-      "size": 180674,
-      "sha256": "b88acb1853446f4f828a082e9fd7e50933ca97cb25fc4839637878c2426c54e2",
+      "size": 186605,
+      "sha256": "5fc0fe63f4bb26d92a09409e2e870b0c1a755c849df574a9506198e6f6bff2d3",
       "pages": 40,
       "source_name": "Proof-Supplement-II.en.tex",
-      "source_sha256": "4bb6be9fa1516f2734898c1799c5eb7aac8cccbbdddda40b3724f5bc89d53486",
-      "source_size": 150867
+      "source_sha256": "e3851563bbadd1f2511e7d292df1eb60e30cd5de9f6164c2d8a89f953653884b",
+      "source_size": 151796
     }
   ],
   "publication_status": "draft",
   "source_archive": {
     "name": "Packing-source-1.0.0.zip",
-    "size": 1189285,
-    "sha256": "bc019e571dd8f54263daec4ed78eee640bfc0403483f00de96bc32a7e4d6b1bc",
+    "size": 1098996,
+    "sha256": "08667acc1a4a66590212bb9f76f3c3ab4c6e25600b87183d7959d57498116fbc",
     "media_type": "application/zip",
-    "members": 32
+    "members": 33
   },
   "schema": "open-math-lab.publication-manifest/v1",
   "profile": "FULL",
-  "resource_type": "publication-article",
+  "resource_type": "publication",
   "publisher": "Zenodo",
   "languages": [
     "eng"
@@ -336,7 +400,8 @@
   "bibliography": {
     "citation_bibtex": "citation.bib",
     "citation_cff": "CITATION.cff",
-    "reference_count": 11
+    "reference_count": 20,
+    "article_reference_count": 11
   },
   "software": {
     "name": "Exact reduced-basis evaluator for multiplicative triple packings",
@@ -450,8 +515,8 @@
   },
   "proof_index": {
     "name": "Proof-Index.en.md",
-    "size": 3794,
-    "sha256": "5d82d5b0ff64a5c998ec62b10c165da497fd01687fde818974556710f9a03363",
+    "size": 3836,
+    "sha256": "f13d4a4f47d48b46716c3f65629a561621d31983a8ba4847c79e79d29b1f5bf6",
     "sections": [
       {
         "id": "transfer",
@@ -570,7 +635,7 @@
         "title": "The reduced-basis evaluator",
         "group": "exact-finite-maximum",
         "pdf": "Proof-Supplement-II.en.pdf",
-        "pdf_page": 14,
+        "pdf_page": 13,
         "source": "Proofs.md#reduced-basis"
       },
       {
@@ -602,7 +667,7 @@
         "title": "Prime-power valuation automata",
         "group": "limiting-density-and-tiling",
         "pdf": "Proof-Supplement-II.en.pdf",
-        "pdf_page": 24,
+        "pdf_page": 23,
         "source": "Proofs.md#valuation-automaton"
       },
       {
@@ -649,6 +714,11 @@
   },
   "asset_inventory": [
     {
+      "name": "Article.en.md",
+      "size": 4980,
+      "sha256": "f7de2372c8392d977ceeb65cf9d2bc5117f09b7c5783369fde6f0610596da35f"
+    },
+    {
       "name": "Article.en.pdf",
       "size": 53809,
       "sha256": "b18415e22f462049d97e3fe06103be2dbb2cc4fbbe5e26376ce042ec630f8742"
@@ -659,74 +729,9 @@
       "sha256": "13e40ce82b12e6f11711b9ce12d7dd392b0e2d08ac4681ab5ad2d29489c5cd53"
     },
     {
-      "name": "Proof-Supplement-I.en.pdf",
-      "size": 183342,
-      "sha256": "0274caeca82de1afdcc8ab7e689f4d61c81b78c1829781e8521b263a0605baed"
-    },
-    {
-      "name": "Proof-Supplement-I.en.tex",
-      "size": 148897,
-      "sha256": "129bf1c1bb48c99cce5b2a0f81fc1374f8615f029cdd8a20fd6fb7038619f1ae"
-    },
-    {
-      "name": "Proof-Supplement-II.en.pdf",
-      "size": 180674,
-      "sha256": "b88acb1853446f4f828a082e9fd7e50933ca97cb25fc4839637878c2426c54e2"
-    },
-    {
-      "name": "Proof-Supplement-II.en.tex",
-      "size": 150867,
-      "sha256": "4bb6be9fa1516f2734898c1799c5eb7aac8cccbbdddda40b3724f5bc89d53486"
-    },
-    {
-      "name": "Article.en.md",
-      "size": 4980,
-      "sha256": "f7de2372c8392d977ceeb65cf9d2bc5117f09b7c5783369fde6f0610596da35f"
-    },
-    {
-      "name": "Manuscript.en.md",
-      "size": 14312,
-      "sha256": "b447de1706a3602a91ac3a8c7978fea4dee87a6585a3e30966c65b66a4f858c2"
-    },
-    {
       "name": "CITATION.cff",
       "size": 631,
       "sha256": "a337dd23789c8017c2fd14a3421120a335303a5fd093c2e80b07368c7ac5b9a4"
-    },
-    {
-      "name": "citation.bib",
-      "size": 224,
-      "sha256": "9cef6fd4f277770d39b01efad1e989f6754c56afe1a1cfafe75875b8ada6c426"
-    },
-    {
-      "name": "README.md",
-      "size": 1317,
-      "sha256": "4ad405116951b4ffec4e22d388e66815eaee1be8502cf247be9c33e96717dc11"
-    },
-    {
-      "name": "article-metadata.json",
-      "size": 2315,
-      "sha256": "cbdc32c19a4a60e8c7243303339e0a5a336c213935d54cd95cb5b6f5acd283e9"
-    },
-    {
-      "name": "Proof-Index.en.md",
-      "size": 3794,
-      "sha256": "5d82d5b0ff64a5c998ec62b10c165da497fd01687fde818974556710f9a03363"
-    },
-    {
-      "name": "Proofs.md",
-      "size": 256531,
-      "sha256": "7d3386bae2ab961d7b62da5e960bf0fb636563f119ce69fa25e2839547694ac5"
-    },
-    {
-      "name": "Prime-census.json",
-      "size": 2141242,
-      "sha256": "a27265055b9d7cff29f70b6ba701c9eef5326bbb7dd11bef90e4141c0112275a"
-    },
-    {
-      "name": "verify_small_fields.py",
-      "size": 724,
-      "sha256": "90410e0f23a80680011a03ee25288aa23667f811feca594c90e91e66c22ad49b"
     },
     {
       "name": "LICENSING.md",
@@ -734,14 +739,79 @@
       "sha256": "529127d13052b88479ad7580cfdaf5e8e569746abbe129447059acc533640250"
     },
     {
+      "name": "Manuscript.en.md",
+      "size": 14312,
+      "sha256": "b447de1706a3602a91ac3a8c7978fea4dee87a6585a3e30966c65b66a4f858c2"
+    },
+    {
+      "name": "Packing-source-1.0.0.zip",
+      "size": 1098996,
+      "sha256": "08667acc1a4a66590212bb9f76f3c3ab4c6e25600b87183d7959d57498116fbc"
+    },
+    {
+      "name": "Prime-census.json",
+      "size": 2141242,
+      "sha256": "a27265055b9d7cff29f70b6ba701c9eef5326bbb7dd11bef90e4141c0112275a"
+    },
+    {
+      "name": "Proof-Index.en.md",
+      "size": 3836,
+      "sha256": "f13d4a4f47d48b46716c3f65629a561621d31983a8ba4847c79e79d29b1f5bf6"
+    },
+    {
+      "name": "Proof-Supplement-I.en.pdf",
+      "size": 184417,
+      "sha256": "a7cff5160b79a7e075089bca54fe8e73c28912e80949b14a43105b6b903fa734"
+    },
+    {
+      "name": "Proof-Supplement-I.en.tex",
+      "size": 149967,
+      "sha256": "bfd93dccf897b81501b54eadaf35e3063b0f522a0b40b89cfdcfb3aff1bda4c5"
+    },
+    {
+      "name": "Proof-Supplement-II.en.pdf",
+      "size": 186605,
+      "sha256": "5fc0fe63f4bb26d92a09409e2e870b0c1a755c849df574a9506198e6f6bff2d3"
+    },
+    {
+      "name": "Proof-Supplement-II.en.tex",
+      "size": 151796,
+      "sha256": "e3851563bbadd1f2511e7d292df1eb60e30cd5de9f6164c2d8a89f953653884b"
+    },
+    {
+      "name": "Proof-materials.zip",
+      "size": 553444,
+      "sha256": "09e1a7130203fd0c9f39bcc2f1c6ac8abbb47d67e65bdeadf628bd47bdf285aa"
+    },
+    {
+      "name": "Proofs.md",
+      "size": 3387,
+      "sha256": "31533ac8c3c11129b2e59d1f8dfeab18c737e98aa0ad8cd7671aa2d407e78c99"
+    },
+    {
+      "name": "Publication-metadata.json",
+      "size": 2090,
+      "sha256": "22e3f0949bfa19c60baa491324b068d03b063619a8f847e51a28ae09ee4b94e9"
+    },
+    {
+      "name": "README.md",
+      "size": 1317,
+      "sha256": "4ad405116951b4ffec4e22d388e66815eaee1be8502cf247be9c33e96717dc11"
+    },
+    {
       "name": "SOFTWARE.md",
       "size": 1683,
       "sha256": "45bfa9852c5e86921055ec98307cc842694850f86e3b547a0184f03a5e559348"
     },
     {
-      "name": "source-sha256.json",
-      "size": 1174,
-      "sha256": "e98fb9dcff1f696a0b9fcb5abadb2fd71711ac478344d55d75ae594e64c34a0b"
+      "name": "article-metadata.json",
+      "size": 2349,
+      "sha256": "08021d13d12d0d808269d789667f58cc6c9586bfd96fe2e567483b0920c2fd16"
+    },
+    {
+      "name": "citation.bib",
+      "size": 224,
+      "sha256": "9cef6fd4f277770d39b01efad1e989f6754c56afe1a1cfafe75875b8ada6c426"
     },
     {
       "name": "proof-software/phase18-good-cylinder.py",
@@ -809,14 +879,15 @@
       "sha256": "397de0f78b8336df4e48d70f1d65dbdff5e573b97b4629c95afb9dcc92061306"
     },
     {
-      "name": "Packing-source-1.0.0.zip",
-      "size": 1189285,
-      "sha256": "bc019e571dd8f54263daec4ed78eee640bfc0403483f00de96bc32a7e4d6b1bc"
+      "name": "source-sha256.json",
+      "size": 1174,
+      "sha256": "e98fb9dcff1f696a0b9fcb5abadb2fd71711ac478344d55d75ae594e64c34a0b"
     },
     {
-      "name": "Proof-materials.zip",
-      "size": 652078,
-      "sha256": "88c25f772b915e5b778f6ff54eb86aa100feda9516a6fca90bd0d2efa7cd251d"
+      "name": "verify_small_fields.py",
+      "size": 724,
+      "sha256": "90410e0f23a80680011a03ee25288aa23667f811feca594c90e91e66c22ad49b"
     }
-  ]
+  ],
+  "archived_metadata": "Publication-metadata.json"
 }
