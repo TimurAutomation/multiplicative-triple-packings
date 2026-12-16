@@ -41,43 +41,43 @@
     "attachments": [
       {
         "name": "Article.en.pdf",
-        "size": 53868,
-        "sha256": "9a893b31d55553becea9f50d4013632693124abc43e6d7126c2f43e7d6e7f3a7"
+        "size": 177094,
+        "sha256": "740260c42f7692d38ed48a43de853642412ccbc750b462d730b6e0a8547d87b6"
       },
       {
         "name": "Article.en.tex",
-        "size": 21449,
-        "sha256": "8830817bf5709320e422fd9dc1f3244336158503af57b12059b9ef1ee82fd55d"
+        "size": 21667,
+        "sha256": "1fb41df9f64c809f6fc72eebea697308cbc446090323b7a3d50fc5d63b49ee1f"
       },
       {
         "name": "Proof-Supplement-I.en.pdf",
-        "size": 184465,
-        "sha256": "03cd76521f80e25ca9feb86ceb57d81674d4dee727d2c942a37042dcda0eaa36"
+        "size": 185808,
+        "sha256": "b10ff310ad93fb10d96ed891d340391f3cc6a60410d340d6a70ae7e561d5c15b"
       },
       {
         "name": "Proof-Supplement-I.en.tex",
-        "size": 150009,
-        "sha256": "d3a7022ba97ff4beb759ec0360723195fb312b2953b0d5fce3a10068aae6cf5e"
+        "size": 150255,
+        "sha256": "10d625cfb6956a523638c443cbd9c358ae0a3a92e708280ef52b1d942cf9c0a0"
       },
       {
         "name": "Proof-Supplement-II.en.pdf",
-        "size": 186657,
-        "sha256": "a1b546a883d188b3f10478fe10b68853d1a0d8e2b05f20e8326922efd2982159"
+        "size": 191812,
+        "sha256": "0d029ac7e7505d50cc6f98ddf4170f83e7f84a6b3f8c473881292c96858a4b14"
       },
       {
         "name": "Proof-Supplement-II.en.tex",
-        "size": 151838,
-        "sha256": "ab58576b0c4bc2d3a1c7653688c0e5e1bcf4839027dc5bb7f451590c22e45ddf"
+        "size": 150844,
+        "sha256": "77444eecfe47f4f78df414bd5d6492a38bf76d8833259ce63c3f2c277f78211c"
       },
       {
         "name": "Packing-source-1.0.0.zip",
-        "size": 1099268,
-        "sha256": "975453c2039c103694e7b561d2aa44a015f0ef016ec0c8e140be9776535900ed"
+        "size": 1226570,
+        "sha256": "7fbdeba9fec4a88e95e5d1e7fea5569a2d4146b222136a245ba10ff01876b595"
       },
       {
         "name": "Proof-materials.zip",
-        "size": 553444,
-        "sha256": "09e1a7130203fd0c9f39bcc2f1c6ac8abbb47d67e65bdeadf628bd47bdf285aa"
+        "size": 553445,
+        "sha256": "6edc11e197c55c11986dff6f8510da08f7d63810bc5db005f3f6aa7379ddd9ae"
       }
     ],
     "resource_type": "publication",
@@ -211,17 +211,17 @@
   "repository": "https://github.com/TimurAutomation/multiplicative-triple-packings",
   "manuscript": {
     "name": "Article.en.pdf",
-    "size": 53868,
-    "sha256": "9a893b31d55553becea9f50d4013632693124abc43e6d7126c2f43e7d6e7f3a7",
+    "size": 177094,
+    "sha256": "740260c42f7692d38ed48a43de853642412ccbc750b462d730b6e0a8547d87b6",
     "pages": 5,
     "source_name": "Article.en.tex",
-    "source_sha256": "8830817bf5709320e422fd9dc1f3244336158503af57b12059b9ef1ee82fd55d",
-    "source_size": 21449
+    "source_sha256": "1fb41df9f64c809f6fc72eebea697308cbc446090323b7a3d50fc5d63b49ee1f",
+    "source_size": 21667
   },
   "proof_materials": {
     "name": "Proof-materials.zip",
-    "size": 553444,
-    "sha256": "09e1a7130203fd0c9f39bcc2f1c6ac8abbb47d67e65bdeadf628bd47bdf285aa",
+    "size": 553445,
+    "sha256": "6edc11e197c55c11986dff6f8510da08f7d63810bc5db005f3f6aa7379ddd9ae",
     "media_type": "application/zip",
     "members": 20
   },
@@ -348,28 +348,28 @@
   "proof_supplements": [
     {
       "name": "Proof-Supplement-I.en.pdf",
-      "size": 184465,
-      "sha256": "03cd76521f80e25ca9feb86ceb57d81674d4dee727d2c942a37042dcda0eaa36",
+      "size": 185808,
+      "sha256": "b10ff310ad93fb10d96ed891d340391f3cc6a60410d340d6a70ae7e561d5c15b",
       "pages": 39,
       "source_name": "Proof-Supplement-I.en.tex",
-      "source_sha256": "d3a7022ba97ff4beb759ec0360723195fb312b2953b0d5fce3a10068aae6cf5e",
-      "source_size": 150009
+      "source_sha256": "10d625cfb6956a523638c443cbd9c358ae0a3a92e708280ef52b1d942cf9c0a0",
+      "source_size": 150255
     },
     {
       "name": "Proof-Supplement-II.en.pdf",
-      "size": 186657,
-      "sha256": "a1b546a883d188b3f10478fe10b68853d1a0d8e2b05f20e8326922efd2982159",
+      "size": 191812,
+      "sha256": "0d029ac7e7505d50cc6f98ddf4170f83e7f84a6b3f8c473881292c96858a4b14",
       "pages": 40,
       "source_name": "Proof-Supplement-II.en.tex",
-      "source_sha256": "ab58576b0c4bc2d3a1c7653688c0e5e1bcf4839027dc5bb7f451590c22e45ddf",
-      "source_size": 151838
+      "source_sha256": "77444eecfe47f4f78df414bd5d6492a38bf76d8833259ce63c3f2c277f78211c",
+      "source_size": 150844
     }
   ],
   "publication_status": "draft",
   "source_archive": {
     "name": "Packing-source-1.0.0.zip",
-    "size": 1099268,
-    "sha256": "975453c2039c103694e7b561d2aa44a015f0ef016ec0c8e140be9776535900ed",
+    "size": 1226570,
+    "sha256": "7fbdeba9fec4a88e95e5d1e7fea5569a2d4146b222136a245ba10ff01876b595",
     "media_type": "application/zip",
     "members": 33
   },
@@ -516,7 +516,7 @@
   "proof_index": {
     "name": "Proof-Index.en.md",
     "size": 3836,
-    "sha256": "f13d4a4f47d48b46716c3f65629a561621d31983a8ba4847c79e79d29b1f5bf6",
+    "sha256": "b424b34b5e80424733fc364c9adcbde939ae63f484e734c2aa24afd5623b3d1a",
     "sections": [
       {
         "id": "transfer",
@@ -707,7 +707,7 @@
         "title": "Sharp cusp law and prime-field convergence",
         "group": "pointwise-and-average-convergence",
         "pdf": "Proof-Supplement-II.en.pdf",
-        "pdf_page": 35,
+        "pdf_page": 34,
         "source": "Proofs.md#cusp"
       }
     ]
@@ -720,13 +720,13 @@
     },
     {
       "name": "Article.en.pdf",
-      "size": 53868,
-      "sha256": "9a893b31d55553becea9f50d4013632693124abc43e6d7126c2f43e7d6e7f3a7"
+      "size": 177094,
+      "sha256": "740260c42f7692d38ed48a43de853642412ccbc750b462d730b6e0a8547d87b6"
     },
     {
       "name": "Article.en.tex",
-      "size": 21449,
-      "sha256": "8830817bf5709320e422fd9dc1f3244336158503af57b12059b9ef1ee82fd55d"
+      "size": 21667,
+      "sha256": "1fb41df9f64c809f6fc72eebea697308cbc446090323b7a3d50fc5d63b49ee1f"
     },
     {
       "name": "CITATION.cff",
@@ -745,8 +745,8 @@
     },
     {
       "name": "Packing-source-1.0.0.zip",
-      "size": 1099268,
-      "sha256": "975453c2039c103694e7b561d2aa44a015f0ef016ec0c8e140be9776535900ed"
+      "size": 1226570,
+      "sha256": "7fbdeba9fec4a88e95e5d1e7fea5569a2d4146b222136a245ba10ff01876b595"
     },
     {
       "name": "Prime-census.json",
@@ -756,47 +756,47 @@
     {
       "name": "Proof-Index.en.md",
       "size": 3836,
-      "sha256": "f13d4a4f47d48b46716c3f65629a561621d31983a8ba4847c79e79d29b1f5bf6"
+      "sha256": "b424b34b5e80424733fc364c9adcbde939ae63f484e734c2aa24afd5623b3d1a"
     },
     {
       "name": "Proof-Supplement-I.en.pdf",
-      "size": 184465,
-      "sha256": "03cd76521f80e25ca9feb86ceb57d81674d4dee727d2c942a37042dcda0eaa36"
+      "size": 185808,
+      "sha256": "b10ff310ad93fb10d96ed891d340391f3cc6a60410d340d6a70ae7e561d5c15b"
     },
     {
       "name": "Proof-Supplement-I.en.tex",
-      "size": 150009,
-      "sha256": "d3a7022ba97ff4beb759ec0360723195fb312b2953b0d5fce3a10068aae6cf5e"
+      "size": 150255,
+      "sha256": "10d625cfb6956a523638c443cbd9c358ae0a3a92e708280ef52b1d942cf9c0a0"
     },
     {
       "name": "Proof-Supplement-II.en.pdf",
-      "size": 186657,
-      "sha256": "a1b546a883d188b3f10478fe10b68853d1a0d8e2b05f20e8326922efd2982159"
+      "size": 191812,
+      "sha256": "0d029ac7e7505d50cc6f98ddf4170f83e7f84a6b3f8c473881292c96858a4b14"
     },
     {
       "name": "Proof-Supplement-II.en.tex",
-      "size": 151838,
-      "sha256": "ab58576b0c4bc2d3a1c7653688c0e5e1bcf4839027dc5bb7f451590c22e45ddf"
+      "size": 150844,
+      "sha256": "77444eecfe47f4f78df414bd5d6492a38bf76d8833259ce63c3f2c277f78211c"
     },
     {
       "name": "Proof-materials.zip",
-      "size": 553444,
-      "sha256": "09e1a7130203fd0c9f39bcc2f1c6ac8abbb47d67e65bdeadf628bd47bdf285aa"
+      "size": 553445,
+      "sha256": "6edc11e197c55c11986dff6f8510da08f7d63810bc5db005f3f6aa7379ddd9ae"
     },
     {
       "name": "Proofs.md",
       "size": 3387,
-      "sha256": "31533ac8c3c11129b2e59d1f8dfeab18c737e98aa0ad8cd7671aa2d407e78c99"
+      "sha256": "4251d260d8fb6f984dabfe48efbec0ff795adb3ea79cdcac0abdbb180aae06f7"
     },
     {
       "name": "Publication-metadata.json",
-      "size": 2090,
-      "sha256": "22e3f0949bfa19c60baa491324b068d03b063619a8f847e51a28ae09ee4b94e9"
+      "size": 3577,
+      "sha256": "37874e2103c4c131e7da66578c8c8118cebfb2020e797b6b528599659a92bc90"
     },
     {
       "name": "README.md",
-      "size": 1386,
-      "sha256": "be55efc25ada1822ca5f680d3c16d353ff398ac9bc82571c892ab9c1b310f010"
+      "size": 1578,
+      "sha256": "c397f85bf619ffcaf2f10540298c6baa95f824bad90de8ea69bdd8872d5c3ad4"
     },
     {
       "name": "SOFTWARE.md",

@@ -120,4 +120,4 @@ Read the mathematical proofs in the two supplements. The links below locate the 
 <a id="cusp"></a>
 ## Sharp cusp law and prime-field convergence
 
-[Supplement II, page 35](Proof-Supplement-II.en.pdf#page=35)
+[Supplement II, page 34](Proof-Supplement-II.en.pdf#page=34)

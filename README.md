@@ -24,3 +24,5 @@ Topics: splitter sets, finite group packings, group tilings, independence number
 - [Proof materials, exact solver and finite data](Proof-materials.zip).
 
 This work was carried out with substantial assistance from GPT-6.2.
+
+Build requirements: use pdfLaTeX with the Latin Modern package for the article, and XeLaTeX with Latin Modern Roman for the proof supplements. Compile each twice to resolve cross-references.
