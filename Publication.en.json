@@ -48,6 +48,16 @@
         "name": "Proof-materials.zip",
         "sha256": "69360ff93f4e485bc2a05481c07ce0d93b15a4d1825bb3496462ad06718598c0",
         "size": 1228732
+      },
+      {
+        "name": "Proof-Supplement-I.en.pdf",
+        "sha256": "4d2e5ee532445ffca2e0030215e5d44b68dfcdfbf749f4415bc178f994d10464",
+        "size": 187436
+      },
+      {
+        "name": "Proof-Supplement-II.en.pdf",
+        "sha256": "f394c3ef9af2351225f368fdcdc197929145b1618c841ccaecb5896aaa8747b7",
+        "size": 195817
       }
     ],
     "resource_type": "publication",
