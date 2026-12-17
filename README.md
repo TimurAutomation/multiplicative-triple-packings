@@ -2,7 +2,7 @@
 
 Timur Bakhodirkhodzhaev · [ORCID](https://orcid.org/0009-0009-0068-8582)
 
-[DOI 10.5281/zenodo.25262790](https://doi.org/10.5281/zenodo.25262790)
+[DOI 10.5281/zenodo.25326453](https://doi.org/10.5281/zenodo.25326453)
 
 - [English article](Article.en.pdf) ([TeX](Article.en.tex))
 - [Proof Supplement I](Proof-Supplement-I.en.pdf) ([TeX](Proof-Supplement-I.en.tex))
@@ -30,3 +30,5 @@ Build requirements: use pdfLaTeX with the Latin Modern package for the article, 
 ## Licenses
 
 The article and original research materials are [CC BY 4.0](LICENSE-CC-BY-4.0.txt). The original Python proof and verification code is [Apache-2.0](LICENSE-APACHE-2.0.txt). See the [file-by-file license scope](LICENSING.md).
+
+Editorial update: direct proof PDF links and Supplement II bibliography pagination. Mathematical results unchanged. Previous version: [1.0.0](https://doi.org/10.5281/zenodo.25262790).

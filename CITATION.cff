@@ -8,7 +8,7 @@ authors:
   - family-names: Bakhodirkhodzhaev
     given-names: Timur
     orcid: "https://orcid.org/0009-0009-0068-8582"
-version: 1.0.0
+version: 1.0.1
 preferred-citation:
   type: article
   title: "Exact Packing of Multiplicative Triples, Finite Tiling, and Prime-Field Density"
@@ -16,6 +16,6 @@ preferred-citation:
     - family-names: Bakhodirkhodzhaev
       given-names: Timur
       orcid: "https://orcid.org/0009-0009-0068-8582"
-  doi: "10.5281/zenodo.25262790"
-  version: 1.0.0
+  doi: "10.5281/zenodo.25326453"
+  version: 1.0.1
   year: 2026

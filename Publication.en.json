@@ -32,32 +32,32 @@
     "combinatorics"
   ],
   "description": "We study packings by multiplicative translates of a fixed shape in prime fields and by translates in finite groups. For triples we give a fixed-dimensional exact formula and a constructive attainment theorem for every finite two-generator component. For the shape {1,2,3}, we obtain a limiting packing ratio of 1/3, explicit finite upper bounds, and a sharper pointwise bound on the deficit. We also obtain exact transfer and counting formulas, results for rectangular shapes, and rational natural density for primes admitting perfect packings of any fixed rational shape. The mean deficit for fixed multipliers 2 and 3 satisfies unconditional upper and lower bounds; its conjectured optimal exponent remains open. Random multipliers satisfy the conjectured order in a different, precisely specified model.",
-  "doi": "10.5281/zenodo.25262790",
-  "version": "1.0.0",
+  "doi": "10.5281/zenodo.25326453",
+  "version": "1.0.1",
   "zenodo": {
-    "record_id": "25262790",
-    "status": "draft",
-    "registered": false,
+    "record_id": "25326453",
+    "status": "published",
+    "registered": true,
     "attachments": [
       {
         "name": "Article.en.pdf",
-        "sha256": "2470122b586f3b55cb08c445e3af5142cc5bc82a255c04749cdd0c5546abe640",
-        "size": 192024
-      },
-      {
-        "name": "Proof-materials.zip",
-        "sha256": "806047eb79463c2f3bd855e118f3f4bf8cb7fc2dfe407e1ad086879f9d67ec0c",
-        "size": 1231414
+        "size": 192079,
+        "sha256": "2fa93d3beb8346e44378a1ec4f93602976c50219a6fe299ddf8b912191026555"
       },
       {
         "name": "Proof-Supplement-I.en.pdf",
-        "sha256": "e2feb2056a84b240096c775092ef6e8cc0e421a9a3d7f1fcde6dc0ee92a79b8a",
-        "size": 189462
+        "size": 189521,
+        "sha256": "82c2e238f6c30d0e305b3aa1e00f044cf4d5b1d54729169eefdf66b8e1b20ee5"
       },
       {
         "name": "Proof-Supplement-II.en.pdf",
-        "sha256": "0a3f06a8cebeac1f9ef12e4b8e13b687a925c852cd856d335357a64db02e67c8",
-        "size": 196089
+        "size": 196057,
+        "sha256": "86020102a0ee881b1cc3bb5abd112fd30840df540c9f1d6f96c6d79a0cbed741"
+      },
+      {
+        "name": "Proof-materials.zip",
+        "size": 1261496,
+        "sha256": "521914190cc54b48f43971cb594d3d6f84a4fceae0b7cce37cfcbf059dd3b6d1"
       }
     ],
     "resource_type": "publication",
@@ -69,7 +69,9 @@
     "code_repository": "https://github.com/TimurAutomation/multiplicative-triple-packings",
     "programming_languages": [
       "python"
-    ]
+    ],
+    "concept_doi": "10.5281/zenodo.25262789",
+    "url": "https://doi.org/10.5281/zenodo.25326453"
   },
   "references": [
     {
@@ -215,19 +217,19 @@
   "repository": "https://github.com/TimurAutomation/multiplicative-triple-packings",
   "manuscript": {
     "name": "Article.en.pdf",
-    "sha256": "2470122b586f3b55cb08c445e3af5142cc5bc82a255c04749cdd0c5546abe640",
-    "size": 192024,
+    "sha256": "2fa93d3beb8346e44378a1ec4f93602976c50219a6fe299ddf8b912191026555",
+    "size": 192079,
     "pages": 5,
     "source_name": "Article.en.tex",
-    "source_sha256": "84be6fb2eb5a5bb187b2b4490929abf9901219c8356457ddf0544248c512a139",
-    "source_size": 21623
+    "source_sha256": "5ef29f8700d473373863bdbdd59be1da98c4c5a6ee51ed284ed17709bd6b603f",
+    "source_size": 22058
   },
   "proof_materials": {
     "name": "Proof-materials.zip",
-    "size": 1254368,
-    "sha256": "e17b6d6b89e01d467bc894d1dcc0052855dee637ec16135e844d8ce985826036",
+    "size": 1261496,
+    "sha256": "521914190cc54b48f43971cb594d3d6f84a4fceae0b7cce37cfcbf059dd3b6d1",
     "media_type": "application/zip",
-    "members": 35
+    "members": 36
   },
   "topics": [
     {
@@ -307,7 +309,8 @@
   ],
   "pages": {
     "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/",
-    "status": "not_deployed"
+    "status": "published",
+    "release_sync": "See the live landing page for the currently deployed version."
   },
   "copyright": "Copyright © 2026 by Timur Bakhodirkhodzhaev",
   "copyright_scope": "The copyright notice applies only to original contributions in which the named author holds copyright. Third-party materials retain their own rights and licenses.",
@@ -352,30 +355,30 @@
   "proof_supplements": [
     {
       "name": "Proof-Supplement-I.en.pdf",
-      "sha256": "e2feb2056a84b240096c775092ef6e8cc0e421a9a3d7f1fcde6dc0ee92a79b8a",
-      "size": 189462,
+      "sha256": "82c2e238f6c30d0e305b3aa1e00f044cf4d5b1d54729169eefdf66b8e1b20ee5",
+      "size": 189521,
       "pages": 39,
       "source_name": "Proof-Supplement-I.en.tex",
-      "source_sha256": "5b922e6b5843d3bfb46ed9ca87e03c05674c4258c10c8c2cde053a571c983bc4",
-      "source_size": 152953
+      "source_sha256": "17ba04ca48958f35907b8c8dd2d641bc6a0d526ccb1bc5c999c8adfe9856c364",
+      "source_size": 153020
     },
     {
       "name": "Proof-Supplement-II.en.pdf",
-      "sha256": "0a3f06a8cebeac1f9ef12e4b8e13b687a925c852cd856d335357a64db02e67c8",
-      "size": 196089,
+      "sha256": "86020102a0ee881b1cc3bb5abd112fd30840df540c9f1d6f96c6d79a0cbed741",
+      "size": 196057,
       "pages": 40,
       "source_name": "Proof-Supplement-II.en.tex",
-      "source_sha256": "11a900b0374ecc01b552273bfbf6ebfdd460979fc30b7a6597343b7727c62896",
-      "source_size": 151869
+      "source_sha256": "a95d3535cc4e5b9ccded6dc2329971310c3c9d7c97ce18e9f10686b1e483d2ca",
+      "source_size": 151574
     }
   ],
-  "publication_status": "draft",
+  "publication_status": "published",
   "source_archive": {
-    "name": "Packing-source-1.0.0.zip",
-    "size": 1231414,
-    "sha256": "806047eb79463c2f3bd855e118f3f4bf8cb7fc2dfe407e1ad086879f9d67ec0c",
+    "name": "Packing-source-1.0.1.zip",
+    "size": 1261496,
+    "sha256": "521914190cc54b48f43971cb594d3d6f84a4fceae0b7cce37cfcbf059dd3b6d1",
     "media_type": "application/zip",
-    "members": 35
+    "members": 36
   },
   "schema": "open-math-lab.publication-manifest/v1",
   "profile": "FULL",
@@ -386,7 +389,7 @@
   ],
   "dates": {
     "manuscript_revision": "2026-12-17",
-    "published": null
+    "published": "2026-12-17"
   },
   "abstract": "We study packings by multiplicative translates of a fixed shape in prime fields and by translates in finite groups. For triples we give a fixed-dimensional exact formula and a constructive attainment theorem for every finite two-generator component. For the shape {1,2,3}, we obtain a limiting packing ratio of 1/3, explicit finite upper bounds, and a sharper pointwise bound on the deficit. We also obtain exact transfer and counting formulas, results for rectangular shapes, and rational natural density for primes admitting perfect packings of any fixed rational shape. The mean deficit for fixed multipliers 2 and 3 satisfies unconditional upper and lower bounds; its conjectured optimal exponent remains open. Random multipliers satisfy the conjectured order in a different, precisely specified model.",
   "license": {
@@ -542,8 +545,8 @@
   },
   "proof_index": {
     "name": "Proof-Index.en.md",
-    "size": 3836,
-    "sha256": "aace5f191e86a7c8002a19f4aa4bf7d5f3159ce37bbde4173f08e7d1d882080a",
+    "size": 5139,
+    "sha256": "0338a92653cda34d4f8a59c85626799d712dff7e431dae2cbfda8a7c1ef36d45",
     "sections": [
       {
         "id": "transfer",
@@ -574,7 +577,7 @@
         "title": "Twisted rows and special cyclic laws",
         "group": "counting-and-finite-structures",
         "pdf": "Proof-Supplement-I.en.pdf",
-        "pdf_page": 11,
+        "pdf_page": 12,
         "source": "Proofs.md#twisted-rows"
       },
       {
@@ -598,7 +601,7 @@
         "title": "Interval returns, compatible strips and random multipliers",
         "group": "counting-and-finite-structures",
         "pdf": "Proof-Supplement-I.en.pdf",
-        "pdf_page": 22,
+        "pdf_page": 23,
         "source": "Proofs.md#strips-and-random"
       },
       {
@@ -614,7 +617,7 @@
         "title": "Embedded contours and exact defect decision",
         "group": "exact-finite-maximum",
         "pdf": "Proof-Supplement-I.en.pdf",
-        "pdf_page": 30,
+        "pdf_page": 31,
         "source": "Proofs.md#contours"
       },
       {
@@ -630,7 +633,7 @@
         "title": "Six counts and constructive arithmetic",
         "group": "exact-finite-maximum",
         "pdf": "Proof-Supplement-I.en.pdf",
-        "pdf_page": 39,
+        "pdf_page": 38,
         "source": "Proofs.md#certificate-geometry"
       },
       {
@@ -678,7 +681,7 @@
         "title": "Bad relations and prime-cardinality tilings",
         "group": "limiting-density-and-tiling",
         "pdf": "Proof-Supplement-II.en.pdf",
-        "pdf_page": 18,
+        "pdf_page": 19,
         "source": "Proofs.md#defect-and-prime-cardinality"
       },
       {
@@ -694,7 +697,7 @@
         "title": "Prime-power valuation automata",
         "group": "limiting-density-and-tiling",
         "pdf": "Proof-Supplement-II.en.pdf",
-        "pdf_page": 23,
+        "pdf_page": 24,
         "source": "Proofs.md#valuation-automaton"
       },
       {
@@ -702,7 +705,7 @@
         "title": "Triangle-chain bounds",
         "group": "original-questions",
         "pdf": "Proof-Supplement-II.en.pdf",
-        "pdf_page": 24,
+        "pdf_page": 25,
         "source": "Proofs.md#triangle-chains"
       },
       {
@@ -734,7 +737,7 @@
         "title": "Sharp cusp law and prime-field convergence",
         "group": "pointwise-and-average-convergence",
         "pdf": "Proof-Supplement-II.en.pdf",
-        "pdf_page": 35,
+        "pdf_page": 34,
         "source": "Proofs.md#cusp"
       }
     ]
@@ -742,189 +745,195 @@
   "asset_inventory": [
     {
       "name": "Article.en.md",
-      "sha256": "39976e8ef8a4cb93b4c4659ff3b647a7ef1fab44fd529b5539dacdcc906abcfc",
-      "size": 5001
+      "size": 5072,
+      "sha256": "796335793e45b9d3c197c3e3edfc261b6fb324482171c909c34e73971cf70ec4"
     },
     {
       "name": "Article.en.pdf",
-      "sha256": "2470122b586f3b55cb08c445e3af5142cc5bc82a255c04749cdd0c5546abe640",
-      "size": 192024
+      "size": 192079,
+      "sha256": "2fa93d3beb8346e44378a1ec4f93602976c50219a6fe299ddf8b912191026555"
     },
     {
       "name": "Article.en.tex",
-      "sha256": "84be6fb2eb5a5bb187b2b4490929abf9901219c8356457ddf0544248c512a139",
-      "size": 21623
+      "size": 22058,
+      "sha256": "5ef29f8700d473373863bdbdd59be1da98c4c5a6ee51ed284ed17709bd6b603f"
     },
     {
       "name": "CITATION.cff",
-      "sha256": "d80ac83e09f53aa600d177e61d2d8de8448307cb24c5786856928f61bf94cd4e",
-      "size": 766
-    },
-    {
-      "name": "LICENSING.md",
-      "sha256": "a1c4dbe0f7b412dc039b0ac482e654747f64b124269f8d72d8728068a7e95d0b",
-      "size": 1128
-    },
-    {
-      "name": "Manuscript.en.md",
-      "sha256": "d621d634fa2d06a1de93aca148bd53370648876b44b4f127b634ad8bf364a190",
-      "size": 14647
-    },
-    {
-      "name": "Packing-source-1.0.0.zip",
-      "sha256": "806047eb79463c2f3bd855e118f3f4bf8cb7fc2dfe407e1ad086879f9d67ec0c",
-      "size": 1231414
-    },
-    {
-      "name": "Prime-census.json",
-      "sha256": "a27265055b9d7cff29f70b6ba701c9eef5326bbb7dd11bef90e4141c0112275a",
-      "size": 2141242
-    },
-    {
-      "name": "Proof-Index.en.md",
-      "sha256": "b2198a35e3f570a4ede8b76dfb10cdad396cee7ceed7d96b98322f3c5889c558",
-      "size": 3836
-    },
-    {
-      "name": "Proof-Supplement-I.en.pdf",
-      "sha256": "e2feb2056a84b240096c775092ef6e8cc0e421a9a3d7f1fcde6dc0ee92a79b8a",
-      "size": 189462
-    },
-    {
-      "name": "Proof-Supplement-I.en.tex",
-      "sha256": "5b922e6b5843d3bfb46ed9ca87e03c05674c4258c10c8c2cde053a571c983bc4",
-      "size": 152953
-    },
-    {
-      "name": "Proof-Supplement-II.en.pdf",
-      "sha256": "0a3f06a8cebeac1f9ef12e4b8e13b687a925c852cd856d335357a64db02e67c8",
-      "size": 196089
-    },
-    {
-      "name": "Proof-Supplement-II.en.tex",
-      "sha256": "11a900b0374ecc01b552273bfbf6ebfdd460979fc30b7a6597343b7727c62896",
-      "size": 151869
-    },
-    {
-      "name": "Proof-materials.zip",
-      "sha256": "806047eb79463c2f3bd855e118f3f4bf8cb7fc2dfe407e1ad086879f9d67ec0c",
-      "size": 1231414
-    },
-    {
-      "name": "Proofs.md",
-      "sha256": "9d6247cc5adac9e354a7d90bc484dd323f9389b26c2cc7266146debc8ff6a24f",
-      "size": 3387
-    },
-    {
-      "name": "Publication-metadata.json",
-      "sha256": "690601125ff61f1ed71592a365be351860caaff9978ee5932c87fe8e34ddcfa1",
-      "size": 5139
-    },
-    {
-      "name": "README.md",
-      "sha256": "a8214a0d97d85643075c0427814e4568ff2fb0261481272969c529869e5bc7fe",
-      "size": 1843
-    },
-    {
-      "name": "SOFTWARE.md",
-      "sha256": "d56e68a027ee5449bc171c497f2a0274f17ed89bc67d0121c315027e8d047b62",
-      "size": 1896
-    },
-    {
-      "name": "article-metadata.json",
-      "sha256": "d6a130903687013fa8debb26bd5a8b855165ca16fd543ad07a0c03e6557d4da4",
-      "size": 3432
-    },
-    {
-      "name": "citation.bib",
-      "sha256": "ca935c82925a3115efb059a74e9f8d33cb4264202b0203a64caf632e900ccd4d",
-      "size": 540
-    },
-    {
-      "name": "proof-software/phase18-good-cylinder.py",
-      "sha256": "639f1091588bd03561b4a1145290be0c0dd94ef0a3af39c1dcd2a49e9146ef0e",
-      "size": 4375
-    },
-    {
-      "name": "proof-software/phase19-embedded-theta.py",
-      "sha256": "dff5232c5b155a84b4fe9403b4b0decaa56f2c912d6c83723b7746789575231e",
-      "size": 4265
-    },
-    {
-      "name": "proof-software/phase19-phase-law.py",
-      "sha256": "ec3a619797b208bdbcfd3f7c08d4113c76dd48d820d0e8698f39e12c261bb81b",
-      "size": 5941
-    },
-    {
-      "name": "proof-software/phase19-theta-slots.py",
-      "sha256": "5da04c40bd317e70ad47ac69912203c28e4a9b0c12b17ee4e4b54705cb5deb1f",
-      "size": 3440
-    },
-    {
-      "name": "proof-software/phase19-theta.py",
-      "sha256": "d58ff55b9c3e1c2d340219745672807dabdc24fe7c9e0a0e6868edbeb1fc8d9c",
-      "size": 3851
-    },
-    {
-      "name": "proof-software/phase20-independent.py",
-      "sha256": "0054aa25ca28d8504b9be60b4e13c6e90d91f3522d26473ba5a657893e55cb0e",
-      "size": 8237
-    },
-    {
-      "name": "proof-software/phase20-matching-polygon.py",
-      "sha256": "e121e52a903619a58781f45354c374cc0b5ba7c4605f24fe032d8f5e9b7a086f",
-      "size": 3526
-    },
-    {
-      "name": "proof-software/phase21-compressed-bound.py",
-      "sha256": "616dbf48ac7de53d4ba58732f0149bb68fb1339ea71f7853b543535f528979e3",
-      "size": 5759
-    },
-    {
-      "name": "proof-software/phase23-immersed-coloring.py",
-      "sha256": "9eaf6b3a5aa3d3ea99b4be328996e0d0b069d3b4559949ae126c3f98499d9556",
-      "size": 4907
-    },
-    {
-      "name": "proof-software/phase24-exact.py",
-      "sha256": "8a72fbca0e393cdfaac47bd11f0d7b89fdf4cc78f644e3fa775d626918507bc7",
-      "size": 9723
-    },
-    {
-      "name": "proof-software/phase24-reduced-scalar.py",
-      "sha256": "9fa9d9b71a7c61d16775493429090e21c82e2ebe8390258f8750627778dca5ca",
-      "size": 6441
-    },
-    {
-      "name": "proof-software/phase24-scalar.py",
-      "sha256": "01d8da913c4f1605a3b4b4fa9bea812ebf537a1609202f45f0b608aff1730ad3",
-      "size": 5143
-    },
-    {
-      "name": "proof-software/replay_census.py",
-      "sha256": "397de0f78b8336df4e48d70f1d65dbdff5e573b97b4629c95afb9dcc92061306",
-      "size": 1740
-    },
-    {
-      "name": "source-sha256.json",
-      "sha256": "e98fb9dcff1f696a0b9fcb5abadb2fd71711ac478344d55d75ae594e64c34a0b",
-      "size": 1174
-    },
-    {
-      "name": "verify_small_fields.py",
-      "sha256": "90410e0f23a80680011a03ee25288aa23667f811feca594c90e91e66c22ad49b",
-      "size": 724
+      "size": 766,
+      "sha256": "a068c801de10ba9702dca0812e6cbaff3a62a977424a43072379e1fe0924de6f"
     },
     {
       "name": "LICENSE-APACHE-2.0.txt",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-      "size": 11358
+      "size": 11560,
+      "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
     },
     {
       "name": "LICENSE-CC-BY-4.0.txt",
-      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
-      "size": 18657
+      "size": 19053,
+      "sha256": "d07988f4be47912f75a73b44da8a9c0b602bf6c8ced69de858b848f379ecd973"
+    },
+    {
+      "name": "LICENSING.md",
+      "size": 1153,
+      "sha256": "a3ade5bf5d21b44fe47811e78689f2ca352d06f19d34a2557686ded7aaecce89"
+    },
+    {
+      "name": "Manuscript.en.md",
+      "size": 14647,
+      "sha256": "5e71e0c4d448d7bbc68a934977b29917aff6143dd0f489107322731be2d352df"
+    },
+    {
+      "name": "Packing-source-1.0.1.zip",
+      "size": 1261496,
+      "sha256": "521914190cc54b48f43971cb594d3d6f84a4fceae0b7cce37cfcbf059dd3b6d1"
+    },
+    {
+      "name": "Prime-census.json",
+      "size": 2141242,
+      "sha256": "a27265055b9d7cff29f70b6ba701c9eef5326bbb7dd11bef90e4141c0112275a"
+    },
+    {
+      "name": "Proof-Index.en.md",
+      "size": 5139,
+      "sha256": "0338a92653cda34d4f8a59c85626799d712dff7e431dae2cbfda8a7c1ef36d45"
+    },
+    {
+      "name": "Proof-Supplement-I.en.pdf",
+      "size": 189521,
+      "sha256": "82c2e238f6c30d0e305b3aa1e00f044cf4d5b1d54729169eefdf66b8e1b20ee5"
+    },
+    {
+      "name": "Proof-Supplement-I.en.tex",
+      "size": 153020,
+      "sha256": "17ba04ca48958f35907b8c8dd2d641bc6a0d526ccb1bc5c999c8adfe9856c364"
+    },
+    {
+      "name": "Proof-Supplement-II.en.pdf",
+      "size": 196057,
+      "sha256": "86020102a0ee881b1cc3bb5abd112fd30840df540c9f1d6f96c6d79a0cbed741"
+    },
+    {
+      "name": "Proof-Supplement-II.en.tex",
+      "size": 151574,
+      "sha256": "a95d3535cc4e5b9ccded6dc2329971310c3c9d7c97ce18e9f10686b1e483d2ca"
+    },
+    {
+      "name": "Proof-materials.zip",
+      "size": 1261496,
+      "sha256": "521914190cc54b48f43971cb594d3d6f84a4fceae0b7cce37cfcbf059dd3b6d1"
+    },
+    {
+      "name": "Proofs.md",
+      "size": 3510,
+      "sha256": "083c124211443a81d535f6c80352a1521c06850d169c4073d1fd57a15c0373e5"
+    },
+    {
+      "name": "Publication-metadata.json",
+      "size": 5139,
+      "sha256": "ffea78da63ddd70d04689344d2ea16191cd33be173829218b673383f317ad17c"
+    },
+    {
+      "name": "README.md",
+      "size": 2028,
+      "sha256": "edb5eb1f3585a23bd4ba5612cea9ab92230510a011fd4b55d7b6b6b8f95e1897"
+    },
+    {
+      "name": "SOFTWARE.md",
+      "size": 1911,
+      "sha256": "31af99d36c11df7023339890404b9bc01b41b31b4b791b5a1db50b13f622be2d"
+    },
+    {
+      "name": "article-metadata.json",
+      "size": 3432,
+      "sha256": "8f4fd1b21eb7f8867461a90baf79829064e159e7bb10d2d8d82cb5916cd172e7"
+    },
+    {
+      "name": "citation.bib",
+      "size": 540,
+      "sha256": "14dc70181918debbe62ee28b71cdd2212ed7eb5250aab6c32f8b450b42f94f86"
+    },
+    {
+      "name": "proof-link-map.json",
+      "size": 8252,
+      "sha256": "5f830bb7f6101a359c5f91652d231f004dd14b8a7f353dfb610274a96bf3e27b"
+    },
+    {
+      "name": "phase18-good-cylinder.py",
+      "size": 4462,
+      "sha256": "81f1fab648bd1d4bcf8314c202f8add583a58d3b00a9d578fb184325047f9910"
+    },
+    {
+      "name": "phase19-embedded-theta.py",
+      "size": 4340,
+      "sha256": "b5c31a73177965b4f3c963e48358f5ff5c08b69eb025043cb3a1a9fd22d9dccf"
+    },
+    {
+      "name": "phase19-phase-law.py",
+      "size": 6054,
+      "sha256": "70d6d9655696073005bc063e1fed973fd47810bcc6dc9430dd1c8538cc80ec3a"
+    },
+    {
+      "name": "phase19-theta-slots.py",
+      "size": 3510,
+      "sha256": "a288514edcafcb20bb0c7c4faff0f32c19fd35d3f0f09c69b9388f2d585f20fe"
+    },
+    {
+      "name": "phase19-theta.py",
+      "size": 3920,
+      "sha256": "511d9089df1a1b5ae386b34391b374a223dee5972012b1fd0f0ca50d8ca6d1e1"
+    },
+    {
+      "name": "phase20-independent.py",
+      "size": 8399,
+      "sha256": "a208f23799c7162583a87088facc4d4d0cc7bdffd646a2fa43095a28b7db6768"
+    },
+    {
+      "name": "phase20-matching-polygon.py",
+      "size": 3606,
+      "sha256": "9e00a1dfc55698c225cdd867013c91609dccf72e2744b6a77f8e089d2a99afb7"
+    },
+    {
+      "name": "phase21-compressed-bound.py",
+      "size": 5880,
+      "sha256": "b91288979717d4a2b6f3c97b7b2de3ea049c3d102a139e3b5ceddf1cf0f6fae4"
+    },
+    {
+      "name": "phase23-immersed-coloring.py",
+      "size": 5011,
+      "sha256": "cf230360f853ec68119a248463a51b4071d19f4f0955da3625a9d626228dd659"
+    },
+    {
+      "name": "phase24-exact.py",
+      "size": 9960,
+      "sha256": "3846240196636a1f1089bb9b875a77fd81b219e6b0e6d52982311fa691657700"
+    },
+    {
+      "name": "phase24-reduced-scalar.py",
+      "size": 6586,
+      "sha256": "ece9b4681577784de9ab95a0980df5dbcf574102c93a09ae4d96b0b22b3fff70"
+    },
+    {
+      "name": "phase24-scalar.py",
+      "size": 5258,
+      "sha256": "10ce8fa9c115fc5069abd94f2325208e2a6b61dbd291977ba74c9afe504a49c1"
+    },
+    {
+      "name": "replay_census.py",
+      "size": 1775,
+      "sha256": "115515cf200559771e59cb060bd0c08de24f2c2b2190be0fea1f49f25db882d2"
+    },
+    {
+      "name": "source-sha256.json",
+      "size": 1174,
+      "sha256": "e98fb9dcff1f696a0b9fcb5abadb2fd71711ac478344d55d75ae594e64c34a0b"
+    },
+    {
+      "name": "verify_small_fields.py",
+      "size": 743,
+      "sha256": "05c9779de3c06a95242ebba85dbc95803a767b2f8bfe2c9b1753d78af8556897"
     }
   ],
-  "archived_metadata": "Publication-metadata.json"
+  "archived_metadata": "Publication-metadata.json",
+  "release_url": "https://github.com/TimurAutomation/multiplicative-triple-packings/releases/tag/v1.0.1"
 }
