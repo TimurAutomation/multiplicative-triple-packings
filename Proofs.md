@@ -20,7 +20,7 @@ Read the mathematical proofs in the two supplements. The links below locate the 
 <a id="twisted-rows"></a>
 ## Twisted rows and special cyclic laws
 
-[Supplement I, page 11](Proof-Supplement-I.en.pdf#page=11)
+[Supplement I, page 12](Proof-Supplement-I.en.pdf#page=12)
 
 <a id="periodic-closure"></a>
 ## Periodic patterns and finite closure corrections
@@ -45,7 +45,7 @@ Read the mathematical proofs in the two supplements. The links below locate the 
 <a id="contours"></a>
 ## Embedded contours and exact defect decision
 
-[Supplement I, page 30](Proof-Supplement-I.en.pdf#page=30)
+[Supplement I, page 31](Proof-Supplement-I.en.pdf#page=31)
 
 <a id="intersections"></a>
 ## Matching displacements and signed intersections
@@ -120,4 +120,4 @@ Read the mathematical proofs in the two supplements. The links below locate the 
 <a id="cusp"></a>
 ## Sharp cusp law and prime-field convergence
 
-[Supplement II, page 35](Proof-Supplement-II.en.pdf#page=35)
+[Supplement II, page 34](Proof-Supplement-II.en.pdf#page=34)

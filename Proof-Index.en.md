@@ -15,7 +15,7 @@ The five research questions link to the corresponding parts of the article. The 
 
 [Article, page 2](Article.en.pdf#page=2)
 
-- [Embedded contours and exact defect decision](Proofs.md#contours) · [Supplement I, page 30](Proof-Supplement-I.en.pdf#page=30)
+- [Embedded contours and exact defect decision](Proofs.md#contours) · [Supplement I, page 31](Proof-Supplement-I.en.pdf#page=31)
 - [Matching displacements and signed intersections](Proofs.md#intersections) · [Supplement I, page 36](Proof-Supplement-I.en.pdf#page=36)
 - [Six counts and constructive arithmetic](Proofs.md#certificate-geometry) · [Supplement I, page 39](Proof-Supplement-I.en.pdf#page=39)
 - [Compact certificates and unimodular sufficiency](Proofs.md#compact-certificates) · [Supplement II, page 6](Proof-Supplement-II.en.pdf#page=6)
@@ -29,7 +29,7 @@ The five research questions link to the corresponding parts of the article. The 
 
 - [Packing polynomials, composite moduli, periodicity and symmetries](Proofs.md#finite-algebra) · [Supplement I, page 4](Proof-Supplement-I.en.pdf#page=4)
 - [Seam repair and rectangular tilings](Proofs.md#rectangle-and-seams) · [Supplement I, page 9](Proof-Supplement-I.en.pdf#page=9)
-- [Twisted rows and special cyclic laws](Proofs.md#twisted-rows) · [Supplement I, page 11](Proof-Supplement-I.en.pdf#page=11)
+- [Twisted rows and special cyclic laws](Proofs.md#twisted-rows) · [Supplement I, page 12](Proof-Supplement-I.en.pdf#page=12)
 - [Periodic patterns and finite closure corrections](Proofs.md#periodic-closure) · [Supplement I, page 16](Proof-Supplement-I.en.pdf#page=16)
 - [Run reconstruction and arithmetic obstructions](Proofs.md#arithmetic-runs) · [Supplement I, page 19](Proof-Supplement-I.en.pdf#page=19)
 - [Interval returns, compatible strips and random multipliers](Proofs.md#strips-and-random) · [Supplement I, page 22](Proof-Supplement-I.en.pdf#page=22)
@@ -49,4 +49,4 @@ The five research questions link to the corresponding parts of the article. The 
 
 - [Thin tori, transport and winding](Proofs.md#thin-tori) · [Supplement I, page 26](Proof-Supplement-I.en.pdf#page=26)
 - [Primitive relations and the fixed-multiplier mean](Proofs.md#prime-mean) · [Supplement II, page 31](Proof-Supplement-II.en.pdf#page=31)
-- [Sharp cusp law and prime-field convergence](Proofs.md#cusp) · [Supplement II, page 35](Proof-Supplement-II.en.pdf#page=35)
+- [Sharp cusp law and prime-field convergence](Proofs.md#cusp) · [Supplement II, page 34](Proof-Supplement-II.en.pdf#page=34)
