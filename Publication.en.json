@@ -46,18 +46,18 @@
       },
       {
         "name": "Proof-materials.zip",
-        "sha256": "69360ff93f4e485bc2a05481c07ce0d93b15a4d1825bb3496462ad06718598c0",
-        "size": 1228732
+        "sha256": "806047eb79463c2f3bd855e118f3f4bf8cb7fc2dfe407e1ad086879f9d67ec0c",
+        "size": 1231414
       },
       {
         "name": "Proof-Supplement-I.en.pdf",
-        "sha256": "4d2e5ee532445ffca2e0030215e5d44b68dfcdfbf749f4415bc178f994d10464",
-        "size": 187436
+        "sha256": "e2feb2056a84b240096c775092ef6e8cc0e421a9a3d7f1fcde6dc0ee92a79b8a",
+        "size": 189462
       },
       {
         "name": "Proof-Supplement-II.en.pdf",
-        "sha256": "f394c3ef9af2351225f368fdcdc197929145b1618c841ccaecb5896aaa8747b7",
-        "size": 195817
+        "sha256": "0a3f06a8cebeac1f9ef12e4b8e13b687a925c852cd856d335357a64db02e67c8",
+        "size": 196089
       }
     ],
     "resource_type": "publication",
@@ -192,6 +192,18 @@
       "identifier": "10.1007/BF01361432",
       "scheme": "doi",
       "reference": "Helmut Hasse, Über die Dichte der Primzahlen p, für die eine vorgegebene ganzrationale Zahl a ≠ 0 von gerader bzw. ungerader Ordnung mod. p ist, Mathematische Annalen 166, 19–23 (1966). https://doi.org/10.1007/BF01361432"
+    },
+    {
+      "citation_key": "packing-sergeev",
+      "identifier": "10.1016/j.laa.2009.04.027",
+      "scheme": "doi",
+      "reference": "S. Sergeev, Max algebraic powers of irreducible matrices in the periodic regime: An application of cyclic classes, Linear Algebra and its Applications 431(8), 1325–1339 (2009). https://doi.org/10.1016/j.laa.2009.04.027"
+    },
+    {
+      "citation_key": "packing-marklof-strombergsson",
+      "identifier": "10.1007/s00493-013-2820-6",
+      "scheme": "doi",
+      "reference": "J. Marklof and A. Strömbergsson, Diameters of random circulant graphs, Combinatorica 33(4), 429–466 (2013). https://doi.org/10.1007/s00493-013-2820-6"
     }
   ],
   "subject_codes": [
@@ -340,28 +352,28 @@
   "proof_supplements": [
     {
       "name": "Proof-Supplement-I.en.pdf",
-      "sha256": "4d2e5ee532445ffca2e0030215e5d44b68dfcdfbf749f4415bc178f994d10464",
-      "size": 187436,
+      "sha256": "e2feb2056a84b240096c775092ef6e8cc0e421a9a3d7f1fcde6dc0ee92a79b8a",
+      "size": 189462,
       "pages": 39,
       "source_name": "Proof-Supplement-I.en.tex",
-      "source_sha256": "8eb2bd890db7fd0dd6c95ae331fa95fb57b38ba8fd768e3c998f10f42dc128f2",
-      "source_size": 152151
+      "source_sha256": "5b922e6b5843d3bfb46ed9ca87e03c05674c4258c10c8c2cde053a571c983bc4",
+      "source_size": 152953
     },
     {
       "name": "Proof-Supplement-II.en.pdf",
-      "sha256": "f394c3ef9af2351225f368fdcdc197929145b1618c841ccaecb5896aaa8747b7",
-      "size": 195817,
+      "sha256": "0a3f06a8cebeac1f9ef12e4b8e13b687a925c852cd856d335357a64db02e67c8",
+      "size": 196089,
       "pages": 40,
       "source_name": "Proof-Supplement-II.en.tex",
-      "source_sha256": "ea504b15282a23cd3e3fedd4a3730eb84d473e1e87f920c4de85e435c501f498",
-      "source_size": 151127
+      "source_sha256": "11a900b0374ecc01b552273bfbf6ebfdd460979fc30b7a6597343b7727c62896",
+      "source_size": 151869
     }
   ],
   "publication_status": "draft",
   "source_archive": {
     "name": "Packing-source-1.0.0.zip",
-    "size": 1228732,
-    "sha256": "69360ff93f4e485bc2a05481c07ce0d93b15a4d1825bb3496462ad06718598c0",
+    "size": 1231414,
+    "sha256": "806047eb79463c2f3bd855e118f3f4bf8cb7fc2dfe407e1ad086879f9d67ec0c",
     "media_type": "application/zip",
     "members": 35
   },
@@ -393,7 +405,7 @@
   "bibliography": {
     "citation_bibtex": "citation.bib",
     "citation_cff": "CITATION.cff",
-    "reference_count": 22,
+    "reference_count": 24,
     "article_reference_count": 12
   },
   "software": {
@@ -760,8 +772,8 @@
     },
     {
       "name": "Packing-source-1.0.0.zip",
-      "sha256": "69360ff93f4e485bc2a05481c07ce0d93b15a4d1825bb3496462ad06718598c0",
-      "size": 1228732
+      "sha256": "806047eb79463c2f3bd855e118f3f4bf8cb7fc2dfe407e1ad086879f9d67ec0c",
+      "size": 1231414
     },
     {
       "name": "Prime-census.json",
@@ -775,28 +787,28 @@
     },
     {
       "name": "Proof-Supplement-I.en.pdf",
-      "sha256": "4d2e5ee532445ffca2e0030215e5d44b68dfcdfbf749f4415bc178f994d10464",
-      "size": 187436
+      "sha256": "e2feb2056a84b240096c775092ef6e8cc0e421a9a3d7f1fcde6dc0ee92a79b8a",
+      "size": 189462
     },
     {
       "name": "Proof-Supplement-I.en.tex",
-      "sha256": "8eb2bd890db7fd0dd6c95ae331fa95fb57b38ba8fd768e3c998f10f42dc128f2",
-      "size": 152151
+      "sha256": "5b922e6b5843d3bfb46ed9ca87e03c05674c4258c10c8c2cde053a571c983bc4",
+      "size": 152953
     },
     {
       "name": "Proof-Supplement-II.en.pdf",
-      "sha256": "f394c3ef9af2351225f368fdcdc197929145b1618c841ccaecb5896aaa8747b7",
-      "size": 195817
+      "sha256": "0a3f06a8cebeac1f9ef12e4b8e13b687a925c852cd856d335357a64db02e67c8",
+      "size": 196089
     },
     {
       "name": "Proof-Supplement-II.en.tex",
-      "sha256": "ea504b15282a23cd3e3fedd4a3730eb84d473e1e87f920c4de85e435c501f498",
-      "size": 151127
+      "sha256": "11a900b0374ecc01b552273bfbf6ebfdd460979fc30b7a6597343b7727c62896",
+      "size": 151869
     },
     {
       "name": "Proof-materials.zip",
-      "sha256": "69360ff93f4e485bc2a05481c07ce0d93b15a4d1825bb3496462ad06718598c0",
-      "size": 1228732
+      "sha256": "806047eb79463c2f3bd855e118f3f4bf8cb7fc2dfe407e1ad086879f9d67ec0c",
+      "size": 1231414
     },
     {
       "name": "Proofs.md",
