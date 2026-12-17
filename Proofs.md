@@ -55,7 +55,7 @@ Read the mathematical proofs in the two supplements. The links below locate the 
 <a id="certificate-geometry"></a>
 ## Six counts and constructive arithmetic
 
-[Supplement I, page 39](Proof-Supplement-I.en.pdf#page=39)
+[Supplement I, page 38](Proof-Supplement-I.en.pdf#page=38)
 
 <a id="compact-certificates"></a>
 ## Compact certificates and unimodular sufficiency
@@ -75,7 +75,7 @@ Read the mathematical proofs in the two supplements. The links below locate the 
 <a id="reduced-basis"></a>
 ## The reduced-basis evaluator
 
-[Supplement II, page 14](Proof-Supplement-II.en.pdf#page=14)
+[Supplement II, page 13](Proof-Supplement-II.en.pdf#page=13)
 
 <a id="shape-limits"></a>
 ## Translation-packing limits and three-element shapes
@@ -100,7 +100,7 @@ Read the mathematical proofs in the two supplements. The links below locate the 
 <a id="triangle-chains"></a>
 ## Triangle-chain bounds
 
-[Supplement II, page 24](Proof-Supplement-II.en.pdf#page=24)
+[Supplement II, page 25](Proof-Supplement-II.en.pdf#page=25)
 
 <a id="swap-defects"></a>
 ## Swap defects and forced alignments

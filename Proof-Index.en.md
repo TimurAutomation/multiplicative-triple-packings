@@ -7,7 +7,7 @@ The five research questions link to the corresponding parts of the article. The 
 [Article, page 1](Article.en.pdf#page=1)
 
 - [Transfer matrices and finite quotients](Proofs.md#transfer) · [Supplement I, page 1](Proof-Supplement-I.en.pdf#page=1)
-- [Triangle-chain bounds](Proofs.md#triangle-chains) · [Supplement II, page 24](Proof-Supplement-II.en.pdf#page=24)
+- [Triangle-chain bounds](Proofs.md#triangle-chains) · [Supplement II, page 25](Proof-Supplement-II.en.pdf#page=25)
 - [Swap defects and forced alignments](Proofs.md#swap-defects) · [Supplement II, page 26](Proof-Supplement-II.en.pdf#page=26)
 - [Block stability and matched boundaries](Proofs.md#block-stability) · [Supplement II, page 29](Proof-Supplement-II.en.pdf#page=29)
 
@@ -17,11 +17,11 @@ The five research questions link to the corresponding parts of the article. The 
 
 - [Embedded contours and exact defect decision](Proofs.md#contours) · [Supplement I, page 31](Proof-Supplement-I.en.pdf#page=31)
 - [Matching displacements and signed intersections](Proofs.md#intersections) · [Supplement I, page 36](Proof-Supplement-I.en.pdf#page=36)
-- [Six counts and constructive arithmetic](Proofs.md#certificate-geometry) · [Supplement I, page 39](Proof-Supplement-I.en.pdf#page=39)
+- [Six counts and constructive arithmetic](Proofs.md#certificate-geometry) · [Supplement I, page 38](Proof-Supplement-I.en.pdf#page=38)
 - [Compact certificates and unimodular sufficiency](Proofs.md#compact-certificates) · [Supplement II, page 6](Proof-Supplement-II.en.pdf#page=6)
 - [Signed contraction and constructive attainment](Proofs.md#construction) · [Supplement II, page 8](Proof-Supplement-II.en.pdf#page=8)
 - [Six linear forms and the marked-lattice gauge](Proofs.md#scalar) · [Supplement II, page 11](Proof-Supplement-II.en.pdf#page=11)
-- [The reduced-basis evaluator](Proofs.md#reduced-basis) · [Supplement II, page 14](Proof-Supplement-II.en.pdf#page=14)
+- [The reduced-basis evaluator](Proofs.md#reduced-basis) · [Supplement II, page 13](Proof-Supplement-II.en.pdf#page=13)
 
 ## Other finite theorems
 

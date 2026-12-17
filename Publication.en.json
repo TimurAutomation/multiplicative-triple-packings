@@ -46,8 +46,8 @@
       },
       {
         "name": "Proof-materials.zip",
-        "sha256": "f51472c55daf0302ed1a9adddbef511b2750f112acbf0ff7967fcdf44ea54c01",
-        "size": 1229259
+        "sha256": "69360ff93f4e485bc2a05481c07ce0d93b15a4d1825bb3496462ad06718598c0",
+        "size": 1228732
       }
     ],
     "resource_type": "publication",
@@ -176,6 +176,12 @@
       "reference": "Pablo Candela, Fernando Chamizo, and Antonio Córdoba, On sets with missing differences in compact abelian groups (2025).",
       "identifier": "https://arxiv.org/abs/2408.09301v4",
       "scheme": "url"
+    },
+    {
+      "citation_key": "packing-hasse",
+      "identifier": "10.1007/BF01361432",
+      "scheme": "doi",
+      "reference": "Helmut Hasse, Über die Dichte der Primzahlen p, für die eine vorgegebene ganzrationale Zahl a ≠ 0 von gerader bzw. ungerader Ordnung mod. p ist, Mathematische Annalen 166, 19–23 (1966). https://doi.org/10.1007/BF01361432"
     }
   ],
   "subject_codes": [
@@ -324,28 +330,28 @@
   "proof_supplements": [
     {
       "name": "Proof-Supplement-I.en.pdf",
-      "sha256": "ac84970f30b47ca4bc7acf13ce8aa6d70e135746a78f1f181de35a89512d06ae",
-      "size": 188234,
-      "pages": 40,
+      "sha256": "4d2e5ee532445ffca2e0030215e5d44b68dfcdfbf749f4415bc178f994d10464",
+      "size": 187436,
+      "pages": 39,
       "source_name": "Proof-Supplement-I.en.tex",
-      "source_sha256": "9562eb3ef3442c6ff80f4899914ade133d4c7b3fa3d438b49a675fe59fa1cc69",
-      "source_size": 152356
+      "source_sha256": "8eb2bd890db7fd0dd6c95ae331fa95fb57b38ba8fd768e3c998f10f42dc128f2",
+      "source_size": 152151
     },
     {
       "name": "Proof-Supplement-II.en.pdf",
-      "sha256": "11b136b866eb21e2d9eecc0122853110016008ef846cdd6b19ae6e13791d63ba",
-      "size": 195524,
+      "sha256": "f394c3ef9af2351225f368fdcdc197929145b1618c841ccaecb5896aaa8747b7",
+      "size": 195817,
       "pages": 40,
       "source_name": "Proof-Supplement-II.en.tex",
-      "source_sha256": "36fd4ef25992a3ddabac1456aed0ddcf5ac8a9cdcd566934eafc1c5542008681",
-      "source_size": 151210
+      "source_sha256": "ea504b15282a23cd3e3fedd4a3730eb84d473e1e87f920c4de85e435c501f498",
+      "source_size": 151127
     }
   ],
   "publication_status": "draft",
   "source_archive": {
     "name": "Packing-source-1.0.0.zip",
-    "size": 1229259,
-    "sha256": "f51472c55daf0302ed1a9adddbef511b2750f112acbf0ff7967fcdf44ea54c01",
+    "size": 1228732,
+    "sha256": "69360ff93f4e485bc2a05481c07ce0d93b15a4d1825bb3496462ad06718598c0",
     "media_type": "application/zip",
     "members": 35
   },
@@ -377,7 +383,7 @@
   "bibliography": {
     "citation_bibtex": "citation.bib",
     "citation_cff": "CITATION.cff",
-    "reference_count": 21,
+    "reference_count": 22,
     "article_reference_count": 12
   },
   "software": {
@@ -744,8 +750,8 @@
     },
     {
       "name": "Packing-source-1.0.0.zip",
-      "sha256": "f51472c55daf0302ed1a9adddbef511b2750f112acbf0ff7967fcdf44ea54c01",
-      "size": 1229259
+      "sha256": "69360ff93f4e485bc2a05481c07ce0d93b15a4d1825bb3496462ad06718598c0",
+      "size": 1228732
     },
     {
       "name": "Prime-census.json",
@@ -754,37 +760,37 @@
     },
     {
       "name": "Proof-Index.en.md",
-      "sha256": "d102a95b3c4eb7ba15c8583409fbfab602bb42712f41ed81d28cbcb0475067e7",
+      "sha256": "b2198a35e3f570a4ede8b76dfb10cdad396cee7ceed7d96b98322f3c5889c558",
       "size": 3836
     },
     {
       "name": "Proof-Supplement-I.en.pdf",
-      "sha256": "ac84970f30b47ca4bc7acf13ce8aa6d70e135746a78f1f181de35a89512d06ae",
-      "size": 188234
+      "sha256": "4d2e5ee532445ffca2e0030215e5d44b68dfcdfbf749f4415bc178f994d10464",
+      "size": 187436
     },
     {
       "name": "Proof-Supplement-I.en.tex",
-      "sha256": "9562eb3ef3442c6ff80f4899914ade133d4c7b3fa3d438b49a675fe59fa1cc69",
-      "size": 152356
+      "sha256": "8eb2bd890db7fd0dd6c95ae331fa95fb57b38ba8fd768e3c998f10f42dc128f2",
+      "size": 152151
     },
     {
       "name": "Proof-Supplement-II.en.pdf",
-      "sha256": "11b136b866eb21e2d9eecc0122853110016008ef846cdd6b19ae6e13791d63ba",
-      "size": 195524
+      "sha256": "f394c3ef9af2351225f368fdcdc197929145b1618c841ccaecb5896aaa8747b7",
+      "size": 195817
     },
     {
       "name": "Proof-Supplement-II.en.tex",
-      "sha256": "36fd4ef25992a3ddabac1456aed0ddcf5ac8a9cdcd566934eafc1c5542008681",
-      "size": 151210
+      "sha256": "ea504b15282a23cd3e3fedd4a3730eb84d473e1e87f920c4de85e435c501f498",
+      "size": 151127
     },
     {
       "name": "Proof-materials.zip",
-      "sha256": "f51472c55daf0302ed1a9adddbef511b2750f112acbf0ff7967fcdf44ea54c01",
-      "size": 1229259
+      "sha256": "69360ff93f4e485bc2a05481c07ce0d93b15a4d1825bb3496462ad06718598c0",
+      "size": 1228732
     },
     {
       "name": "Proofs.md",
-      "sha256": "c5fa3565d08f469b1f0998a21b9fd08ea1a1dac188faa78ad816d39d0a45eac4",
+      "sha256": "9d6247cc5adac9e354a7d90bc484dd323f9389b26c2cc7266146debc8ff6a24f",
       "size": 3387
     },
     {
