@@ -21,15 +21,15 @@
     "05C69",
     "11T71"
   ],
-  "date": "2026-12-17",
-  "doi": "10.5281/zenodo.25326453",
+  "date": "2026-12-18",
+  "doi": "10.5281/zenodo.25332848",
   "author": {
     "name": "Bakhodirkhodzhaev, Timur",
     "orcid": "0009-0009-0068-8582"
   },
   "copyright": "Copyright © 2026 by Timur Bakhodirkhodzhaev",
   "language": "eng",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "license": {
     "id": "cc-by-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -71,5 +71,764 @@
     }
   },
   "canonical_landing": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/",
-  "resource_type": "publication"
+  "resource_type": "publication",
+  "theorems": [
+    {
+      "number": 1,
+      "title": "Limiting density",
+      "page": 1,
+      "pdf": "Multiplicative-Triple-Packings.pdf",
+      "proof_sections": [
+        {
+          "number": "Article §1",
+          "page": 1,
+          "role": "direct_proof",
+          "pdf_fragment": "#page=1"
+        }
+      ],
+      "related_sections": [
+        {
+          "number": "II.6.1",
+          "page": 62,
+          "anchor": "packing-structure-II-6-1",
+          "role": "alternative_proof_of_limit_only"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Finite upper bound and perfect packing",
+      "page": 1,
+      "pdf": "Multiplicative-Triple-Packings.pdf",
+      "proof_sections": [
+        {
+          "number": "Article §1",
+          "page": 1,
+          "role": "direct_proof",
+          "pdf_fragment": "#page=1"
+        }
+      ],
+      "related_sections": [
+        {
+          "number": "II.10.2",
+          "page": 70,
+          "anchor": "packing-structure-II-10-2",
+          "role": "related_finite_bound_comparison"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Exact maximum and six-form formula",
+      "page": 2,
+      "pdf": "Multiplicative-Triple-Packings.pdf",
+      "proof_sections": [
+        {
+          "number": "I.9",
+          "page": 36,
+          "anchor": "packing-structure-I-9"
+        },
+        {
+          "number": "I.10",
+          "page": 41,
+          "anchor": "packing-structure-I-10"
+        },
+        {
+          "number": "II.3",
+          "page": 53,
+          "anchor": "packing-structure-II-3"
+        },
+        {
+          "number": "II.4",
+          "page": 57,
+          "anchor": "packing-structure-II-4"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Pointwise deficit",
+      "page": 4,
+      "pdf": "Multiplicative-Triple-Packings.pdf",
+      "proof_sections": [
+        {
+          "number": "II.5",
+          "page": 59,
+          "anchor": "packing-structure-II-5"
+        },
+        {
+          "number": "II.14",
+          "page": 80,
+          "anchor": "packing-structure-II-14"
+        }
+      ]
+    }
+  ],
+  "proof_sections": [
+    {
+      "number": "I.1",
+      "page": 6,
+      "anchor": "packing-structure-I-1"
+    },
+    {
+      "number": "I.1.1",
+      "page": 6,
+      "anchor": "packing-structure-I-1-1"
+    },
+    {
+      "number": "I.1.1.1",
+      "page": 7,
+      "anchor": "packing-structure-I-1-1-1"
+    },
+    {
+      "number": "I.1.2",
+      "page": 7,
+      "anchor": "packing-structure-I-1-2"
+    },
+    {
+      "number": "I.1.3",
+      "page": 8,
+      "anchor": "packing-structure-I-1-3"
+    },
+    {
+      "number": "I.2",
+      "page": 9,
+      "anchor": "packing-structure-I-2"
+    },
+    {
+      "number": "I.2.1",
+      "page": 9,
+      "anchor": "packing-structure-I-2-1"
+    },
+    {
+      "number": "I.2.2",
+      "page": 10,
+      "anchor": "packing-structure-I-2-2"
+    },
+    {
+      "number": "I.2.3",
+      "page": 10,
+      "anchor": "packing-structure-I-2-3"
+    },
+    {
+      "number": "I.2.4",
+      "page": 11,
+      "anchor": "packing-structure-I-2-4"
+    },
+    {
+      "number": "I.2.5",
+      "page": 13,
+      "anchor": "packing-structure-I-2-5"
+    },
+    {
+      "number": "I.3",
+      "page": 14,
+      "anchor": "packing-structure-I-3"
+    },
+    {
+      "number": "I.3.1",
+      "page": 14,
+      "anchor": "packing-structure-I-3-1"
+    },
+    {
+      "number": "I.3.2",
+      "page": 15,
+      "anchor": "packing-structure-I-3-2"
+    },
+    {
+      "number": "I.3.3",
+      "page": 15,
+      "anchor": "packing-structure-I-3-3"
+    },
+    {
+      "number": "I.3.4",
+      "page": 16,
+      "anchor": "packing-structure-I-3-4"
+    },
+    {
+      "number": "I.4",
+      "page": 17,
+      "anchor": "packing-structure-I-4"
+    },
+    {
+      "number": "I.4.1",
+      "page": 17,
+      "anchor": "packing-structure-I-4-1"
+    },
+    {
+      "number": "I.4.2",
+      "page": 18,
+      "anchor": "packing-structure-I-4-2"
+    },
+    {
+      "number": "I.4.3",
+      "page": 19,
+      "anchor": "packing-structure-I-4-3"
+    },
+    {
+      "number": "I.4.4",
+      "page": 20,
+      "anchor": "packing-structure-I-4-4"
+    },
+    {
+      "number": "I.4.5",
+      "page": 20,
+      "anchor": "packing-structure-I-4-5"
+    },
+    {
+      "number": "I.5",
+      "page": 21,
+      "anchor": "packing-structure-I-5"
+    },
+    {
+      "number": "I.5.1",
+      "page": 21,
+      "anchor": "packing-structure-I-5-1"
+    },
+    {
+      "number": "I.5.2",
+      "page": 22,
+      "anchor": "packing-structure-I-5-2"
+    },
+    {
+      "number": "I.5.3",
+      "page": 23,
+      "anchor": "packing-structure-I-5-3"
+    },
+    {
+      "number": "I.6",
+      "page": 24,
+      "anchor": "packing-structure-I-6"
+    },
+    {
+      "number": "I.6.1",
+      "page": 24,
+      "anchor": "packing-structure-I-6-1"
+    },
+    {
+      "number": "I.6.2",
+      "page": 25,
+      "anchor": "packing-structure-I-6-2"
+    },
+    {
+      "number": "I.6.3",
+      "page": 26,
+      "anchor": "packing-structure-I-6-3"
+    },
+    {
+      "number": "I.6.4",
+      "page": 26,
+      "anchor": "packing-structure-I-6-4"
+    },
+    {
+      "number": "I.6.5",
+      "page": 27,
+      "anchor": "packing-structure-I-6-5"
+    },
+    {
+      "number": "I.6.6",
+      "page": 27,
+      "anchor": "packing-structure-I-6-6"
+    },
+    {
+      "number": "I.7",
+      "page": 28,
+      "anchor": "packing-structure-I-7"
+    },
+    {
+      "number": "I.7.1",
+      "page": 28,
+      "anchor": "packing-structure-I-7-1"
+    },
+    {
+      "number": "I.7.2",
+      "page": 29,
+      "anchor": "packing-structure-I-7-2"
+    },
+    {
+      "number": "I.7.3",
+      "page": 30,
+      "anchor": "packing-structure-I-7-3"
+    },
+    {
+      "number": "I.7.4",
+      "page": 30,
+      "anchor": "packing-structure-I-7-4"
+    },
+    {
+      "number": "I.8",
+      "page": 31,
+      "anchor": "packing-structure-I-8"
+    },
+    {
+      "number": "I.8.1",
+      "page": 31,
+      "anchor": "packing-structure-I-8-1"
+    },
+    {
+      "number": "I.8.2",
+      "page": 32,
+      "anchor": "packing-structure-I-8-2"
+    },
+    {
+      "number": "I.8.3",
+      "page": 32,
+      "anchor": "packing-structure-I-8-3"
+    },
+    {
+      "number": "I.8.4",
+      "page": 33,
+      "anchor": "packing-structure-I-8-4"
+    },
+    {
+      "number": "I.8.4.1",
+      "page": 34,
+      "anchor": "packing-structure-I-8-4-1"
+    },
+    {
+      "number": "I.8.4.2",
+      "page": 35,
+      "anchor": "packing-structure-I-8-4-2"
+    },
+    {
+      "number": "I.8.5",
+      "page": 35,
+      "anchor": "packing-structure-I-8-5"
+    },
+    {
+      "number": "I.9",
+      "page": 36,
+      "anchor": "packing-structure-I-9"
+    },
+    {
+      "number": "I.9.1",
+      "page": 36,
+      "anchor": "packing-structure-I-9-1"
+    },
+    {
+      "number": "I.9.2",
+      "page": 36,
+      "anchor": "packing-structure-I-9-2"
+    },
+    {
+      "number": "I.9.2.1",
+      "page": 37,
+      "anchor": "packing-structure-I-9-2-1"
+    },
+    {
+      "number": "I.9.3",
+      "page": 38,
+      "anchor": "packing-structure-I-9-3"
+    },
+    {
+      "number": "I.9.3.1",
+      "page": 38,
+      "anchor": "packing-structure-I-9-3-1"
+    },
+    {
+      "number": "I.9.3.2",
+      "page": 39,
+      "anchor": "packing-structure-I-9-3-2"
+    },
+    {
+      "number": "I.9.4",
+      "page": 39,
+      "anchor": "packing-structure-I-9-4"
+    },
+    {
+      "number": "I.9.5",
+      "page": 40,
+      "anchor": "packing-structure-I-9-5"
+    },
+    {
+      "number": "I.10",
+      "page": 41,
+      "anchor": "packing-structure-I-10"
+    },
+    {
+      "number": "I.10.1",
+      "page": 41,
+      "anchor": "packing-structure-I-10-1"
+    },
+    {
+      "number": "I.10.2",
+      "page": 42,
+      "anchor": "packing-structure-I-10-2"
+    },
+    {
+      "number": "I.10.2.1",
+      "page": 42,
+      "anchor": "packing-structure-I-10-2-1"
+    },
+    {
+      "number": "I.10.3",
+      "page": 43,
+      "anchor": "packing-structure-I-10-3"
+    },
+    {
+      "number": "I.10.3.1",
+      "page": 43,
+      "anchor": "packing-structure-I-10-3-1"
+    },
+    {
+      "number": "I.10.4",
+      "page": 44,
+      "anchor": "packing-structure-I-10-4"
+    },
+    {
+      "number": "II.1",
+      "page": 46,
+      "anchor": "packing-structure-II-1"
+    },
+    {
+      "number": "II.1.1",
+      "page": 46,
+      "anchor": "packing-structure-II-1-1"
+    },
+    {
+      "number": "II.1.2",
+      "page": 46,
+      "anchor": "packing-structure-II-1-2"
+    },
+    {
+      "number": "II.1.2.1",
+      "page": 47,
+      "anchor": "packing-structure-II-1-2-1"
+    },
+    {
+      "number": "II.1.3",
+      "page": 48,
+      "anchor": "packing-structure-II-1-3"
+    },
+    {
+      "number": "II.1.3.1",
+      "page": 49,
+      "anchor": "packing-structure-II-1-3-1"
+    },
+    {
+      "number": "II.1.4",
+      "page": 50,
+      "anchor": "packing-structure-II-1-4"
+    },
+    {
+      "number": "II.1.4.1",
+      "page": 51,
+      "anchor": "packing-structure-II-1-4-1"
+    },
+    {
+      "number": "II.2",
+      "page": 51,
+      "anchor": "packing-structure-II-2"
+    },
+    {
+      "number": "II.2.1",
+      "page": 51,
+      "anchor": "packing-structure-II-2-1"
+    },
+    {
+      "number": "II.2.2",
+      "page": 51,
+      "anchor": "packing-structure-II-2-2"
+    },
+    {
+      "number": "II.3",
+      "page": 53,
+      "anchor": "packing-structure-II-3"
+    },
+    {
+      "number": "II.3.1",
+      "page": 53,
+      "anchor": "packing-structure-II-3-1"
+    },
+    {
+      "number": "II.3.2",
+      "page": 54,
+      "anchor": "packing-structure-II-3-2"
+    },
+    {
+      "number": "II.3.3",
+      "page": 54,
+      "anchor": "packing-structure-II-3-3"
+    },
+    {
+      "number": "II.3.4",
+      "page": 54,
+      "anchor": "packing-structure-II-3-4"
+    },
+    {
+      "number": "II.3.5",
+      "page": 56,
+      "anchor": "packing-structure-II-3-5"
+    },
+    {
+      "number": "II.3.6",
+      "page": 56,
+      "anchor": "packing-structure-II-3-6"
+    },
+    {
+      "number": "II.4",
+      "page": 57,
+      "anchor": "packing-structure-II-4"
+    },
+    {
+      "number": "II.4.1",
+      "page": 57,
+      "anchor": "packing-structure-II-4-1"
+    },
+    {
+      "number": "II.4.2",
+      "page": 57,
+      "anchor": "packing-structure-II-4-2"
+    },
+    {
+      "number": "II.4.3",
+      "page": 58,
+      "anchor": "packing-structure-II-4-3"
+    },
+    {
+      "number": "II.5",
+      "page": 59,
+      "anchor": "packing-structure-II-5"
+    },
+    {
+      "number": "II.5.1",
+      "page": 59,
+      "anchor": "packing-structure-II-5-1"
+    },
+    {
+      "number": "II.5.2",
+      "page": 60,
+      "anchor": "packing-structure-II-5-2"
+    },
+    {
+      "number": "II.5.3",
+      "page": 61,
+      "anchor": "packing-structure-II-5-3"
+    },
+    {
+      "number": "II.5.4",
+      "page": 61,
+      "anchor": "packing-structure-II-5-4"
+    },
+    {
+      "number": "II.6",
+      "page": 62,
+      "anchor": "packing-structure-II-6"
+    },
+    {
+      "number": "II.6.1",
+      "page": 62,
+      "anchor": "packing-structure-II-6-1"
+    },
+    {
+      "number": "II.6.2",
+      "page": 63,
+      "anchor": "packing-structure-II-6-2"
+    },
+    {
+      "number": "II.6.3",
+      "page": 63,
+      "anchor": "packing-structure-II-6-3"
+    },
+    {
+      "number": "II.7",
+      "page": 64,
+      "anchor": "packing-structure-II-7"
+    },
+    {
+      "number": "II.7.1",
+      "page": 64,
+      "anchor": "packing-structure-II-7-1"
+    },
+    {
+      "number": "II.7.2",
+      "page": 65,
+      "anchor": "packing-structure-II-7-2"
+    },
+    {
+      "number": "II.8",
+      "page": 66,
+      "anchor": "packing-structure-II-8"
+    },
+    {
+      "number": "II.8.1",
+      "page": 66,
+      "anchor": "packing-structure-II-8-1"
+    },
+    {
+      "number": "II.8.2",
+      "page": 67,
+      "anchor": "packing-structure-II-8-2"
+    },
+    {
+      "number": "II.8.3",
+      "page": 67,
+      "anchor": "packing-structure-II-8-3"
+    },
+    {
+      "number": "II.8.4",
+      "page": 68,
+      "anchor": "packing-structure-II-8-4"
+    },
+    {
+      "number": "II.9",
+      "page": 69,
+      "anchor": "packing-structure-II-9"
+    },
+    {
+      "number": "II.9.1",
+      "page": 69,
+      "anchor": "packing-structure-II-9-1"
+    },
+    {
+      "number": "II.9.2",
+      "page": 70,
+      "anchor": "packing-structure-II-9-2"
+    },
+    {
+      "number": "II.10",
+      "page": 70,
+      "anchor": "packing-structure-II-10"
+    },
+    {
+      "number": "II.10.1",
+      "page": 70,
+      "anchor": "packing-structure-II-10-1"
+    },
+    {
+      "number": "II.10.2",
+      "page": 70,
+      "anchor": "packing-structure-II-10-2"
+    },
+    {
+      "number": "II.10.3",
+      "page": 71,
+      "anchor": "packing-structure-II-10-3"
+    },
+    {
+      "number": "II.11",
+      "page": 72,
+      "anchor": "packing-structure-II-11"
+    },
+    {
+      "number": "II.11.1",
+      "page": 72,
+      "anchor": "packing-structure-II-11-1"
+    },
+    {
+      "number": "II.11.2",
+      "page": 72,
+      "anchor": "packing-structure-II-11-2"
+    },
+    {
+      "number": "II.11.3",
+      "page": 73,
+      "anchor": "packing-structure-II-11-3"
+    },
+    {
+      "number": "II.11.4",
+      "page": 73,
+      "anchor": "packing-structure-II-11-4"
+    },
+    {
+      "number": "II.11.5",
+      "page": 74,
+      "anchor": "packing-structure-II-11-5"
+    },
+    {
+      "number": "II.12",
+      "page": 74,
+      "anchor": "packing-structure-II-12"
+    },
+    {
+      "number": "II.12.1",
+      "page": 74,
+      "anchor": "packing-structure-II-12-1"
+    },
+    {
+      "number": "II.12.2",
+      "page": 75,
+      "anchor": "packing-structure-II-12-2"
+    },
+    {
+      "number": "II.12.3",
+      "page": 76,
+      "anchor": "packing-structure-II-12-3"
+    },
+    {
+      "number": "II.13",
+      "page": 76,
+      "anchor": "packing-structure-II-13"
+    },
+    {
+      "number": "II.13.1",
+      "page": 76,
+      "anchor": "packing-structure-II-13-1"
+    },
+    {
+      "number": "II.13.2",
+      "page": 77,
+      "anchor": "packing-structure-II-13-2"
+    },
+    {
+      "number": "II.13.2.1",
+      "page": 77,
+      "anchor": "packing-structure-II-13-2-1"
+    },
+    {
+      "number": "II.13.2.2",
+      "page": 78,
+      "anchor": "packing-structure-II-13-2-2"
+    },
+    {
+      "number": "II.13.2.3",
+      "page": 78,
+      "anchor": "packing-structure-II-13-2-3"
+    },
+    {
+      "number": "II.13.3",
+      "page": 78,
+      "anchor": "packing-structure-II-13-3"
+    },
+    {
+      "number": "II.14",
+      "page": 80,
+      "anchor": "packing-structure-II-14"
+    },
+    {
+      "number": "II.14.1",
+      "page": 80,
+      "anchor": "packing-structure-II-14-1"
+    },
+    {
+      "number": "II.14.2",
+      "page": 80,
+      "anchor": "packing-structure-II-14-2"
+    },
+    {
+      "number": "II.14.3",
+      "page": 81,
+      "anchor": "packing-structure-II-14-3"
+    },
+    {
+      "number": "II.14.4",
+      "page": 82,
+      "anchor": "packing-structure-II-14-4"
+    },
+    {
+      "number": "II.14.5",
+      "page": 82,
+      "anchor": "packing-structure-II-14-5"
+    },
+    {
+      "number": "II.14.6",
+      "page": 83,
+      "anchor": "packing-structure-II-14-6"
+    },
+    {
+      "number": "II.14.7",
+      "page": 84,
+      "anchor": "packing-structure-II-14-7"
+    }
+  ]
 }

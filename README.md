@@ -2,11 +2,11 @@
 
 Timur Bakhodirkhodzhaev · [ORCID](https://orcid.org/0009-0009-0068-8582)
 
-[DOI 10.5281/zenodo.25326453](https://doi.org/10.5281/zenodo.25326453)
+[DOI: 10.5281/zenodo.25332848](https://doi.org/10.5281/zenodo.25332848)
 
-- [English article](Article.en.pdf) ([TeX](Article.en.tex))
-- [Proof Supplement I](Proof-Supplement-I.en.pdf) ([TeX](Proof-Supplement-I.en.tex))
-- [Proof Supplement II](Proof-Supplement-II.en.pdf) ([TeX](Proof-Supplement-II.en.tex))
+- [English article](https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=1) ([TeX](Article.en.tex))
+- [Proof Supplement I](https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=6) ([TeX](Proof-Supplement-I.en.tex))
+- [Proof Supplement II](https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=46) ([TeX](Proof-Supplement-II.en.tex))
 - [Manuscript text](Manuscript.en.md): exact formula, finite and asymptotic results, and bibliography.
 - [Proof companion](Proofs.md): proofs and auxiliary results.
 - [Prime census](Prime-census.json): 12,249 existing finite results, documentary data rather than evidence for the asymptotic mean.
@@ -31,4 +31,6 @@ Build requirements: use pdfLaTeX with the Latin Modern package for the article, 
 
 The article and original research materials are [CC BY 4.0](LICENSE-CC-BY-4.0.txt). The original Python proof and verification code is [Apache-2.0](LICENSE-APACHE-2.0.txt). See the [file-by-file license scope](LICENSING.md).
 
-Editorial update: direct proof PDF links and Supplement II bibliography pagination. Mathematical results unchanged. Previous version: [1.0.0](https://doi.org/10.5281/zenodo.25262790).
+Editorial update: direct proof PDF links and Supplement II bibliography pagination. Mathematical results unchanged. Previous version: [1.0.1](https://doi.org/10.5281/zenodo.25326453).
+
+The article and both proof supplements are available in the separately distributed Multiplicative-Triple-Packings.pdf. This archive retains the manuscript and proof TeX, verification code, data, and licenses. The original component sources are the inputs to the full reading edition.

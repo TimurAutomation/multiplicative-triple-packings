@@ -2,13 +2,13 @@
 
 Timur Bakhodirkhodzhaev · [ORCID](https://orcid.org/0009-0009-0068-8582)
 
-17 December 2026 · [DOI 10.5281/zenodo.25326453](https://doi.org/10.5281/zenodo.25326453)
+18 December 2026 · [DOI 10.5281/zenodo.25332848](https://doi.org/10.5281/zenodo.25332848)
 
 ## Abstract
 
 We study packings by multiplicative translates of a fixed shape in prime fields and by translates in finite groups. For triples we give a fixed-dimensional exact formula and a constructive attainment theorem for every finite two-generator component. For the shape {1,2,3}, we obtain a limiting packing ratio of 1/3, explicit finite upper bounds, and a sharper pointwise bound on the deficit. We also obtain exact transfer and counting formulas, results for rectangular shapes, and rational natural density for primes admitting perfect packings of any fixed rational shape. The mean deficit for fixed multipliers 2 and 3 satisfies unconditional upper and lower bounds; its conjectured optimal exponent remains open. Random multipliers satisfy the conjectured order in a different, precisely specified model.
 
-## 1. The packing problem, finite bounds, and V.4/V.5
+## 1. The packing problem and finite bounds
 
 For prime q>3, let M(q) be the largest size of a set B for which the sets {b,2b,3b}, b in B, are disjoint in the nonzero residues. Counting gives 3M(q) ≤ q−1. Set H=〈2,3〉, N=|H| and c=(q−1)/N. The conflicts are the ratios 2, 3 and 2/3 and their inverses. The graph splits into c isomorphic components. Each is the triangular lattice modulo Λ=ker((u,v)↦2^u3^v mod q).
 
@@ -75,7 +75,7 @@ Yuan, Chen, Feng and Ge posed the asymptotic and finite questions addressed in S
 
 ## References
 
-- Yuan, Chen, Feng and Ge, [New Results on Limited Magnitude Error Correcting Codes](https://arxiv.org/abs/2607.05026v1), Problems V.4 and V.5.
+- Yuan, Chen, Feng and Ge, [New Results on Limited Magnitude Error Correcting Codes](https://arxiv.org/abs/2607.05026v1), Problems 4 and 5.
 - Roche-Newton, Shkredov and Winterhof, [Packing Sets](https://arxiv.org/abs/1611.00529v2).
 - Frankl, Kupavskii and Sagdeev, [Solution to a conjecture of Schmidt and Tuller on one-dimensional packings and coverings](https://arxiv.org/abs/2203.03873v2).
 - Ye, Zhang, Zhang and Ge, [Some New Results on Splitter Sets](https://arxiv.org/abs/1911.01722).

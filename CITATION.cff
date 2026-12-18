@@ -1,21 +1,22 @@
 cff-version: 1.2.0
-message: "Cite the software for the evaluator and the preferred article citation for the mathematics. See LICENSING.md for scope."
+message: Cite the software for the evaluator and the preferred article citation for
+  the mathematics. See LICENSING.md for scope.
 type: software
 license: Apache-2.0
-repository-code: "https://github.com/TimurAutomation/multiplicative-triple-packings"
-title: "Exact Triple-Packing Proof Software"
+repository-code: https://github.com/TimurAutomation/multiplicative-triple-packings
+title: Exact Triple-Packing Proof Software
 authors:
-  - family-names: Bakhodirkhodzhaev
-    given-names: Timur
-    orcid: "https://orcid.org/0009-0009-0068-8582"
+- family-names: Bakhodirkhodzhaev
+  given-names: Timur
+  orcid: https://orcid.org/0009-0009-0068-8582
 version: 1.0.1
 preferred-citation:
   type: article
-  title: "Exact Packing of Multiplicative Triples, Finite Tiling, and Prime-Field Density"
+  title: Exact Packing of Multiplicative Triples, Finite Tiling, and Prime-Field Density
   authors:
-    - family-names: Bakhodirkhodzhaev
-      given-names: Timur
-      orcid: "https://orcid.org/0009-0009-0068-8582"
-  doi: "10.5281/zenodo.25326453"
-  version: 1.0.1
+  - family-names: Bakhodirkhodzhaev
+    given-names: Timur
+    orcid: https://orcid.org/0009-0009-0068-8582
+  doi: 10.5281/zenodo.25332848
+  version: 1.0.2
   year: 2026

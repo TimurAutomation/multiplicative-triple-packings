@@ -2,9 +2,9 @@
   "unified": {
     "title": "Exact Packing of Multiplicative Triples, Finite Tiling, and Prime-Field Density",
     "author": "Bakhodirkhodzhaev, Timur",
-    "version": "1.0.1",
-    "doi": "10.5281/zenodo.25326453",
-    "manuscript_revision_date": "2026-12-17",
+    "version": "1.0.2",
+    "doi": "10.5281/zenodo.25332848",
+    "manuscript_revision_date": "2026-12-18",
     "pages": 5,
     "english_pages": 5,
     "msc2020": [
@@ -42,7 +42,7 @@
     "discovery": {
       "scholar": {
         "landing_url_planned": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/",
-        "pdf_url_planned": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Article.en.pdf"
+        "pdf_url_planned": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf"
       }
     },
     "publisher": "Zenodo",
@@ -73,7 +73,100 @@
         "proof-software/replay_census.py",
         "verify_small_fields.py"
       ]
-    }
+    },
+    "theorems": [
+      {
+        "number": 1,
+        "title": "Limiting density",
+        "page": 1,
+        "pdf": "Multiplicative-Triple-Packings.pdf",
+        "proof_sections": [
+          {
+            "number": "Article §1",
+            "page": 1,
+            "role": "direct_proof",
+            "pdf_fragment": "#page=1"
+          }
+        ],
+        "related_sections": [
+          {
+            "number": "II.6.1",
+            "page": 62,
+            "anchor": "packing-structure-II-6-1",
+            "role": "alternative_proof_of_limit_only"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Finite upper bound and perfect packing",
+        "page": 1,
+        "pdf": "Multiplicative-Triple-Packings.pdf",
+        "proof_sections": [
+          {
+            "number": "Article §1",
+            "page": 1,
+            "role": "direct_proof",
+            "pdf_fragment": "#page=1"
+          }
+        ],
+        "related_sections": [
+          {
+            "number": "II.10.2",
+            "page": 70,
+            "anchor": "packing-structure-II-10-2",
+            "role": "related_finite_bound_comparison"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Exact maximum and six-form formula",
+        "page": 2,
+        "pdf": "Multiplicative-Triple-Packings.pdf",
+        "proof_sections": [
+          {
+            "number": "I.9",
+            "page": 36,
+            "anchor": "packing-structure-I-9"
+          },
+          {
+            "number": "I.10",
+            "page": 41,
+            "anchor": "packing-structure-I-10"
+          },
+          {
+            "number": "II.3",
+            "page": 53,
+            "anchor": "packing-structure-II-3"
+          },
+          {
+            "number": "II.4",
+            "page": 57,
+            "anchor": "packing-structure-II-4"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Pointwise deficit",
+        "page": 4,
+        "pdf": "Multiplicative-Triple-Packings.pdf",
+        "proof_sections": [
+          {
+            "number": "II.5",
+            "page": 59,
+            "anchor": "packing-structure-II-5"
+          },
+          {
+            "number": "II.14",
+            "page": 80,
+            "anchor": "packing-structure-II-14"
+          }
+        ]
+      }
+    ],
+    "full_reader_pages": 87
   },
   "localized_metadata": {
     "en": {

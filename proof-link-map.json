@@ -4,127 +4,211 @@
       "anchor": "contours",
       "pdf": "Proof-Supplement-I.en.pdf",
       "page": 31,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-I.en.pdf#page=31"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=36",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 36,
+      "section": "I.9",
+      "section_anchor": "packing-structure-I-9"
     },
     {
       "anchor": "intersections",
       "pdf": "Proof-Supplement-I.en.pdf",
       "page": 36,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-I.en.pdf#page=36"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=41",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 41,
+      "section": "I.10",
+      "section_anchor": "packing-structure-I-10"
     },
     {
       "anchor": "construction",
       "pdf": "Proof-Supplement-II.en.pdf",
       "page": 8,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-II.en.pdf#page=8"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=53",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 53,
+      "section": "II.3",
+      "section_anchor": "packing-structure-II-3"
     },
     {
       "anchor": "scalar",
       "pdf": "Proof-Supplement-II.en.pdf",
-      "page": 11,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-II.en.pdf#page=11"
+      "page": 12,
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=57",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 57,
+      "section": "II.4",
+      "section_anchor": "packing-structure-II-4"
     },
     {
       "anchor": "reduced-basis",
       "pdf": "Proof-Supplement-II.en.pdf",
       "page": 14,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-II.en.pdf#page=14"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=59",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 59,
+      "section": "II.5",
+      "section_anchor": "packing-structure-II-5"
     },
     {
       "anchor": "finite-algebra",
       "pdf": "Proof-Supplement-I.en.pdf",
       "page": 5,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-I.en.pdf#page=5"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=10",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 10,
+      "section": "I.2.3",
+      "section_anchor": "packing-structure-I-2-3"
     },
     {
       "anchor": "transfer",
       "pdf": "Proof-Supplement-I.en.pdf",
       "page": 1,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-I.en.pdf#page=1"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=6",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 6,
+      "section": "I.1",
+      "section_anchor": "packing-structure-I-1"
     },
     {
       "anchor": "finite-algebra",
       "pdf": "Proof-Supplement-I.en.pdf",
       "page": 4,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-I.en.pdf#page=4"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=9",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 9,
+      "section": "I.2",
+      "section_anchor": "packing-structure-I-2"
     },
     {
       "anchor": "rectangle-and-seams",
       "pdf": "Proof-Supplement-I.en.pdf",
       "page": 9,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-I.en.pdf#page=9"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=14",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 14,
+      "section": "I.3",
+      "section_anchor": "packing-structure-I-3"
     },
     {
       "anchor": "strips-and-random",
       "pdf": "Proof-Supplement-I.en.pdf",
       "page": 23,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-I.en.pdf#page=23"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=28",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 28,
+      "section": "I.7",
+      "section_anchor": "packing-structure-I-7"
     },
     {
       "anchor": "thin-tori",
       "pdf": "Proof-Supplement-I.en.pdf",
       "page": 26,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-I.en.pdf#page=26"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=31",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 31,
+      "section": "I.8",
+      "section_anchor": "packing-structure-I-8"
     },
     {
       "anchor": "shape-limits",
       "pdf": "Proof-Supplement-II.en.pdf",
       "page": 17,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-II.en.pdf#page=17"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=62",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 62,
+      "section": "II.6",
+      "section_anchor": "packing-structure-II-6"
     },
     {
       "anchor": "defect-and-prime-cardinality",
       "pdf": "Proof-Supplement-II.en.pdf",
       "page": 19,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-II.en.pdf#page=19"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=64",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 64,
+      "section": "II.7",
+      "section_anchor": "packing-structure-II-7"
     },
     {
       "anchor": "prime-powers",
       "pdf": "Proof-Supplement-II.en.pdf",
       "page": 21,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-II.en.pdf#page=21"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=66",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 66,
+      "section": "II.8",
+      "section_anchor": "packing-structure-II-8"
     },
     {
       "anchor": "finite-algebra",
       "pdf": "Proof-Supplement-I.en.pdf",
       "page": 6,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-I.en.pdf#page=6"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=11",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 11,
+      "section": "I.2.4",
+      "section_anchor": "packing-structure-I-2-4"
     },
     {
       "anchor": "rectangle-and-seams",
       "pdf": "Proof-Supplement-I.en.pdf",
       "page": 10,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-I.en.pdf#page=10"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=15",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 15,
+      "section": "I.3.3",
+      "section_anchor": "packing-structure-I-3-3"
     },
     {
       "anchor": "strips-and-random",
       "pdf": "Proof-Supplement-I.en.pdf",
       "page": 30,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-I.en.pdf#page=30"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=35",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 35,
+      "section": "I.8.5",
+      "section_anchor": "packing-structure-I-8-5"
     },
     {
       "anchor": "prime-mean",
       "pdf": "Proof-Supplement-II.en.pdf",
       "page": 31,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-II.en.pdf#page=31"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=76",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 76,
+      "section": "II.13",
+      "section_anchor": "packing-structure-II-13"
     },
     {
       "anchor": "cusp",
       "pdf": "Proof-Supplement-II.en.pdf",
-      "page": 34,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-II.en.pdf#page=34"
+      "page": 35,
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=80",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 80,
+      "section": "II.14",
+      "section_anchor": "packing-structure-II-14"
     },
     {
       "anchor": "cusp",
       "pdf": "Proof-Supplement-II.en.pdf",
-      "page": 34,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-II.en.pdf#page=34"
+      "page": 35,
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=80",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 80,
+      "section": "II.14",
+      "section_anchor": "packing-structure-II-14"
     },
     {
       "anchor": "construction",
       "pdf": "Proof-Supplement-II.en.pdf",
       "page": 8,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-II.en.pdf#page=8"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=53",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 53,
+      "section": "II.3",
+      "section_anchor": "packing-structure-II-3"
     }
   ],
   "Proof-Supplement-I.en": [
@@ -132,19 +216,31 @@
       "anchor": "valuation-automaton",
       "pdf": "Proof-Supplement-II.en.pdf",
       "page": 24,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-II.en.pdf#page=24"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=69",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 69,
+      "section": "II.9",
+      "section_anchor": "packing-structure-II-9"
     },
     {
       "anchor": "valuation-automaton",
       "pdf": "Proof-Supplement-II.en.pdf",
       "page": 24,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-II.en.pdf#page=24"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=69",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 69,
+      "section": "II.9",
+      "section_anchor": "packing-structure-II-9"
     },
     {
       "anchor": "valuation-automaton",
       "pdf": "Proof-Supplement-II.en.pdf",
       "page": 24,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-II.en.pdf#page=24"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=69",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 69,
+      "section": "II.9",
+      "section_anchor": "packing-structure-II-9"
     }
   ],
   "Proof-Supplement-II.en": [
@@ -152,61 +248,101 @@
       "anchor": "contours",
       "pdf": "Proof-Supplement-I.en.pdf",
       "page": 31,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-I.en.pdf#page=31"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=36",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 36,
+      "section": "I.9",
+      "section_anchor": "packing-structure-I-9"
     },
     {
       "anchor": "intersections",
       "pdf": "Proof-Supplement-I.en.pdf",
       "page": 36,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-I.en.pdf#page=36"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=41",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 41,
+      "section": "I.10",
+      "section_anchor": "packing-structure-I-10"
     },
     {
       "anchor": "thin-tori",
       "pdf": "Proof-Supplement-I.en.pdf",
       "page": 26,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-I.en.pdf#page=26"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=31",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 31,
+      "section": "I.8",
+      "section_anchor": "packing-structure-I-8"
     },
     {
       "anchor": "thin-tori",
       "pdf": "Proof-Supplement-I.en.pdf",
       "page": 26,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-I.en.pdf#page=26"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=31",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 31,
+      "section": "I.8",
+      "section_anchor": "packing-structure-I-8"
     },
     {
       "anchor": "certificate-geometry",
       "pdf": "Proof-Supplement-I.en.pdf",
       "page": 38,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-I.en.pdf#page=38"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=43",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 43,
+      "section": "I.10.3.1",
+      "section_anchor": "packing-structure-I-10-3-1"
     },
     {
       "anchor": "intersections",
       "pdf": "Proof-Supplement-I.en.pdf",
       "page": 36,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-I.en.pdf#page=36"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=41",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 41,
+      "section": "I.10",
+      "section_anchor": "packing-structure-I-10"
     },
     {
       "anchor": "contours",
       "pdf": "Proof-Supplement-I.en.pdf",
       "page": 31,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-I.en.pdf#page=31"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=36",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 36,
+      "section": "I.9",
+      "section_anchor": "packing-structure-I-9"
     },
     {
       "anchor": "contours",
       "pdf": "Proof-Supplement-I.en.pdf",
       "page": 31,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-I.en.pdf#page=31"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=36",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 36,
+      "section": "I.9",
+      "section_anchor": "packing-structure-I-9"
     },
     {
       "anchor": "intersections",
       "pdf": "Proof-Supplement-I.en.pdf",
       "page": 36,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-I.en.pdf#page=36"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=41",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 41,
+      "section": "I.10",
+      "section_anchor": "packing-structure-I-10"
     },
     {
       "anchor": "contours",
       "pdf": "Proof-Supplement-I.en.pdf",
       "page": 31,
-      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Proof-Supplement-I.en.pdf#page=31"
+      "url": "https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=36",
+      "reader_pdf": "Multiplicative-Triple-Packings.pdf",
+      "reader_page": 36,
+      "section": "I.9",
+      "section_anchor": "packing-structure-I-9"
     }
   ]
 }
