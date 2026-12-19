@@ -2,7 +2,7 @@
   "unified": {
     "title": "Exact Packing of Multiplicative Triples, Finite Tiling, and Prime-Field Density",
     "author": "Bakhodirkhodzhaev, Timur",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "doi": "10.5281/zenodo.25332848",
     "manuscript_revision_date": "2026-12-18",
     "pages": 5,
@@ -91,7 +91,7 @@
         "related_sections": [
           {
             "number": "II.6.1",
-            "page": 62,
+            "page": 67,
             "anchor": "packing-structure-II-6-1",
             "role": "alternative_proof_of_limit_only"
           }
@@ -113,7 +113,7 @@
         "related_sections": [
           {
             "number": "II.10.2",
-            "page": 70,
+            "page": 76,
             "anchor": "packing-structure-II-10-2",
             "role": "related_finite_bound_comparison"
           }
@@ -127,22 +127,22 @@
         "proof_sections": [
           {
             "number": "I.9",
-            "page": 36,
+            "page": 40,
             "anchor": "packing-structure-I-9"
           },
           {
             "number": "I.10",
-            "page": 41,
+            "page": 45,
             "anchor": "packing-structure-I-10"
           },
           {
             "number": "II.3",
-            "page": 53,
+            "page": 57,
             "anchor": "packing-structure-II-3"
           },
           {
             "number": "II.4",
-            "page": 57,
+            "page": 61,
             "anchor": "packing-structure-II-4"
           }
         ]
@@ -155,12 +155,12 @@
         "proof_sections": [
           {
             "number": "II.5",
-            "page": 59,
+            "page": 64,
             "anchor": "packing-structure-II-5"
           },
           {
             "number": "II.14",
-            "page": 80,
+            "page": 87,
             "anchor": "packing-structure-II-14"
           }
         ]

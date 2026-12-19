@@ -4,6 +4,8 @@
 
 We study packings by multiplicative translates of a fixed shape in prime fields and by translates in finite groups. For triples we give a fixed-dimensional exact formula and a constructive attainment theorem for every finite two-generator component. For the shape {1,2,3}, we obtain a limiting packing ratio of 1/3, explicit finite upper bounds, and a sharper pointwise bound on the deficit. We also obtain exact transfer and counting formulas, results for rectangular shapes, and rational natural density for primes admitting perfect packings of any fixed rational shape. The mean deficit for fixed multipliers 2 and 3 satisfies unconditional upper and lower bounds; its conjectured optimal exponent remains open. Random multipliers satisfy the conjectured order in a different, precisely specified model.
 
+**Worked example.** Modulo 7, multiplying \(\{1,2,3\}\) by 1 and 6 gives disjoint triples covering all six nonzero residues. The counting bound therefore gives \(M(7)=2\).
+
 ## Main results
 
 ### 1. The packing problem and finite bounds
@@ -62,7 +64,7 @@ The manuscript gives exact finite values, limiting density and finite counting r
 
 ## Proof materials
 
-[Proof Supplement I](https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=6) · [Proof Supplement II](https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=46).
+[Proof Supplement I](https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=6) · [Proof Supplement II](https://timurautomation.github.io/mathematical-proofs/multiplicative-triple-packings/Multiplicative-Triple-Packings.pdf#page=50).
 
 ## Keywords
 

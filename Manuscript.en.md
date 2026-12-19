@@ -2,7 +2,7 @@
 
 Timur Bakhodirkhodzhaev · [ORCID](https://orcid.org/0009-0009-0068-8582)
 
-18 December 2026 · [DOI 10.5281/zenodo.25332848](https://doi.org/10.5281/zenodo.25332848)
+18 December 2026 · [DOI](https://doi.org/10.5281/zenodo.25332848)
 
 ## Abstract
 
